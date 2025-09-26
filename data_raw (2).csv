@@ -1,0 +1,1002 @@
+id,nama,propinsi,kab,alamat,jenis,kelas,status_blu,kepemilikan,total_tempat_tidur,total_layanan,total_tenaga_kerja
+3276149,RS Ibu dan Anak Setya Bhakti,Jawa Barat,Kota Depok,Jl. Raya Bogor KM.30 Kel. Mekarsari Kec. Cimanggis,Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,Perusahaan,35,16,54
+3318016,RS Umum Daerah RAA Soewondo,Jawa Tengah,Pati, Jl. Dr Soesanto  No. 114 Pati,Rumah Sakit Umum,B,BLUD,Pemkab,289,79,1213
+1471383,RS Umum  Sansani,Riau,Kota Pekanbaru,Jl Soekarno Hatta (Arengka Atas) Pekanbaru,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,152,40,77
+1409018,RS Ibunda,Riau,Rokan Hilir,Jl. Lintas Riau Km 4 Bagan Batu Kelurahan Bahtera Makmur Kota Kecamatan Bagan Sinembah Kabupaten Rokan Hilir Provinsi Riau,Rumah Sakit Umum,D,Non BLU/BLUD,SWASTA/LAINNYA,62,15,27
+1502015,RS Raudhah,Jambi,Merangin,Jl Lintas Sumatera Km 1 Bukit Aur Bangko Jambi,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,100,26,106
+3173706,RS Umum Hermina Kemayoran,DKI Jakarta,Kota Jakarta Pusat,Jl. Selangit Blok B.10 Kav No.4 Kel. Gunung Sahari Selatan Kec. Kemayoran ,Rumah Sakit Umum,B,Non BLU/BLUD,SWASTA/LAINNYA,145,122,2392
+3272051,RS Umum Assyifa Sukabumi,Jawa Barat,Kota Sukabumi,Jl. Jend Sudirman No. 3 Kel. Gunungpuyuh Kec. Gunungpuyuh Kota Sukabumi,Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,174,40,472
+3173671,RS Gigi dan Mulut FKG Univ. Indonesia,DKI Jakarta,Kota Jakarta Pusat,Jl. Salemba Raya No. 4 Jakarta Pusat,Rumah Sakit Khusus Gigi dan Mulut,A,Non BLU/BLUD,Kementerian Lain,15,22,600
+3206084,RS Ibu dan Anak Respati,Jawa Barat,Tasikmalaya,Jl. Raya Singaparna KM 11 Cikunir Singaparna,Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,Perusahaan,55,16,110
+1275890,RS Umum Bunda Thamrin,Sumatera Utara,Kota Medan,Jl Sei Batang Hari  No. 28 - 30 - 32 - 34 Medan,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,269,91,710
+3173623,RS Khusus JEC @Menteng,DKI Jakarta,Kota Jakarta Pusat,Jl. Teuku Cik Ditiro No.46 Jakarta Pusat,Rumah Sakit Khusus Mata,B,Non BLU/BLUD,SWASTA/LAINNYA,18,33,263
+3309136,RS Umum Islam Boyolali,Jawa Tengah,Boyolali,Jl. Raya Boyolali Klaten Kemiri Mojosongo,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,102,34,63
+2072023,Rumkital dr. Midiyato Suratani,Kepulauan Riau,Kota Tanjung Pinang,Jl. Ciptadi No. 1 Tanjung Pinang,Rumah Sakit Umum,B,Non BLU/BLUD,TNI AL,209,77,414
+3307035,RS Ibu dan Anak Adina,Jawa Tengah,Wonosobo,"Jl. Pasukan Ronggolawe No.24, Wonosobo",Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,Organisasi Sosial,44,19,52
+1118012,RS Umum Daerah Pidie Jaya,Aceh,Pidie Jaya,Jl. Banda Aceh - Medan Gp.Dayah Timu  KM. 158 Meureudu ,Rumah Sakit Umum,B,BLUD,Pemkab,250,16,235
+3316025,RS Umum Daerah Dr. R. Soeprapto Cepu,Jawa Tengah,Blora," Jl. Ronggolawe No. 50,Cepu",Rumah Sakit Umum,C,BLUD,Pemkab,265,38,446
+3303103,RS Islam At-Tin Husada Purbalingga,Jawa Tengah,Purbalingga,"Jl. Mayjend. Soengkono No. 9, Kel. Selabaya, Kec. Kalimanah",Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,119,29,42
+1807016,RS Umum Haji Kamino,Lampung,Way Kanan,Jl. Sriwijaya No. 56  Setia Negara Kec. Baradatu Kab. Way Kanan Provinsi Lampung,Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,107,28,217
+1402012,RS Umum Daerah  Indrasari Rengat,Riau,Indragiri Hulu,Jl Lintas Timur Sumatera Rengat Kec. Rengat Barat Kab. Indragiri Hulu Prov. Riau,Rumah Sakit Umum,C,BLUD,Pemkab,144,52,458
+1110086,RS Umum Bunda ,Aceh,Kota Lhokseumawe,"Jl. Darussalam Nomor 16, Desa/Kel. Lancang Garam, Kec. Banda Sakti",Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,101,33,261
+3279003,RS Umum Banjar Patroman,Jawa Barat,Kota Banjar,Jl. Stadion Patroman Kav. III No. 3 Kota Banjar,Rumah Sakit Umum,D,Non BLU/BLUD,Perusahaan,83,25,152
+3275130,RS Umum Bhakti Kartini,Jawa Barat,Kota Bekasi,Jl. R.A. Kartini No. 11 Bekasi,Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,105,40,197
+3273165,RS Ibu dan Anak Limijati,Jawa Barat,Kota Bandung,Jl. LLRE. Martadinata No. 39 Kota Bandung,Rumah Sakit Khusus Ibu dan Anak,B,Non BLU/BLUD,Perusahaan,100,77,506
+3215171,RS Permata Keluarga Karawang,Jawa Barat,Karawang,Jl. Raya Galuh Mas Blok VI A No. 1,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,144,22,0
+3301109,RS Umum Afdila Cilacap,Jawa Tengah,Cilacap,"Jl. Soekarno-Hatta No.79, Kesugihan",Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,145,45,102
+1471259,RS Ibu dan Anak Andini,Riau,Kota Pekanbaru,Jl. Tuanku Tambusai No. 55 Pekanbaru Kelurahan Tangkerang Barat / Kecamatan Marpoyan Damai Provinsi Riau,Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,SWASTA/LAINNYA,28,21,89
+3320046,RS PKU Aisyiyah Jepara,Jawa Tengah,Jepara,Jl. Brigjen Katamso  No 18 Panggang Jepara,Rumah Sakit Umum,D,Non BLU/BLUD,Organisasi Islam ,75,21,40
+3301115,RS Priscilla Medical Center,Jawa Tengah,Cilacap,Jl. Raya Maos-Sampang Desa Karangtengah Kec. Sampang,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,146,52,0
+3271024,RS Umum Salak,Jawa Barat,Kota Bogor,Jl. Jend Sudirman No. 8 Kota Bogor,Rumah Sakit Umum,C,BLU,TNI AD,152,38,375
+3271046,RS Jiwa dr. H. Marzoeki Mahdi,Jawa Barat,Kota Bogor,Jl. dr. Sumeru No.114 Kota Bogor,Rumah Sakit Khusus Jiwa,A,BLU,Kemkes ,507,35,912
+3204124,RS Gigi dan Mulut Maranatha,Jawa Barat,Kota Bandung,"Jl. Prof. drg. Suria Sumantri, MPH. No.65 Bandung",Rumah Sakit Khusus Gigi dan Mulut,B,Non BLU/BLUD,SWASTA/LAINNYA,13,24,157
+1871439,RS Ibu dan Anak Restu Bunda,Lampung,Kota Bandar Lampung,"Jl. Kh. Hasyim Ashari No.73, Gedong Pakuon, Kec. Telukbetung Selatan, Kota Bandar Lampung, Lampung 35221",Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,Perusahaan,41,17,104
+3273145,RS Umum Hermina Arcamanik,Jawa Barat,Kota Bandung,Jl. A.H. Nasution No. 50 Antapani Kota Bandung,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,270,83,545
+3276167,RS Primaya Depok,Jawa Barat,Kota Depok,Jl. H. Dimun Raya RT.001 RW.024 Sukamaju Kec. Cilodong,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,111,45,0
+1275918,RS Khusus Ginjal Rasyida,Sumatera Utara,Kota Medan,Jl D.I Panjaitan No. 144 Medan Kel. Sei Sikambing D Kec. Medan Petisah,Rumah Sakit Khusus Ginjal,C,Non BLU/BLUD,Perusahaan,69,22,184
+1376015,RS Umum Daerah Dr. Adnaan WD,Sumatera Barat,Kota Payakumbuh,"Jl. AIS Nasution 25,Balai Kaliki Payakumbuh",Rumah Sakit Umum,C,BLUD,Pemkot,179,71,596
+1471226,RS Umum  Awal Bros Pekanbaru,Riau,Kota Pekanbaru,"Jl Jend. Sudirman No.117, Kelurahan Tangkerang Selatan, Kecamatan Bukit Raya - Riau, Kode Pos 28282",Rumah Sakit Umum,A,Non BLU/BLUD,SWASTA/LAINNYA,371,134,1255
+1405017,RS Umum Daerah Tualang,Riau,Siak,Jl. Raya Perawang Minas Km. 10 Kelurahan Perawang Barat Kecamatan Tualang,Rumah Sakit Umum,D,BLUD,Pemkab,60,36,125
+3278021,RS Ibu dan Anak Bunda Aisyah,Jawa Barat,Kota Tasikmalaya,Jl. RE. Martadinata No. 200 B Cipedes Kota Tasikmalaya,Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,SWASTA/LAINNYA,67,25,44
+1110102,RS Umum Telaga Bunda,Aceh,Bireuen,"Jl. Peutua Banta 7, Gampong Bireuen Meunasah Blang",Rumah Sakit Umum,D,Non BLU/BLUD,Organisasi Sosial,50,39,186
+3372238,RS PKU Muhammadiyah Sampangan Surakarta,Jawa Tengah,Kota Surakarta,"Semanggi RT 002 RW 009, Pasar Kliwon, Surakarta",Rumah Sakit Umum,D,Non BLU/BLUD,Organisasi Islam ,62,35,64
+1471382,RS Umum  Pekanbaru Medical Center,Riau,Kota Pekanbaru,"Jl Lembaga Pemasyarakatan No.25, Gobah Pekanbaru",Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,100,87,260
+3275017,RS Karunia Kasih,Jawa Barat,Kota Bekasi," Jl. Raya Jatiwaringin No.133, Pd Gede Bekasi",Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,104,25,180
+3175410,RS Umum Pekerja,DKI Jakarta,Kota Jakarta Utara,Jl. Raya Cakung Cilincing RT 002 RW 001 Kel. Sukapura Kec. Cilincing - Jakarta Utara ,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,172,48,107
+3278081,RS Umum Prasetya Bunda,Jawa Barat,Kota Tasikmalaya,"Jl. Ir. H. Juanda No.1 RT03/RW03, Kelurahan Panyingkiran, Kecamatan Indihiang, Kota Tasikmalaya, Provinsi Jawa Barat, 46411",Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,106,29,277
+1374024,RS Umum Ibnu Sina Padang Panjang,Sumatera Barat,Kota Padang Panjang,"Jl. Soekarno-Hatta No. 17, Kel. Bukit Surungan, Kec. Padang Panjang Barat",Rumah Sakit Umum,D,Non BLU/BLUD,Organisasi Islam ,50,31,153
+1473024,RS Pertamina Dumai,Riau,Kota Dumai,"Jl Raya Bukit Datuk,Dumai",Rumah Sakit Umum,D,Non BLU/BLUD,BUMN,77,15,79
+1309023,RS Islam Ibnu Sina Panti Yarsi ,Sumatera Barat,Pasaman,Jl. Lintas Medan Bukittinggi Kampung Cengkeh No. 86 Panti,Rumah Sakit Umum,D,Non BLU/BLUD,SWASTA/LAINNYA,67,28,87
+2071056,RS Umum Camatha Sahidya,Kepulauan Riau,Kota Batam,"Jl. Jend. A. Yani No.8, PanbiL - Kec. Sei Beduk, Kota Batam, Kepulauan Riau",Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,121,40,194
+3205026,RS Umum Intan Husada,Jawa Barat,Garut,Jl. Suherman Nomor 72 Desa Tarogong Kec. Tarogong Kidul Kabupaten Garut 44151 Provinsi Jawa Barat,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,99,35,246
+1871442,RS Ibu dan Anak Puri Betik Hati,Lampung,Kota Bandar Lampung,Jln. Pajajaran No 109 Jagabaya II Wayhalim,Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,Perusahaan,73,8,145
+1607017,RS Bunda Medika Jakabaring,Sumatera Selatan,Banyuasin,Jl. Gubernur H.A. Bastari Jakabaring Desa Sungai Kedukan Kecamatan Rambutan,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,164,25,55
+3201024,RS Paru Dr. M. Goenawan Partowidigdo,Jawa Barat,Bogor,"Jl. Raya Puncak KM. 83 Kotak Pos 28, Cisarua - Bogor 16750",Rumah Sakit Khusus Paru,A,BLU,Kemkes ,175,43,475
+3271139,RS Umum Trimitra,Jawa Barat,Bogor,"Jl. Raya Jakarta Bogor Km.43, Kelurahan Pabuaran, Kecamatan Cibinong -  Kabupaten Bogor, ProvinsiÂ Jawa Barat",Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,110,49,173
+1674005,RS Ibu dan Anak Dwi Sari,Sumatera Selatan,Kota Lubuk Linggau,"Jl. Yos Sudarso No. 2 RT. 03, Watervang, Kec. Lubuklinggau Timur I, Kota Lubuklinggau, Provinsi Sumatera Selatan",Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,Perorangan,93,16,129
+1971006,RS Ibu dan Anak Rona,Kepulauan Bangka Belitung,Kota Pangkal Pinang,Jl. KH. Hasan Basri Sulaiman No. 20 RT. 01 RW. 01 Kel. Gedung Nasional Kec. Taman Sari Pangkalpinang,Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,SWASTA/LAINNYA,24,15,48
+1109031,RS Islam Ibnu Sina Sigli,Aceh,Pidie,"Jl Lingkar Keunire no 21-24, Gampong Cot",Rumah Sakit Umum,D,Non BLU/BLUD,SWASTA/LAINNYA,72,31,196
+1671341,RS Ibu dan Anak Marissa Palembang,Sumatera Selatan,Kota Palembang,"JL.KAPTEN ABDULLAH NO.1212 RT.18 RW. 07 KELURAHAN TALANG BUBUK, KECAMATAN PLAJU",Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,Organisasi Sosial,25,13,29
+1375014,RS Umum Daerah Dr. Achmad Mochtar,Sumatera Barat,Kota Bukittinggi,Jl. Dr. A. Rivai Kec. Guguak Panjang Bukittingi,Rumah Sakit Umum,B,BLUD,Pemprop,311,107,583
+3172050,RS Pusdikkes,DKI Jakarta,Kota Jakarta Timur,"Jl. Raya Bogor Km. 20, Kramat Jati, Jakarta Timur",Rumah Sakit Umum,C,Non BLU/BLUD,TNI AD,126,33,198
+1804013,RS Ibu dan Anak Mawar,Lampung,Lampung Timur,"Jalan Lintas Timur Plangkawati 1, Desa Labuhan Ratu VII Kec. Labuhan Ratu Kab. Lampung Timur, Provinsi Lampung",Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,SWASTA/LAINNYA,29,16,44
+1610003,RS Umum Daerah Kabupaten Ogan Ilir,Sumatera Selatan,Ogan Ilir,Komplek Perkantoran Terpadu (KPT) Pemerintah Daerah Kabupaten Ogan Ilir Desa Sejaro Sakti Kecamatan Indralaya Kabupaten Ogan Ilir Provinsi Sumatera Selatan,Rumah Sakit Umum,C,BLUD,Pemkab,100,33,336
+1604032,RS Ibu dan Anak Adellia Graha Medika ,Sumatera Selatan,Lahat,Jl. Letnan Marzuki Ruko 59-59 Simpang Kodim Lama Kel. Pasar Lama Kec. Lahat,Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,SWASTA/LAINNYA,30,11,0
+1171096,RS Umum Harapan Bunda Banda Aceh,Aceh,Kota Banda Aceh,"Jl. Teuku Umar No. 181-211, Kel. Setui, Kec. Baiturrahman",Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,154,32,379
+3171784,RS Yadika Kebayoran Lama,DKI Jakarta,Kota Jakarta Selatan,Jl. Ciputat Raya No. 5  ,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,101,27,138
+1601089,RS Ibu dan Anak Prima Qonita,Sumatera Selatan,Ogan Komering Ulu,"Jl. Pahlawan Kemarung No. 27 Kec. Baturaja Timur, Kab. Ogan Komering Ulu, Prov. Sumatera Selatan ",Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,Perusahaan,31,27,29
+1371316,RS Jiwa Prof. Dr. Hasan Basri Saanin Datuk Tan Par,Sumatera Barat,Kota Padang,"Jl. Raya Ulu Gadut, Padang",Rumah Sakit Khusus Jiwa,A,BLUD,Pemprop,268,43,321
+3273405,RS Umum Daerah Kota Bandung,Jawa Barat,Kota Bandung,"  Jalan Rumah Sakit No. 22, Kelurahan Pakemitan, Kec. Cinambo",Rumah Sakit Umum,B,BLUD,Pemkot,213,38,358
+3216447,RS Ibu dan Anak Nurul Annisa,Jawa Barat,Bekasi,Jl. Raya Cibarusah Rt 004/003 Desa Sukaresmi  Kec. Cikarang Selatan,Rumah Sakit Khusus Ibu dan Anak,D,Non BLU/BLUD,SWASTA/LAINNYA,17,4,0
+1275888,RS Umum Martha Friska Multatuli,Sumatera Utara,Kota Medan,Jl Multatuli Komplek Taman Multatuli Indah No.1 Medan,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,130,98,203
+1377008,RS Ibu dan Anak Citra Aguswar Medical Center,Sumatera Barat,Kota Pariaman,"Jl. M. Rasyid No.30 Desa Rambai, Kec. Pariaman Selatan, Kota Pariaman, Sumatera Barat",Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,SWASTA/LAINNYA,32,16,37
+3172753,RS Umum Antam Medika,DKI Jakarta,Kota Jakarta Timur,"Jl. Pemuda Raya No. 1A, Kelurahan Jatinegara Kaum, Kecamatan Pulo Gadung, Kota Jakarta Timur, Provinsi DKI Jakarta",Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,110,91,349
+3174515,RS Khusus Mata Jakarta Eye Center Kedoya,DKI Jakarta,Kota Jakarta Barat,"Jl. Terusan Arjuna Utara No.1, Kedoya Sel., Kec. Kb. Jeruk, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11520",Rumah Sakit Khusus Mata,A,Non BLU/BLUD,Perusahaan,25,31,242
+1371422,RS Khusus Bedah Ropanasuri,Sumatera Barat,Kota Padang,"Jl. Aur No.8, Ujung Gurun, Padang Barat",Rumah Sakit Khusus Bedah,C,Non BLU/BLUD,Organisasi Sosial,29,26,165
+2003011,RS Umum Daerah Natuna,Kepulauan Riau,Natuna," Jl. H.Ali Murtopo,Natuna",Rumah Sakit Umum,C,BLUD,Pemkab,140,41,360
+3207012,RS Umum Daerah Kab. Ciamis,Jawa Barat,Ciamis,   Jl. Rumah Sakit No.76 Ciamis,Rumah Sakit Umum,C,BLUD,Pemkab,290,73,1039
+1811013,RS Mesuji Healthcare Center,Lampung,Mesuji,"Jl. Jendral Sudirman, Kel. Simpang Mesuji, Kec. Simpang Pematang",Rumah Sakit Umum,D,Non BLU/BLUD,SWASTA/LAINNYA,60,21,0
+1671325,RS Hermina Palembang,Sumatera Selatan,Kota Palembang,JL. BASUKI RAHMAT NO 897 RT 897 RT 11 RW 003 PALEMBANG,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,250,105,421
+1503039,RS Langit Golden Medika,Jambi,Sarolangun,Jl. Lintas Sumatera KM. 02 Simpang MAN Aur Gading Sarolangun,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,101,24,205
+3276169,RS Umum Anak Negeri Hospital,Jawa Barat,Kota Depok,"Jl. Raya Keadilan No. 16 Kp. Rawa Denok RT/RW 04/12 Kel. Rangkapan Jaya Baru, Kec. Pancoran Mas",Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,96,28,0
+3201271,RS Islam Aysha ,Jawa Barat,Bogor,Perumahan Acropolis RT. 006 RW. 018 Blok MF Kel. Karadenan Kec. Cibinong Kab. Bogor 16913,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,126,29,0
+1108017,RS Umum Ibnu Sina,Aceh,Aceh Besar,"Jl. Banda Aceh-Medan Km 25,5 Kecamatan Indrapuri, Kabupaten Aceh Besar, Provinsi Aceh. ",Rumah Sakit Umum,D,Non BLU/BLUD,SWASTA/LAINNYA,63,33,67
+1223005,RS Tiga Bersaudara,Sumatera Utara,Labuhan Batu Utara,Jl. Lintas Sumatera Utara Kampung Pajak Kec NA IX X,Rumah Sakit Umum,D,BLU,Perorangan,70,17,32
+3171804,RS Khusus Mata Nusantara,DKI Jakarta,Kota Jakarta Selatan,Jl. R.A. Kartini No. 99,Rumah Sakit Khusus Mata,C,Non BLU/BLUD,SWASTA/LAINNYA,25,27,92
+3171790,RS Umum Daerah Tebet,DKI Jakarta,Kota Jakarta Selatan,"Jl. Prof. Dr. Soepomo, SH. No. 54, Tebet, Jakarta Selatan",Rumah Sakit Umum,C,BLUD,Pemprop,100,26,262
+1107015,RS Umum Montella,Aceh,Aceh Barat,"Jl. Beringin jaya ,  kel.  seunubok Kec. Johan pahlawan , kabupaten aceh barat,  Aceh 23611",Rumah Sakit Umum,D,Non BLU/BLUD,SWASTA/LAINNYA,51,16,55
+1806039,RS Medika Insani,Lampung,Lampung Utara,Jl. Sumber Jaya No. 667 Desa Tanjung Baru Kecamatan Bukit Kemuning Kabupaten Lampung Utara,Rumah Sakit Umum,C,BLU,SWASTA/LAINNYA,107,25,115
+3172735,RS Jiwa Islam Klender,DKI Jakarta,Kota Jakarta Timur,"Jl. Bunga Rampai X, Perumnas Klender , Malaka Jaya Kecamatan Duren Sawit Kota Administrasi Jakarta Timur, Provinsi DKI Jakarta",Rumah Sakit Khusus Jiwa,C,Non BLU/BLUD,Organisasi Islam ,37,19,11
+3173696,RS Umum Bunda Jakarta,DKI Jakarta,Kota Jakarta Pusat,Jl. Teuku Cik Ditiro No. 21 Menteng,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,101,65,180
+3215067,RS Umum Proklamasi,Jawa Barat,Karawang,"Jl. Raya Proklamasi KM. 2 Rengasdengklok, Karawang",Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,115,52,460
+3204169,RS Muhammadiyah Bandung Selatan,Jawa Barat,Bandung,Jl. Raya laswi RT. 02 RW. 12 Desa Ciheulang Kec. Ciparay,Rumah Sakit Umum,D,Non BLU/BLUD,Organisasi Islam ,64,31,0
+1212185,RS Umum Pancur Batu,Sumatera Utara,Deli Serdang,"Jl. Jamin Ginting KM. 17,5 Desa Tengah Kec. Pancur Batu",Rumah Sakit Umum,C,BLUD,Pemkab,110,21,72
+1212174,RS Umum Keliat,Sumatera Utara,Deli Serdang,Jl Sutan Arab No. 35 Dusun 2 Klumpang Kampung ,Rumah Sakit Umum,D,Non BLU/BLUD,Organisasi Sosial,50,15,36
+3315073,RS Marganingsih,Jawa Tengah,Grobogan,"Jl. Raya Purwodadi Blora KM. 5 RT. 01 RW. 03, Dusun Plosonambangan, Desa Rejosari, Kecamatan Grobogan, Kabupaten Grobogan, Provinsi Jawa Tengah 58152",Rumah Sakit Umum,D,Non BLU/BLUD,Perorangan,69,9,0
+3205039,RS Umum Nurhayati Cikajang,Jawa Barat,Garut,"Jl. Raya Cikajang RT 005 RW 001, Kel. Girijaya, Kec. Cikajang",Rumah Sakit Umum,D,Non BLU/BLUD,SWASTA/LAINNYA,65,19,0
+1571136,RS Jiwa Daerah Provinsi Jambi,Jambi,Kota Jambi,"Jl. Dr. Purwadi KM 9,5 Kelurahan Aur Kenali Kecamatan Telanaipura Jambi 36129",Rumah Sakit Khusus Jiwa,B,BLUD,Pemprop,240,28,399
+1473081,Naray Hospital,Riau,Kota Dumai,"Jl. Dr. Wahidin No. 98 â€“ 99, Kel. Purnama, Kec. Dumai Barat, Kota Dumai Riau",Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,108,22,0
+1203044,RS Umum Daerah Gunung Tua,Sumatera Utara,Padang Lawas Utara,Jl Raya gunung Tua - Binangan KM 6 Aek Haruaya,Rumah Sakit Umum,C,Non BLU/BLUD,Pemkab,104,58,479
+3216386,RS Amanda Cikarang Selatan,Jawa Barat,Bekasi,Jln. Raya Serang No. 83 Desa Serang Kecamatan Cikarang Selatan Kabupaten Bekasi,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,135,32,211
+1473079,RS Graha Yasmine,Riau,Kota Dumai,"Jl. Marlan Jaya, Bukit Datuk, Kec. Dumai Selatan, Kota Dumai",Rumah Sakit Umum,D,Non BLU/BLUD,SWASTA/LAINNYA,52,24,0
+3276152,RS Umum Citra Medika Depok,Jawa Barat,Kota Depok,"Jl. Raya Kalimulya No. 68, RT 6 RW 7, Kel. Kalimulya Kec. Cilodong",Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,101,29,122
+2071057,RS Ibu dan Anak Frisdhy Angel,Kepulauan Riau,Kota Batam,Jl. Raden Patah Blok B No. 1-3 Lubuk Baja Kota,Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,Perusahaan,36,19,61
+3214037,RS Umum Holistic Purwakarta,Jawa Barat,Purwakarta,"Jl. Terusan Kapten Halim KM.09 Salamulya, Pondoksalam, Purwakarta",Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,130,32,126
+3201232,RS Umum Daerah Cileungsi,Jawa Barat,Bogor," Jl. Raya Cileungsi - Jonggol KM. 10 Cipeucang, Kecamatan Cileungsi",Rumah Sakit Umum,B,BLUD,Pemkab,299,38,213
+1606011,RS Umum Daerah Sekayu,Sumatera Selatan,Musi Banyuasin,Jl. Bupati Oesman Bakar Lingkungan I Kel. Kayuara Kec. Sekayu Kab.Musi Banyuasin,Rumah Sakit Umum,B,BLUD,Pemkab,321,101,943
+1102016,RS Umum Daerah Aceh Singkil,Aceh,Aceh Singkil,Jl. Rimo-Singkil Km. 8 Desa Gunung Lagan Kec. Gunung Meriah,Rumah Sakit Umum,C,BLUD,Pemkab,101,32,566
+1109029,RS Umum Citra Husada,Aceh,Pidie,Jl. Prof. A. Majid Ibrahim Kelurahan Lampeudeu Baroh Kecamatan  Pidie. Kabupaten Pidie. Provinsi Aceh.,Rumah Sakit Umum,D,Non BLU/BLUD,Perusahaan,89,75,159
+3275057,RS Umum Karya Medika Bantar Gebang,Jawa Barat,Kota Bekasi,"Jl. Raya Narogong km. 11 Pangkalan 1A, Bantar Gebang Bekasi",Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,100,32,142
+1116011,RS Umum Daerah Teuku Umar Kabupaten Aceh Jaya,Aceh,Aceh Jaya,"Jln. Ali Gunong, Lr. PMI No. 1, Calang, Kec. Krueng Sabee Kabupaten Aceh Jaya Propinsi Aceh",Rumah Sakit Umum,C,BLUD,Pemkab,107,23,406
+3173120,RS Khusus Ibu Anak Bunda Jakarta,DKI Jakarta,Kota Jakarta Pusat,Jl. Teuku Cik Ditiro No. 28 Menteng,Rumah Sakit Khusus Ibu dan Anak,B,Non BLU/BLUD,Perusahaan,61,60,463
+1509042,RS Umum Daerah Rantau Ikil,Jambi,Bungo,Desa Rantau Ikil Kec. Jujuhan Kab. Bungo,Rumah Sakit Umum,D,Non BLU/BLUD,Pemkab,20,8,0
+3201250,RS Helsa Citeureup,Jawa Barat,Bogor,"Jl. Mayor Oking Jaya Atmaja No. 92A, Ds. Karang Asem Barat, Kec. Citeureup",Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,115,23,87
+3172750,RS Ibu dan Anak Resti Mulya,DKI Jakarta,Kota Jakarta Timur,Jl. Pahlawan Komarudin no. 05 penggilingan - Cakung,Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,Perusahaan,75,18,56
+1212179,RS Umum Citra Medika,Sumatera Utara,Deli Serdang,Jl Medan-Bt Kuis No 377 Pasar X Desa Bandar Klippa,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,118,22,177
+1275921,RS Khusus Bedah Setia Budi,Sumatera Utara,Kota Medan,"Jl. Mesjid No. 3 Kelurahan Tanjung Rejo, Kecamatan Medan Sunggal, Kota Medan, Sumatera Utara Kode Pos 20122",Rumah Sakit Khusus Bedah,C,Non BLU/BLUD,Perusahaan,28,35,91
+1404025,RS Umum  Efarina,Riau,Pelalawan,Jl Lintas Timur No.1 Pangkalan Kerinci Riau,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,201,35,196
+3172061,RS Angkatan Udara dr. Esnawan Antariksa,DKI Jakarta,Kota Jakarta Timur,"Jl. Merpati No. 2 Halim Perdana Kusuma, Jakarta",Rumah Sakit Umum,B,BLU,TNI AU,203,122,725
+1208060,RS Umum Lina,Sumatera Utara,Asahan,Jl. Lintas Sumatera Lingkungan II Kelurahan Aek Loba Pekan Kecamatan Aek Kuasan Kabupaten Asahan,Rumah Sakit Umum,D,Non BLU/BLUD,Perorangan,50,18,37
+1205061,RS Umum HKBP Balige,Sumatera Utara,Toba Samosir,"Jl. Gereja No.17, Balige",Rumah Sakit Umum,C,BLU,Organisasi Protestan,162,26,283
+3216402,RS Umum Anna Medika,Jawa Barat,Kota Bekasi,"Jl. Raya Perjuangan No.45, RT.003/RW.003, Harapan Baru, Kec. Bekasi Utara, Kota Bekasi, Jawa Barat (17123)",Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,116,53,468
+3213049,RS Khusus Ibu dan Anak Grha Mutiara,Jawa Barat,Subang,Jl. Brigjen Katamso No. 4 Subang  41212 Kp. Sukawening RT. 62 RW. 20 Kelurahan Cigadung Kecamatan Subang Kabupaten Subang Provinsi Jawa Barat,Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,Perusahaan,33,11,44
+3275039,RS Umum Masmitra,Jawa Barat,Kota Bekasi," Jl. Kelurahan Jati Makmur No.40, Pondok Gede Kota Bekasi",Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,103,41,156
+3374390,RS Cepoko,Jawa Tengah,Kota Semarang,"Jl. Kolonel R. W. Sugiarto KM. 16 RT.05 RW.01, Kel. Cepoko, Kec. Gunungpati",Rumah Sakit Umum,D,Non BLU/BLUD,SWASTA/LAINNYA,50,20,0
+1405015,RS Umum Daerah Tengku Rafi'an Siak Sri Indrapura,Riau,Siak,"Jl Raja Kecik No.1 Kampung dalam,Siak Sri Indrapura",Rumah Sakit Umum,C,BLUD,Pemkab,170,41,864
+1274058,RS Bhayangkara Tk.III Kota Tebing Tinggi,Sumatera Utara,Kota Tebing Tinggi,Jl Pahlawan No 17,Rumah Sakit Umum,C,BLU,POLRI,137,36,354
+3216399,RS DKH Cikarang Barat,Jawa Barat,Bekasi,"Jl. Raya Jatiwangi Ds. Cikedokan  001/001 Cikarang Barat, Kab. Bekasi Jawa Barat",Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,104,26,37
+3217133,RS Ibu dan Anak Buah Hati,Jawa Barat,Bandung Barat,Jl. Grand Hotel No. 66  RT. 005 RW. 006 Desa Lembang Kec. Lembang Kab. Bandung Barat,Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,SWASTA/LAINNYA,45,26,0
+3173014,RSUPN Dr. Cipto Mangunkusumo,DKI Jakarta,Kota Jakarta Pusat,Jl. Diponegoro 71 Jakarta Pusat,Rumah Sakit Umum,A,BLU,Kemkes ,1542,81,6325
+3275392,RS Primaya Bekasi Barat,Jawa Barat,Kota Bekasi,"Jl. KH. Noer Alie Kav. 17-18 (Kalimalang), Kel. Kayuringin Jaya, Kec. Bekasi Selatan",Rumah Sakit Umum,B,Non BLU/BLUD,Perusahaan,250,121,558
+1505016,RS Umum Daerah Ahmad Ripin,Jambi,Muaro Jambi,Jln. Lintas Timur Komp. Perkantoran Bukit Cinto Kenang. Kelurahan  Sengeti. Kecamatan  Sekernan. Kabupaten Muaro Jambi. Provinsi Jambi,Rumah Sakit Umum,C,BLUD,Pemkab,114,29,238
+3274111,RS Umum Muhammadiyah,Jawa Barat,Kota Cirebon,Jl. Dr. Wahidin Sudirohusodo No.79 Cirebon,Rumah Sakit Umum,D,Non BLU/BLUD,Organisasi Islam ,49,13,65
+1173045,RS Cut Nyak Dhien Langsa,Aceh,Kota Langsa,Jl. T.M. Bachrun No.1. Kabupaten Kota Langsa Provinsi Aceh,Rumah Sakit Umum,D,Non BLU/BLUD,Organisasi Sosial,68,16,79
+3214034,RS Umum Rama Hadi,Jawa Barat,Purwakarta,Jl.Raya Sadang - Subang RT 17/04 Desa Ciwangi Kec. Bungursari Kab. Purwakarta,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,149,91,330
+3215158,RS Umum Fikri Medika,Jawa Barat,Karawang,Jl. Raya Kosambi - Telagasari KM 03 Klari Karawang,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,193,57,243
+1709038,RS Umum Daerah Bengkulu Tengah,Bengkulu,Bengkulu Tengah,"   Jl. Raya Bengkulu - Kepahiang  Km.27,5 Desa Durian Demang Kecamatan Karang Tinggi, Kabupaten Bengkulu Tengah, Propinsi Bengkulu 38385",Rumah Sakit Umum,D,BLUD,Pemkab,64,31,269
+1108015,RS Umum Daerah Kabupaten Aceh Besar,Aceh,Aceh Besar,"Jl. Banda Aceh-Medan Km. 25 Desa Sinyeu, Kec. Indrapuri",Rumah Sakit Umum,C,Non BLU/BLUD,Pemkab,101,23,262
+1608051,RS Umum Daerah Muara Dua,Sumatera Selatan,Ogan Komering Ulu Selatan,"Jl. Raya Ranau Bumi Agung Jaya, Kecamatan Buay Rawan, Kabupaten Ogan Komering Ulu Selatan, Provinsi Sumatera Selatan ",Rumah Sakit Umum,D,BLUD,Pemkab,105,26,431
+1377005,RS Umum Tamar Medical Centre,Sumatera Barat,Kota Pariaman,Jalan Basuki Rahmat No. 1 Kelurahan Karan Aur Kecamatan Pariaman Tengah,Rumah Sakit Umum,D,Non BLU/BLUD,SWASTA/LAINNYA,68,26,101
+3204137,RS Kartini,Jawa Barat,Kota Bandung,Jl. Pahlawan No. 48  Kel. Neglasari  Kec. Cibeunying Kaler Kota Bandung Propinsi Jawa Barat 40124,Rumah Sakit Umum,D,Non BLU/BLUD,SWASTA/LAINNYA,63,72,0
+1275702,RS Umum Sri Ratu,Sumatera Utara,Kota Medan,"Jln. Nibung Raya No.204-212 Kel. Petisah Tengah, Kec.Medan Petisah, Kota Medan, Prov.Sumatera Utara",Rumah Sakit Umum,D,Non BLU/BLUD,Organisasi Sosial,77,15,47
+3216445,RS EMC Pekayon,Jawa Barat,Kota Bekasi,Jl. Pulo Ribung RT. 001 RW. 021 Kelurahan Pekayon Jaya Kecamatan Bekasi Selatan Kota Bekasi,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,103,42,106
+1275012,RS Umum Daerah H. Bachtiar Djafar,Sumatera Utara,Kota Medan,"JL. K.L. YOS SUDARSO KM. 18,5 KEL. PEKAN LABUHAN KEC. MEDAN LABUHAN KOTA MEDAN PROV. SUMATERA UTARA - 20253",Rumah Sakit Umum,C,Non BLU/BLUD,Pemkot,100,25,0
+3204090,RS Umum Daerah Oto Iskandar Di Nata,Jawa Barat,Bandung,"Jl. Raya Gading Tutuka, Kp. Cingcin Kolot, RT 01 RW 17, Desa Cingcin, Kec. Soreang, Kab. Bandung, Provinsi Jawa Barat",Rumah Sakit Umum,B,BLUD,Pemkab,259,37,528
+1275011,RS Umum Mitra Medika Premiere,Sumatera Utara,Kota Medan,Jl. Letjen S. Parman No. 236 Kel. Petisah Tengah  Kec. Medan Petisah,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,152,60,0
+1707026,RS Umum Daerah Lebong,Bengkulu,Lebong,"Jln. Muara Aman - Curup, Desa Muning Agung , Kecamatan Lebong Sakti, Kabupaten Lebong , Provinsi Bengkulu",Rumah Sakit Umum,C,BLUD,Pemkab,102,28,158
+3273560,RS Khusus Jantung dan Pembuluh Darah Melinda Cardio Vascular Center,Jawa Barat,Kota Bandung,"Jl. Dr. Cipto No. 11,  RT 004 RW 002 Kel. Pasirkaliki Kec. Cicendo",Rumah Sakit Khusus Jantung,C,Non BLU/BLUD,SWASTA/LAINNYA,31,45,0
+1902010,RS Umum Daerah dr. H. Marsidi Judono,Kepulauan Bangka Belitung,Belitung,"Jl. Jend. Sudirman Km 5,5 Desa Aik Rayak Tanjungpandan Kabupaten Belitung Provinsi Kepulauan Bangka Belitung",Rumah Sakit Umum,C,BLUD,Pemkab,177,70,617
+3201035,RS Umum Bhakti Yudha,Jawa Barat,Kota Depok,Jl. Raya Sawangan No. 2A Depok,Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,118,52,514
+1371451,RS Ibu dan Anak Cicik,Sumatera Barat,Kota Padang,Jl. Dr.Sutomo No 94 Padang,Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,SWASTA/LAINNYA,32,26,136
+3174420,RS Umum Eka Permata Hijau,DKI Jakarta,Kota Jakarta Barat,Jl. Kebayoran Lama  No.64 Jakarta Barat,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,102,101,212
+3305033,RS Umum Palang Biru Gombong,Jawa Tengah,Kebumen,Jl. Yos Sudarso Timur Desa Kedungpuji Gombong,Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,119,36,264
+3275068,RS Umum Daerah Bantar Gebang,Jawa Barat,Kota Bekasi,Jl. Raya Siliwangi KM 10 Rt 04 Rw 04 Kel. Bantar Gebang Kota Bekasi ,Rumah Sakit Umum,D,BLUD,Pemkot,69,37,4
+3213047,RS Umum Haji Syaiful Anwar,Jawa Barat,Subang,Jl. Raya Cipunagara RT. 39 RW. 10 Desa Kamarung Kecamatan Pagaden Kabupaten Subang Provinsi Jawa Barat,Rumah Sakit Umum,D,Non BLU/BLUD,SWASTA/LAINNYA,55,24,42
+3327049,RS Umum Comal Baru,Jawa Tengah,Pemalang,Jl. Comal Baru Ujunggede Ampelgading,Rumah Sakit Umum,D,Non BLU/BLUD,SWASTA/LAINNYA,59,21,100
+1609012,RS Islam At-Taqwa Gumawang,Sumatera Selatan,Ogan Komering Ulu Timur,"Jl. Inspeksi Irigasi Komering, Desa Tanah Merah, Kecamatan Belitang Madang Raya, Kabupaten Ogan Komering Ulu Timur, Provinsi Sumatera Selatan",Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,175,21,454
+3216424,RS Ibu dan Anak Gizar,Jawa Barat,Bekasi,"Jl. Villa Mutiara Cikarang 1, Ruko Pasadena Blok RA No 3, 5 & 6 Ciantra Kec. Cikarang Selatan Kab. Bekasi Provinsi Jawa Barat",Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,Perusahaan,39,19,9
+3275053,RS Umum Taman Harapan Baru,Jawa Barat,Kota Bekasi,Jl. Kaliabang Tengah No. 2 RT 004 / RW 023 Kel. Pejuang Kec. Medan Satria - kota bekasi 17131,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,95,36,203
+1223002,RS Umum Daerah  Aek Kanopan,Sumatera Utara,Labuhan Batu Utara,Jl. Lintas Sumatera Desa Sidua-dua Kec. Kualuh Selatan Kab. Labuhan Batu Utara Provinsi Sumatera Utara,Rumah Sakit Umum,C,Non BLU/BLUD,Pemkab,120,26,272
+1375053,RS Umum Daerah Kota Bukittinggi,Sumatera Barat,Kota Bukittinggi,"Jl. By Pass Kubu Gulai Bancah RT.006  RW.002, Kelurahan Kubu Gulai Bancah, Kecamatan Mandiangin Koto Selayan, Kota Bukittinggi ,Provinsi Sumatera Barat",Rumah Sakit Umum,C,BLUD,Pemkot,100,82,215
+1171121,RS Ibu dan Anak Pemerintah Aceh,Aceh,Kota Banda Aceh,Jl. Prof. A. Madjid Ibrahim I No. 3 Punge Jurong Kec. Meuraxa,Rumah Sakit Khusus Ibu dan Anak,B,BLUD,Pemprop,108,29,453
+1405032,RS Umum Daerah Minas,Riau,Siak,"Jl. Yos Sudarso Km. 26, Minas, Siak",Rumah Sakit Umum,D,Non BLU/BLUD,Pemkab,50,11,0
+1373012,RS Umum Daerah Sawah Lunto,Sumatera Barat,Kota Sawah Lunto,"Jl. RA. Kartini No.18, Sawah Lunto Desa/Kelurahan Aur Mulio,  Kec.  Lembah Segar,  Kota Sawahlunto,  Provinsi Sumatera Barat,  Kode Pos 27418",Rumah Sakit Umum,C,BLUD,Pemkot,104,33,488
+3277018,RS Umum Mitra Anugrah Lestari,Jawa Barat,Kota Cimahi," Jl. Cibaligo No.76, Kel. Cigugur Tengah Kec. Cimahi Tengah ",Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,100,39,158
+3329101,RS Umum Dera As-Syifa,Jawa Tengah,Brebes,Jl. Merdeka No 191 Banjarharjo - Kabupaten Brebes,Rumah Sakit Umum,D,Non BLU/BLUD,SWASTA/LAINNYA,140,66,93
+1209021,RS Umum Laras Kabupaten Simalungun,Sumatera Utara,Simalungun,Jl. Desa Naga Jaya I Kec. Bandar Huluan Kab.Simalungun,Rumah Sakit Umum,C,Non BLU/BLUD,BUMN,98,42,112
+1212201,RS Dhillon,Sumatera Utara,Deli Serdang,"Jl. Dahlan Tanjung Komplek Graha Abadi Permai Tanjung Morawa, Deli Serdang",Rumah Sakit Umum,D,Non BLU/BLUD,SWASTA/LAINNYA,53,10,0
+3324038,RS Umum Baitul Hikmah,Jawa Tengah,Kendal,JL RAYA SOEKARNO HATTA KM 12 KECAMATAN GEMUH KABUPATEN KENDAL PROVINSI JAWA TENGAH,Rumah Sakit Umum,D,Non BLU/BLUD,Perusahaan,64,23,236
+3275094,RS Umum Mitra Keluarga Bekasi,Jawa Barat,Kota Bekasi,"Jl. Jend. Ahmad Yani - Kayuringin Jaya, Bekasi",Rumah Sakit Umum,B,Non BLU/BLUD,SWASTA/LAINNYA,205,56,712
+3207045,RS Umum Permata Bunda,Jawa Barat,Ciamis,Jl. Mr. Iwa Kusumasomantri No.1 Ciamis,Rumah Sakit Umum,D,Non BLU/BLUD,Organisasi Sosial,78,26,30
+1408079,RS Umum  Thursina,Riau,Bengkalis,Jl Hangtuah No. 93,Rumah Sakit Umum,D,Non BLU/BLUD,SWASTA/LAINNYA,54,25,35
+1225013,RS Pratama Lologolu Soguna Ba Zato,Sumatera Utara,Nias Barat,"Jl. Desa Lologolu, Kec. Mandrehe",Rumah Sakit Umum,D PRATAMA,Non BLU/BLUD,Pemkab,84,14,0
+3211027,RS Umum Harapan Keluarga,Jawa Barat,Sumedang,Jl Raya Cipacing - Rancaekek KM 20 Jatinangor Sumedang ,Rumah Sakit Umum,D,Non BLU/BLUD,Perusahaan,63,26,86
+1603090,RS Ibu dan Anak Karunia Indah Medika,Sumatera Selatan,Muara Enim,Jl. Mayor Tjik Agus Kiemas Lintas Kepur Muara Enim (Kawasan Perkantoran Islamic Center),Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,Perorangan,54,32,46
+1906014,RS Umum Daerah  Muhammad Zein,Kepulauan Bangka Belitung,Belitung Timur,Jl. Raya Manggar Gantung Desa Padang Kecamatan Manggar,Rumah Sakit Umum,C,BLUD,Pemkab,104,35,472
+1218125,RS Umum Daerah Sultan Sulaiman Syariful Alamsyah,Sumatera Utara,Serdang Bedagai,"Jl. Negara Km. 58 No. 315, Kecamatan Sei Rampah Kabupaten Serdang Bedagai, Provinsi Sumatera Utara",Rumah Sakit Umum,C,BLUD,Pemkab,148,36,317
+1210010,RS Umum Daerah Sidikalang,Sumatera Utara,Dairi,"Jl. Rumah Sakit No 19, Sidikalang",Rumah Sakit Umum,C,BLUD,Pemkab,150,26,431
+3209036,RS Paru Provinsi Jawa Barat,Jawa Barat,Cirebon,"  Jl. Pangeran Kejaksan PO.BOX 4 Desa Sidawangi, Kecamatan Sumber Kab. Cirebon",Rumah Sakit Khusus Paru,B,BLUD,Pemprop,102,44,215
+1904013,RS Umum Daerah Drs. H. Abu Hanifah,Kepulauan Bangka Belitung,Bangka Tengah,Komplek Perkantoran Terpadu Pemerintah Kabupaten Bangka Tengah Jl. Merdeka By Pass Koba,Rumah Sakit Umum,C,BLUD,Pemkab,101,83,412
+1671337,RS Ibu dan Anak Trinanda Palembang,Sumatera Selatan,Kota Palembang,Jl. RE. Martadinata No. 6-8 Palembang,Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,SWASTA/LAINNYA,25,9,25
+3275296,RS Umum Islam dr. Subki Abdulkadir,Jawa Barat,Kota Bekasi,"Jl. R.A. Kartini No.66,Bekasi",Rumah Sakit Umum,D,Non BLU/BLUD,Organisasi Sosial,51,21,73
+1203067,RS Bhayangkara Tk. IV  Batangtoru,Sumatera Utara,Tapanuli Selatan,Jl. Merdeka No. 17 Desa Hapesong Baru Kec. Batang Toru,Rumah Sakit Umum,D,Non BLU/BLUD,POLRI,23,9,0
+1771062,RS Tiara Sella,Bengkulu,Kota Bengkulu,Jl.S.Parman No.61 Kota Bengkulu,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,135,34,326
+1273107,RS Mata Siantar,Sumatera Utara,Kota Pematang Siantar,Jl. Kartini Nomor 18 Kelurahan Bantan Kecamatan Siantar Barat,Rumah Sakit Khusus Mata,C,Non BLU/BLUD,SWASTA/LAINNYA,16,3,38
+1111006,RS Umum Daerah dr. Muchtar Hasbi,Aceh,Aceh Utara,Jl. Medan Banda Aceh Alue Mudem Landing Lhoksukon,Rumah Sakit Umum,D PRATAMA,Non BLU/BLUD,Pemkab,28,13,0
+3213062,RS Hamori,Jawa Barat,Subang,"Jl. Raya Pagaden Subang Ds. jabong, Kec. Pagaden, Kab. Subang, Jawa Barat",Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,119,27,0
+3173051,RS Umum Sint Carolus,DKI Jakarta,Kota Jakarta Pusat,Jl. Salemba Raya No.41 Jakarta Pusat,Rumah Sakit Umum,B,Non BLU/BLUD,Organisasi Katholik,250,119,304
+3205023,RS Umum Nurhayati Garut,Jawa Barat,Garut,Jl. Jendral Sudirman No. 6 RT. 05 RW. 05 Desa Suci Kecamatan Karangpawitan Kabupaten Garut Provinsi Jawa Barat Indonesia,Rumah Sakit Umum,D,Non BLU/BLUD,Organisasi Sosial,112,44,88
+1471392,RS Umum  Universitas Riau,Riau,Kota Pekanbaru,"Kompleks Bina Widya KM 12,5 Simpang Baru, Panam",Rumah Sakit Umum,D,Non BLU/BLUD,Kementerian Lain,54,23,110
+3206083,RS Ibu dan Anak dr. Hj. Karmini EH,Jawa Barat,Kota Tasikmalaya,Jl.RSU No 56-58 Kel. Kahuripan Kec. Tawang Kota Tasikmalaya Provinsi Jawa Barat,Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,Organisasi Sosial,30,25,75
+3313022,RSAU dr. Siswanto Lanud Adi Soemarmo,Jawa Tengah,Karanganyar,"Jl. Tentara Pelajar - Colomadu, Karanganyar",Rumah Sakit Umum,D,Non BLU/BLUD,TNI AU,83,26,161
+1703046,RS Umum Daerah Lagita,Bengkulu,Bengkulu Utara,Jl. Pusat KTM Lagita Desa Urai Kecamatan Ketahun Kab Bengkulu Utara Provinsi Bengkulu,Rumah Sakit Umum,D,BLUD,Pemkab,50,33,141
+3173712,RS Umum Yarsi,DKI Jakarta,Kota Jakarta Pusat,Jl. Letjen Suprapto Kelurahan Cempaka Putih Timur Kecamatan Cempaka Putih Jakarta Pusat ,Rumah Sakit Umum,B,Non BLU/BLUD,Perusahaan,211,160,219
+3204173,RS Umum Daerah Bedas Arjasari,Jawa Barat,Bandung,Jl. Raya Banjaran Barat No. 596 Desa Batukarut Kec. Arjasari,Rumah Sakit Umum,D,Non BLU/BLUD,Pemkab,53,25,0
+3272025,RS Umum Bhayangkara Setukpa Lemdikpol,Jawa Barat,Kota Sukabumi,Jl. Aminta Azmali No. 59A Kota Sukabumi,Rumah Sakit Umum,C,BLU,POLRI,139,76,388
+3208060,RS Umum KMC Luragung,Jawa Barat,Kuningan,Dusun Rahayu RT.002/001 Desa Cirahayu Kec. Luragung Kab. Kuningan,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,145,20,133
+1223018,RS Sri Pamela Membang Muda,Sumatera Utara,Labuhan Batu Utara,"Jl. Lintas Sumatera Km. 224 Desa Perkebunan Membang Muda, Kec. Kualuh Hulu, Kab. Labuhanbatu Utara, Prov. Sumatera Utara.",Rumah Sakit Umum,D,Non BLU/BLUD,SWASTA/LAINNYA,56,22,0
+3173645,RS Menteng Mitra Afia,DKI Jakarta,Kota Jakarta Pusat,"Jl. Kalipasir No.9 Kel. Kebon Sirih, Kec. Menteng, Jakarta Pusat",Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,99,30,164
+1371446,RS Umum Bunda Padang,Sumatera Barat,Kota Padang,Jl. Proklamasi No. 37 Padang,Rumah Sakit Umum,C,Non BLU/BLUD,Perorangan,126,112,310
+3175416,RS Umum Daerah  Tanjung Priok,DKI Jakarta,Kota Jakarta Utara,Jl. Bugis No. 03 Kel. Kebon Bawang Kec. Tanjung Priok,Rumah Sakit Umum,D,BLUD,Pemprop,57,22,95
+1471146,RS Jiwa Tampan,Riau,Kota Pekanbaru,"Jl H.R. Subrantas Km.12,5 Pekanbaru",Rumah Sakit Khusus Jiwa,A,BLUD,Pemprop,284,29,441
+3201242,RS Ibu dan Anak Kenari Graha Medika,Jawa Barat,Bogor,Griya Kenari Mas Blok B2 Cileungsi Bogor,Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,SWASTA/LAINNYA,54,23,160
+1808018,RS Griya Medika Dompet Dhuafa,Lampung,Tulang Bawang,Jl. Ethanol Unit 2 Tunggal Warga Kec. Banjar Agung,Rumah Sakit Umum,D,Non BLU/BLUD,Perusahaan,56,21,35
+1472080,RS Awal Bros Dumai,Riau,Kota Dumai,"Jl. Jenderal Sudirman No. 88, RT 013 RW 000, Kel. Bintan, Kec. Dumai Kota",Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,145,41,0
+1505027,RS Umum Daerah Sungai Bahar,Jambi,Muaro Jambi,"Jl. Soekarno Hatta, Desa Suka Makmur, Kecamatan Sungai Bahar, Kabupaten Muaro Jambi, Provinsi Jambi",Rumah Sakit Umum,D,BLUD,Pemkab,51,15,152
+3206011,RS Umum Daerah dr. Soekardjo,Jawa Barat,Kota Tasikmalaya," Jl. Rumah Sakit 33 Tasikmalaya, Kel. Empangsari, Kec. Tawang, Kota Tasikmalaya, Provinsi Jawa Barat.",Rumah Sakit Umum,B,BLUD,Pemkot,465,39,392
+3209053,RS Umum Khalishah,Jawa Barat,Cirebon,"Jl. Dr. Setia Budi No.8 Desa Pegagan Kecamatan Palimanan, Kabupaten Cirebon, Provinsi Jawa Barat",Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,117,28,260
+1208056,RS Umum Setio Husodo,Sumatera Utara,Asahan,Jl SM. Raja No.67 Kisaran,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,111,22,157
+1872067,RS Umum Daerah Sumbersari Bantul,Lampung,Kota Metro,Jl. Jenderal Soeprapto No. 4 Kel. Sumbersari Kec. Metro Selatan ,Rumah Sakit Umum,D,BLUD,Pemkot,52,7,60
+1302013,RS Umum Daerah Tapan,Sumatera Barat,Pesisir Selatan,"Jalan Tapan - Padang , Kenagarian Bukit Buai Tapan, Kecamatan Basa Ampek Balai Tapan, Kabupaten Pesisir Selatan, Provinsi Sumatera Barat",Rumah Sakit Umum,D,Non BLU/BLUD,Pemkab,62,18,247
+3174518,RS Umum Daerah Kalideres,DKI Jakarta,Kota Jakarta Barat,"Jl. Bedugul Blok NA, RT.008 RW.012, Perumahan Daan Mogot Baru, Kelurahan Kalideres, Kecamatan Kalideres, Kota Jakarta Barat, Provinsi DKI Jakarta Kode Pos: 11840",Rumah Sakit Umum,C,BLUD,Pemprop,116,34,258
+1173023,RS Umum Cut Meutia,Aceh,Kota Langsa,"Jl. Garuda No. 1  Kebun Baru, Kec. Paya Bujok Seulemak, Langsa Baro, Kota Langsa, Aceh",Rumah Sakit Umum,C,Non BLU/BLUD,BUMN,113,18,36
+3202088,RS Primaya Sukabumi,Jawa Barat,Sukabumi,Jl. RA Kosasih No. 45 Kel. Sukaraja Kec. Sukaraja,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,111,37,98
+3175411,RS Umum Duta Indah,DKI Jakarta,Kota Jakarta Utara,Jl. Teluk Gong Raya No. 12 Kel. Pejagalan Kec. Penjaringan,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,107,34,244
+3374021,RS Umum St. Elisabeth Semarang,Jawa Tengah,Kota Semarang,"Jl. Kawi No.1,Semarang",Rumah Sakit Umum,B,Non BLU/BLUD,Organisasi Katholik,279,113,160
+1212183,RS Umum Kasih Insani,Sumatera Utara,Deli Serdang,Jl. Besar Namorambe No. 10 -15,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,100,30,10
+1371459,RS Khusus Mata Regina Eye Center,Sumatera Barat,Kota Padang,Jl. H. Agus Salim No. 11A Padang,Rumah Sakit Khusus Mata,C,Non BLU/BLUD,Perusahaan,16,16,86
+3201257,RS Umum Nuraida,Jawa Barat,Kota Bogor,Jl. Achmad Sobana No. 105 Kelurahan Tegal Gundil Kecamatan Bogor Utara Kota Bogor,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,100,27,72
+1571161,RS Ibu dan Anak Annisa,Jambi,Kota Jambi,Jl. Kabia No.4 RT. 01 Kebun Handil,Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,Perusahaan,73,26,117
+3204165,RS Hermina Soreang,Jawa Barat,Bandung,"Jl. Terusan Al Fathu No.9A, Sarilamping, Soreang, Kec. Soreang, Kabupaten Bandung, Jawa Barat 40911",Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,147,54,0
+1222002,RS Umum Daerah Kota Pinang,Sumatera Utara,Labuhan Batu Selatan,Jl Istana No. 26.  Kelurahan  Kotapinang Kabupaten LabuhanBatu Selatan Provinsi Sumatera Utara,Rumah Sakit Umum,C,BLUD,Pemkab,133,32,205
+3214033,RS Umum Asri Purwakarta,Jawa Barat,Purwakarta,Jl. Veteran No. 15,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,134,31,315
+3171796,RS Umum Petukangan,DKI Jakarta,Kota Jakarta Selatan,"Jl. Ciledug Raya No. 8A-B, Petukangan Selatan, Pesanggrahan",Rumah Sakit Umum,D,Non BLU/BLUD,SWASTA/LAINNYA,50,23,131
+3174508,RS Pondok Indah Puri Indah ,DKI Jakarta,Kota Jakarta Barat,"Jl. Puri Indah Raya,Blok S-2,Kel.Kembangan Selatan,Jakbar ",Rumah Sakit Umum,B,Non BLU/BLUD,SWASTA/LAINNYA,200,102,247
+1702015,RS Umum Daerah Kabupaten Rejang Lebong,Bengkulu,Rejang Lebong,Jalan  Jalur Dua Kelurahan Durian Depun  Kecamatan Merigi  Kabupaten  Kepahiang  Provinsi  Bengkulu  Kode  Pos 39371,Rumah Sakit Umum,C,BLUD,Pemkab,122,47,528
+1277027,RS Metta Medika,Sumatera Utara,Kota Padang Sidempuan,Jl. Sisingamangaraja No. 113 Padang Sidempuan,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,111,57,114
+1507013,RS Umum Daerah Suryah Khairuddin,Jambi,Tanjung Jabung Barat,"Jl. Lintas Timur  Kec. Merlung, Kab. Tanjung Jabung Barat",Rumah Sakit Umum,D,BLUD,Pemkab,58,17,181
+1113012,RS Umum Muhammad Ali Kasim,Aceh,Gayo Lues,"Jl. Pangur, Desa Pangur, Kecamatan Dabun Gelang",Rumah Sakit Umum,C,BLUD,Pemkab,159,24,640
+1109016,RS Umum Daerah TGK Chik Ditiro Sigli,Aceh,Pidie,Jl. Prof. A. Majid Ibrahim Sigli,Rumah Sakit Umum,B,BLUD,Pemkab,294,31,1949
+3275064,RS Mustika Medika Bekasi,Jawa Barat,Kota Bekasi,Jalan Kelapa Dua no 110 RT 07 RW 08 Kelurahan Padurenan Kecamatan Mustikajaya Kota Bekasi,Rumah Sakit Umum,D,Non BLU/BLUD,Perusahaan,65,29,36
+3324036,RS Umum Islam Kendal,Jawa Tengah,Kendal,"Jl. Ar Rahmah No.17, Desa/Kelurahan Ngasinan, Kec  Weleri, Kab. Kendal, Provinsi Jawa Tengah",Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Islam ,287,52,293
+3216389,RS Umum Hermina Galaxy,Jawa Barat,Kota Bekasi,jl. Gardenia Raya Blok BA I No.11 Grand Galaxy City Bekasi,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,114,73,549
+1471384,RS Awal Bros A. Yani,Riau,Kota Pekanbaru,Jln. Jend. A. Yani No. 73,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,201,100,417
+2071037,RS Umum Charis Medika,Kepulauan Riau,Kota Batam,Jl. R.Suprapto Blok D 1-9,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,127,20,83
+3208059,RS Umum Daerah Linggajati Kuningan,Jawa Barat,Kuningan,Jln. Raya Bandorasa Wetan - Cilimus No.36 Kec.Cilimus  Kab. Kuningan,Rumah Sakit Umum,C,BLUD,Pemkab,110,28,109
+3201152,RS Umum Mary Cileungsi Hijau,Jawa Barat,Bogor,Jl. Raya Narogong Km 21 Cileungsi Bogor,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,107,37,165
+3273201,RS Paru Dr. H. A. Rotinsulu,Jawa Barat,Kota Bandung,Jl. Bukit Jarian No. 40 Bandung,Rumah Sakit Khusus Paru,A,BLU,Kemkes ,7,37,369
+3205022,RS Umum Daerah Pameungpeuk Prov. Jabar,Jawa Barat,Garut,Jl. Raya Miramareu No 99 Desa Sirnabakti Kec. Pameungpeuk ,Rumah Sakit Umum,C,BLUD,Pemprop,148,21,248
+3210025,RS Umum Daerah Cideres,Jawa Barat,Majalengka,Jl. Raya Cideres  - Kadipaten No. 180 Desa Bojong Cideres Kecamatan Dawuan Kabupaten Majalengka 45453,Rumah Sakit Umum,B,BLUD,Pemkab,259,65,619
+3216466,Altius Hospitals ,Jawa Barat,Bekasi,Jl. Harapan Indah Boulevard Sektor V Desa/Kelurahan Pusaka Rakyat Kec. Tarumajaya,Rumah Sakit Umum,C,Non BLU/BLUD,Kementerian Lain,112,14,0
+3310417,RS Umum Islam Cawas Klaten,Jawa Tengah,Klaten,"Jl. Raya Tugu - Cawas, Kelurahan Tugu, Kecamatan Cawas, Kabupaten Klaten, Provinsi Jawa Tengah. 57463",Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,107,55,182
+1872031,RS Umum Islam Metro,Lampung,Kota Metro," Jl. Jend.AH Nasution No.250 kelurahan Yosodadi, kecamatan Metro Timur , Kota Metro Lampung Provinsi Lampung",Rumah Sakit Umum,D,Non BLU/BLUD,Organisasi Sosial,78,26,183
+3215134,RS Umum Izza,Jawa Barat,Karawang,"Jl. Berlian Raya Ciselang, Cikampek Utara, Kec. Kota Baru, Karawang, Jawa Barat 41374",Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,179,46,243
+3172756,RS Ibu dan Anak SamMarie Basra,DKI Jakarta,Kota Jakarta Timur,"Jl. Basuki Rachmat No. 31 Pondok Bambu, Kota Administrasi Jakarta Timur, Provinsi DKI Jakarta",Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,Perusahaan,20,27,56
+1225002,RS Pratama Kab. Nias Barat,Sumatera Utara,Nias Barat,JL. Budi Utomo Desa Onolimbu Kec. Lahomi ,Rumah Sakit Umum,D PRATAMA,Non BLU/BLUD,Pemkab,31,20,5
+1612011,RS Pratama Tanah Abang,Sumatera Selatan,Penukal Abab Lematang Ilir ,"Jl. RS Tanah Abang Dusun 1 Tanah Abang Jaya, Kecamatan Tanah Abang",Rumah Sakit Umum,D PRATAMA,Non BLU/BLUD,Pemkab,30,8,0
+1603030,RS Umum Bukit Asam Medika,Sumatera Selatan,Muara Enim,Jl. Raya Bukit Asam no 118 Tanjung Enim,Rumah Sakit Umum,C,Non BLU/BLUD,BUMN,100,31,240
+3212054,RS Umum MM Indramayu,Jawa Barat,Indramayu,Jl. Let.Jend Soeprapto No. 292 Indramayu,Rumah Sakit Umum,D,Non BLU/BLUD,Perusahaan,97,23,252
+3273486,RS Umum Santosa Hospital Bandung Central,Jawa Barat,Kota Bandung,"Jl. Kebon Jati No.38,Bandung",Rumah Sakit Umum,A,Non BLU/BLUD,SWASTA/LAINNYA,500,138,1573
+3209051,RS Umum Mitra Plumbon,Jawa Barat,Cirebon,Jl. Raya Plumbon Km.11 Cirebon,Rumah Sakit Umum,B,Non BLU/BLUD,SWASTA/LAINNYA,740,106,1282
+1871048,RS Umum Daerah Dr. A. Dadi Tjokrodipo,Lampung,Kota Bandar Lampung,"Jl. Basuki Rachmat No. 73 Teluk Betung Utara, Kota Bandar Lampung",Rumah Sakit Umum,C,BLUD,Pemkot,100,52,281
+3216408,RS Umum Harapan Mulia,Jawa Barat,Bekasi,"Jl. Raya Cibarusah No. 5 Kebon Kopi Cibarusah Kelurahan Cibarusah Jaya, Kecamatan Cibarusah, Kabupaten Bekasi, Jawa Barat ",Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,104,27,257
+1202017,RS Umum Daerah dr. Husni Thamrin,Sumatera Utara,Mandailing Natal,Jl. Multatuli No. 72 Kec. Natal Kab. Mandailing Natal,Rumah Sakit Umum,D,BLUD,Pemkab,28,15,292
+3278094,RS Jantung dan Pembuluh Darah Tasikmalaya,Jawa Barat,Kota Tasikmalaya,"Jl. Moch. Hatta, Kp. Kalangsari RT.001/RW.020, Desa/Kelurahan Sukamanah, Kec. Cipedes",Rumah Sakit Khusus Jantung,B,Non BLU/BLUD,Perusahaan,76,47,0
+1802016,RS Panti Secanti,Lampung,Tanggamus,"Jl. Raya Gisting,Tanggamus",Rumah Sakit Umum,D,Non BLU/BLUD,Organisasi Sosial,77,33,192
+3271035,RSAU Dr. M. Hassan Toto,Jawa Barat,Bogor,Jl. Sardjio No. 1  Kel. Atang Senjaya Kec. Kemang,Rumah Sakit Umum,C,Non BLU/BLUD,TNI AU,143,32,327
+3212058,RS Ibu dan Anak Irhamna Indramayu,Jawa Barat,Indramayu,"Jl. Raya Terusan No. 01, Kel. Terusan, Kec. Sindang, Kab. Indramayu, Prov. Jawa Barat",Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,SWASTA/LAINNYA,33,15,30
+1409033,RS Umum Awal Bros Bagan Batu,Riau,Rokan Hilir,Jl. Lintas Riau-Sumatera Utara KM. 1 Desa/Kel. Bagan Batu Kec. Bagan Sinembah,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,119,27,0
+1703027,RS Bergerak Enggano,Bengkulu,Bengkulu Utara,Jl. Raya Malakoni KM 3 Kecamatan Enggano Kabupaten Bengkulu Utara,Rumah Sakit Umum,D,Non BLU/BLUD,Pemkab,16,22,17
+3209052,RS Umum Universitas Muhammadiyah Cirebon,Jawa Barat,Cirebon,"Jl. KH. Wahid Hasyim No. 8 Desa Mertapeda Wetan, Kec. Astanajapura Kab. Cirebon 45181 Provinsi Jawa Barat",Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Islam ,113,22,188
+3273562,RS Murni Teguh Naripan Bandung,Jawa Barat,Kota Bandung,Jl. Naripan No. 89 RT. 001 RW. 004 Kel. Kebon Pisang Kec. Sumur Bandung,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,100,21,0
+3203041,RS Bhayangkara Cianjur,Jawa Barat,Cianjur,"Jl. Suroso Nomor. 21,  Kel. Pamoyanan, Kec. Cianjur, Kab. Cianjur, Prov. Jawa Barat.",Rumah Sakit Umum,D,Non BLU/BLUD,POLRI,50,21,51
+1275794,RS Umum Haji Medan,Sumatera Utara,Deli Serdang,Jl RS Haji Medan Estate No 47,Rumah Sakit Umum,B,BLUD,Pemprop,260,138,641
+1803033,RS Natar Medika,Lampung,Lampung Selatan,"Jl. Raya Natar No.4 Muara Putih, Lampung Selatan",Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,100,58,179
+3275229,RS Umum Anna,Jawa Barat,Kota Bekasi,"Jalan Pekayon Raya No 36, Kelurahan Jaka Setia, Kecamatan Bekasi Selatan, Kota Bekasi, Provinsi Jawa Barat",Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,107,36,130
+3318125,RS Ibu dan Anak Ultima,Jawa Tengah,Pati,Ds.Trangkil RT. 01 RW. 01 Kec. Trangkil Kab. Pati,Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,SWASTA/LAINNYA,27,14,0
+3315074,RS Sekar Laras,Jawa Tengah,Grobogan,Jl. Gajah Mada RT. 002 RW. 015,Rumah Sakit Umum,D,Non BLU/BLUD,Perusahaan,50,19,0
+1703045,Charitas Hospital Arga Makmur,Bengkulu,Bengkulu Utara,"Jl. Ir. Soekarno No.12 Rama Agung Arga Makmur, Bengkulu Utara",Rumah Sakit Umum,D,Non BLU/BLUD,Organisasi Katholik,55,26,116
+1213062,RS Umum Mahkota Bidadari,Sumatera Utara,Langkat,"Jl. Sisingamangaraja No. 146, Desa Paluh Manis, Kecamatan Gebang, Kabupaten Langkat, Provinsi Sumatera Utara",Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,230,36,0
+3272075,RS Umum Daerah Al-Mulk,Jawa Barat,Kota Sukabumi," Jl. Pelabuhan 2 KM 6 Lembursitu, Kecamatan Lembursitu, Kota Sukabumi Provinsi Jawa Barat",Rumah Sakit Umum,D,BLUD,Pemkot,50,20,167
+3173040,RS Umum Husada,DKI Jakarta,Kota Jakarta Pusat,Jl. Raya Mangga Besar No.137/139 Jakarta Pusat,Rumah Sakit Umum,B,Non BLU/BLUD,SWASTA/LAINNYA,236,125,674
+1371305,RS Umum Semen Padang Hospital,Sumatera Barat,Kota Padang,Jl. By Pass KM 7 Kelurahan Pisang Kecamatan Pauh,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,144,115,535
+1171041,RS Jiwa Aceh,Aceh,Kota Banda Aceh,Jl. Dr. T. Syarief Thayeb No.25 Banda Aceh,Rumah Sakit Khusus Jiwa,A,BLUD,Pemprop,354,29,541
+1371251,RS Jiwa dr. Yaunin,Sumatera Barat,Kota Padang,"Jl. Sawahan No.36, Sawahan, Kec. Padang Tim., Kota Padang, Sumatera Barat 25171",Rumah Sakit Khusus Jiwa,C,Non BLU/BLUD,Organisasi Sosial,37,24,42
+3374342,RS Daerah KRMT Wongsonegoro,Jawa Tengah,Kota Semarang,  Jl. Fatmawati No.1 Semarang,Rumah Sakit Umum,B,BLUD,Pemkot,530,89,1434
+3175409,RS Khusus Ibu dan Anak Eka Grand Family,DKI Jakarta,Kota Jakarta Utara,Jl. Pantai Indah Selatan I Komp. Elang Laut Boulevard Kav. I No. 1 Penjaringan Jakarta Utara,Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,Perusahaan,66,21,179
+3208035,RS Umum Sekar Kamulyan,Jawa Barat,Kuningan,Jl. Rumah Sakit No. 28 Kec.  Cigugur Kab. Kuningan,Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,102,28,313
+3301084,RS Umum Daerah Majenang,Jawa Tengah,Cilacap,Jl. Dr. Soetomo No. 54 Majenang,Rumah Sakit Umum,C,BLUD,Pemkab,236,36,417
+3201238,RS Umum Hermina Mekarsari,Jawa Barat,Bogor,Jl Raya Cileungsi Jonggol Km 1 Cileungsi Kab Bogor,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,193,46,433
+1406016,RS Umum Daerah  Bangkinang,Riau,Kampar,"Jl Lingkar Bangkinang-Batu Belah, Kampar, Riau",Rumah Sakit Umum,C,BLUD,Pemkab,119,47,292
+3319043,RS Umum  Nurussyifa,Jawa Tengah,Kudus,"Jl. Kudus - Pati Km.10 Jekulo, Kudus",Rumah Sakit Umum,D,Non BLU/BLUD,Organisasi Islam ,102,37,180
+3273543,RS Umum Melinda 2,Jawa Barat,Kota Bandung,Jl. Dr. Cipto No.1 Bandung,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,113,48,94
+3275063,RS Primaya,Jawa Barat,Kota Bekasi,Jl. HM. Joyomartono RT 003 RW 021 Kelurahan Margahayu Kecamatan Bekasi Timur Kota Bekasi.,Rumah Sakit Umum,B,Non BLU/BLUD,Perusahaan,205,112,204
+3271162,RS Ibu dan Anak Pasutri,Jawa Barat,Kota Bogor,Jl. Merak No.3 Tanah Sareal Kota Bogor,Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,Perusahaan,34,17,166
+2071114,RS Umum Daerah Embung Fatimah Kota Batam,Kepulauan Riau,Kota Batam,Jl. R. Soeprapto. Blok D 1 - 9 Batu Aji Kota Batam ,Rumah Sakit Umum,B,BLUD,Pemkot,227,60,485
+1219015,RS Sapta Medika ,Sumatera Utara,Batu Bara,"Jl. Datuk Umar Palangki Tanah Merah Kec, Air Putih ",Rumah Sakit Umum,D,Non BLU/BLUD,SWASTA/LAINNYA,95,11,0
+1804012,RS AKA Medika Sribhawono,Lampung,Lampung Timur,"Jl. Ir. Sutami Km.1 Sribhawono, Lampung Timur",Rumah Sakit Umum,C,Non BLU/BLUD,Perorangan,130,26,111
+1275298,RS Umum Mitra Sejati,Sumatera Utara,Kota Medan,Jl Jend. AH Nasution No.7 Pangkalan Masyhur Medan,Rumah Sakit Umum,B,Non BLU/BLUD,Perusahaan,261,78,448
+3204129,RS Ibu dan Anak Grha Bunda,Jawa Barat,Kota Bandung,Jl. Terusan Jakarta No. 15-17 Kec. Kiaracondong kota Bandung,Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,SWASTA/LAINNYA,40,34,221
+1212023,RS Umum Dr. Gerhard L. Tobing,Sumatera Utara,Deli Serdang,"Jl. Medan-Tanjung Morawa Km. 15,5, Kec. Tanjung Morawa, Kab. Deli Serdang, Prov. Sumatera Utara",Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,101,14,211
+3310015,RS Umum Pusat Dr. Soeradji Tirtonegoro,Jawa Tengah,Klaten,"Jl. KRT. Suraji Tirtonegoro No.1, Klaten",2,Rumah Sakit Umum,A,BLU,30343,419,141
+1871282,RS Umum Advent Bandar Lampung,Lampung,Kota Bandar Lampung,"Jl. Teuku Umar No. 48, Kelurahan Surabaya, Kecamatan Kedaton",Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,175,48,600
+3274136,RS Jantung Hasna Medika,Jawa Barat,Cirebon,"Jl. Raden Gilap No 8 Palimanan, Kabupaten Cirebon",Rumah Sakit Khusus Jantung,B,Non BLU/BLUD,SWASTA/LAINNYA,75,42,184
+1275841,RS Umum Estomihi,Sumatera Utara,Kota Medan,"Jl. Sisinga Mangaraja 235,Medan",Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,115,28,170
+3326016,RS Islam PKU Muhammadiyah Pekajangan,Jawa Tengah,Pekalongan,Jl. Raya Ambokembang No.42-44 Kedungwuni Pekalongan Jawa Tengah,Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Islam ,182,35,277
+3171746,RS Umum Aulia,DKI Jakarta,Kota Jakarta Selatan,"Jl. Jeruk Raya No.15 RT.011 RW 01 Kelurahan Jagakarsa, Kecamatan Jagakarsa, Kota Jakarta Selatan, Provinsi DKI Jakarta",Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,101,24,122
+3212071,RS Islam Zam-Zam Muhammadiyah Jatibarang,Jawa Barat,Indramayu,"Jl. Letnan Joni 1231, Desa Jatibarang Baru, Kecamatan Jatibarang, Kabupaten Indramayu, Provinsi Jawa Barat",Rumah Sakit Umum,D,Non BLU/BLUD,Organisasi Islam ,53,19,0
+3172590,RS Umum Yadika,DKI Jakarta,Kota Jakarta Timur,Jl. Pahlawan Revolusi No.47 Pondok Bambu Jaktim,Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,100,31,177
+3374392,RS Umum Daerah Mijen,Jawa Tengah,Kota Semarang,Jl. RM Hadi Soebeno No. 146-148,Rumah Sakit Umum,D,Non BLU/BLUD,Pemkot,48,35,0
+3276154,RS Umum Alia Hospital,Jawa Barat,Kota Depok,Jl. Kartini No. 2 RT. 001 RW. 009 Kelurahan Depok Kecamatan Pancoran Mas,Rumah Sakit Umum,B,Non BLU/BLUD,Perusahaan,221,40,162
+3171045,RS Umum Jakarta,DKI Jakarta,Kota Jakarta Selatan,"Jl. Garnisun No. 1, Jl. Jend. Sudirman",Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,132,97,520
+1406031,RS Umum  Tandun,Riau,Kampar,"Desa Talang danto, Kec. Tapung Hulu, Kab. Kampar, Prov. Riau",Rumah Sakit Umum,D,Non BLU/BLUD,BUMN,50,13,100
+1611042,RS Umum Daerah Kabupaten Empat Lawang,Sumatera Selatan,Empat Lawang," Jl. Noerdin Pandji Km 5, Kelurahan Tanjung Kupang, Kecamatan Tebing Tinggi, Kabupaten Empat Lawang, Provinsi Sumatera Selatan",Rumah Sakit Umum,C,BLUD,Pemkab,123,53,313
+3316075,RS Umum Daerah Samin Surosentiko Randublatung,Jawa Tengah,Blora,Gg. Kabayan RT. 06 RW. 01 Kel. Randublatung,Rumah Sakit Umum,D,BLUD,Pemkab,50,22,0
+3217008,RS Ibu dan Anak Kartini,Jawa Barat,Bandung Barat,Jl. Letkol GA Manulang No. 46 Padalarang Bandung Barat,Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,SWASTA/LAINNYA,74,23,56
+1308016,RS Umum Daerah Lubuk Basung,Sumatera Barat,Agam,"Jl. M.Hatta Padang Baru,Lubuk Basung",Rumah Sakit Umum,C,BLUD,Pemkab,144,45,371
+1401012,RS Ibu dan Anak Milano,Riau,Kuantan Singingi,Jl Perintis Kemerdekaan KM 2 Jao Teluk Kuantan,Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,SWASTA/LAINNYA,64,26,55
+3374043,RS Umum Telogorejo Semarang,Jawa Tengah,Kota Semarang,Jl. KH. Ahmad Dahlan Semarang,Rumah Sakit Umum,B,Non BLU/BLUD,Organisasi Sosial,277,128,1343
+3216416,RS Umum Permata Keluarga Lippo Cikarang,Jawa Barat,Bekasi,"Jl. M.H Thamrin Kav. 129 Lippo Cikarang, Desa Cibatu, Kecamatan Cikarang Selatan, Kabupaten Bekasi",Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,100,65,205
+2004136,RS Umum Daerah Encik Mariyam,Kepulauan Riau,Lingga,Jl. Masjid Sultan Lingga No. 46 Kp. Darat Daik Kabupaten Lingga,Rumah Sakit Umum,D,BLUD,Pemkab,58,11,155
+1371112,RS Umum Aisyiyah Padang,Sumatera Barat,Kota Padang,"Jl. H. Agus Salim No. 6 Padang , Sumatera Barat",Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,100,34,144
+1471033,RS Bhayangkara Tk. III Kota Pekanbaru,Riau,Kota Pekanbaru,JL KARTINI NO. 14 PEKANBARU,Rumah Sakit Umum,C,BLU,POLRI,100,28,163
+3306109,RS Umum Islam Purworejo,Jawa Tengah,Purworejo,Jl. Magelang km.2 Purworejo,Rumah Sakit Umum,D,Non BLU/BLUD,Organisasi Islam ,70,31,41
+1409014,RS Umum Cahaya,Riau,Rokan Hilir,"Jl Lintas Riau Ujung Tanjung, Kec. Tanah Puth RT 024 RW 009",Rumah Sakit Umum,D,Non BLU/BLUD,SWASTA/LAINNYA,58,30,82
+1805024,RS Umum Islam Asy-Syifaa Bandar Jaya,Lampung,Lampung Tengah,Jl. Lintas Sumatera KM 65 Yukum Jaya Terbanggi Besar Bandar Jaya,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,135,29,275
+3201244,RS Umum Permata Jonggol,Jawa Barat,Bogor,"Jl.Raya Jonggol No. 1A, Sukamanah, Kecamatan Jonggol Kabupaten Bogor Jawa Barat",Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,148,71,220
+1901043,RS Umum Daerah Dr. (HC) Ir. Soekarno,Kepulauan Bangka Belitung,Bangka,Jl. Zipur Desa Air Anyir Kec. Merawang,Rumah Sakit Umum,B,BLUD,Pemprop,212,74,767
+1971002,RS Primaya Bhakti Wara,Kepulauan Bangka Belitung,Kota Pangkal Pinang,JL. Solihin GP No.180 Kel. Gajah Mada Kec.Rangkui,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,106,39,93
+3172094,RS Umum Universitas Kristen Indonesia,DKI Jakarta,Kota Jakarta Timur,"Jl. May.Jen Soetoyo No.2 Kel.Cawang,Kec. Kramat jati, Jakarta Timur",Rumah Sakit Umum,B,Non BLU/BLUD,Organisasi Protestan,201,128,433
+1214011,RS Umum Stella Maris,Sumatera Utara,Nias Selatan,Jl. Mgr. Albertus Soegijapranata Bintang Laut Telukdalam,Rumah Sakit Umum,D,Non BLU/BLUD,Organisasi Katholik,50,21,21
+3275403,RS Ibu dan Anak Rinova Intan,Jawa Barat,Kota Bekasi,Jl. Raya Seroja No. 101 Harapan Jaya,Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,Perusahaan,45,13,79
+3171702,RS Umum Zahirah,DKI Jakarta,Kota Jakarta Selatan,"Jl. Sirsak No.21 RT/RW 009/001, Jagakarsa, Jakarta Selatan, DKI JAKARTA, 12620",Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,128,71,355
+3304032,RS Umum Islam Banjarnegara,Jawa Tengah,Banjarnegara,Jl Raya Bawang KM 8 Banjarnegara,Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,127,29,499
+1802027,RS Umum Daerah Batin Mangunang,Lampung,Tanggamus,Jl. Soekarno Hatta Komplek Islamic Center kecamatan Kota Agung Kabupaten Tanggamus Provinsi Lampung Kode Pos 35384,Rumah Sakit Umum,C,BLUD,Pemkab,114,36,350
+3172766,RS Umum Olahraga Nasional,DKI Jakarta,Kota Jakarta Timur,Jl. Jambore Raya No. 1 Kelurahan Cibubur Kecamatan Ciracas 13720,Rumah Sakit Umum,D,Non BLU/BLUD,Kementerian Lain,50,26,130
+3101002,RS Umum Daerah Kepulauan Seribu,DKI Jakarta,Kepulauan Seribu,"Pulau Pramuka Rt.001 RW.004, Kelurahan : Pulau Panggang, Kecamatan ",021-26071997,Rumah Sakit Umum,D,BLUD,1966,50,24
+3201115,RS Umum Bina Husada,Jawa Barat,Bogor,Jl. Mayor Oking Jaya Atmaja KM1 No.101 Cibinong - Bogor,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,120,70,155
+1275826,RS Umum Bahagia Medan,Sumatera Utara,Kota Medan,"Jl Bahagia No.85, Kelurahan Teladan Timur, Kecamatan Medan Kota, Provinsi Sumatera Utara",Rumah Sakit Umum,D,Non BLU/BLUD,SWASTA/LAINNYA,45,5,19
+3372165,RS Umum Kasih Ibu,Jawa Tengah,Kota Surakarta,"Jl. Slamet Riyadi 404,Surakarta",Rumah Sakit Umum,B,Non BLU/BLUD,Perusahaan,204,92,1174
+1208057,RS Umum Wira Husada,Sumatera Utara,Asahan,Jl Kartini Nomor 209 Kisaran,Rumah Sakit Umum,D,Non BLU/BLUD,SWASTA/LAINNYA,92,25,119
+1310011,RS Umum Daerah Batang Sangir,Sumatera Barat,Solok Selatan,Jl. Lubuk Malako Nagari Lubuk Malako Kec. Sangir Jujuan,Rumah Sakit Umum,D,BLUD,Pemkab,55,46,0
+3323046,RS Umum Gunung Sawo Kab. Temanggung,Jawa Tengah,Temanggung,"Jl. Gatot Subroto Km. 2, Manding Temanggung",Rumah Sakit Umum,D,Non BLU/BLUD,Organisasi Sosial,50,21,144
+3174431,RS Umum Hermina Daan Mogot,DKI Jakarta,Kota Jakarta Barat,"Jl. Kintamani Raya No. 2, Komp. Perumahan Daan Mogot Baru",Rumah Sakit Umum,B,Non BLU/BLUD,SWASTA/LAINNYA,311,95,800
+3308014,RS Umum Daerah Muntilan Kab. Magelang,Jawa Tengah,Magelang,Jl. Kartini No.13 Muntilan Kabupaten Magelang Provinsi Jawa Tengah Kode Pos 56411,Rumah Sakit Umum,C,BLUD,Pemkab,159,39,591
+3216415,RS Umum Ridhoka Salma,Jawa Barat,Bekasi,Jl. Raya Imam Bonjol No 7 Cikarang Barat,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,100,32,130
+1671348,RS Ibu dan Anak Mama,Sumatera Selatan,Kota Palembang,"Jalan Lembing Blok F No. 15 Kampus POM IX, RT 031, RW 009, Kelurahan Lorok Pakjo, Kecamatan Ilir Barat Satu, Kota Palembang, Provinsi Sumatera Selatan",Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,Perusahaan,25,8,46
+3273561,RS Pasundan,Jawa Barat,Kota Bandung,Jl. Haji Wasid No. 1 RT. 008 RW. 007 Kel. Lebak Gede Kec. Coblong,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,99,37,0
+1275936,RS Umum Royal Prima Marelan,Sumatera Utara,Kota Medan,Jl. Marelan Pasar 3 No. 187 Kel. Rengas Pulau Kec. Medan Marelan 20255 Sumut,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,117,23,13
+1219016,RS Umum Kasih Permata Dara,Sumatera Utara,Batu Bara,Jl. Lintas Sumatera No. 215 Sipare-pare Kec. Air Putih Kab. Batubara,Rumah Sakit Umum,D,Non BLU/BLUD,Perorangan,47,8,0
+1810005,RS Ibu dan Anak Harapan Bunda,Lampung,Pringsewu,Jl. KH. Dewantara No. 1269 Pringsewu - Lampung,Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,SWASTA/LAINNYA,28,15,81
+1701014,RS Umum Daerah Hasanuddin Damrah Manna,Bengkulu,Bengkulu Selatan,Jl. Raya Padang Panjang Manna Kabupaten Bengkulu Selatan,Rumah Sakit Umum,C,BLUD,Pemkab,188,28,369
+1212012,RS Umum Daerah Drs. H. Amri Tambunan,Sumatera Utara,Deli Serdang,"Jl. Thamrin Lubuk Pakam, Desa/Kel. Lubuk Pakam Pekan, Kec. Lubuk Pakam",Rumah Sakit Umum,B,BLUD,Pemkab,211,136,668
+1607014,RS Hermina OPI Jakabaring,Sumatera Selatan,Banyuasin,Jl. Gub H A Bastari RT 010 RW 005 Kel. Jakabaring Selatan Kec. Rambutan ,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,153,124,210
+3275196,RS Umum Bella,Jawa Barat,Kota Bekasi,"Jl. Ir. H .Juanda No. 141, Bekasi",Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,101,71,228
+3201252,RS Harapan Sehati,Jawa Barat,Bogor,Jl. Raya Tegar Beriman Kp. Pondok Manggis RT. 01 RW. 04 Kel. Bojong Baru Kec. Bojong Gede Kab Bogor,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,130,35,96
+3201249,RS Asysyifaa,Jawa Barat,Bogor,Jl. Raya Leuwiliang Cibeber 1 Kab Bogor 16640,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,100,27,62
+3216420,RS Umum Medirossa 2,Jawa Barat,Bekasi,JL Raya Serang Cibarusah No.5 Desa Sindangmulya Kecamatan Cibarusah Kab. Bekasi - 17340,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,116,53,185
+1375025,RS Tk. IV Bukittinggi,Sumatera Barat,Kota Bukittinggi,Jl. Jend. Sudirman 37 Bukittinggi,Rumah Sakit Umum,D,Non BLU/BLUD,TNI AD,61,32,73
+3173705,RS Umum Daerah Tanah Abang,DKI Jakarta,Kota Jakarta Pusat,"Jl. KH. Mas Mansyur No. 30 Kel. Kebon Kacang Kec. Tanah Abang, Jakarta Pusat",Rumah Sakit Umum,D,Non BLU/BLUD,Pemprop,51,27,227
+1406057,RS Umum Pelita,Riau,Kampar,"Jl. Raya Pekanbaru â€“ Sungai Pagar, RT.001/RW.001 Dusun I Harapan Makmur, Desa Lubuk Sakat, Kec. Perhentian Raja.",Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,100,24,0
+3204075,RS Umum Mitra Kasih,Jawa Barat,Kota Cimahi,Jl. Jend.Amir Machmud No.341 Kel. Cigugur Tengah Kec. Cimahi Tengah Kota Cimahi,Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,263,218,125
+1105034,RS Umum Pertamina Rantau,Aceh,Aceh Tamiang,Jl. Cepu No 1 Komplek Pertamina Rantau Aceh Tamiang,Rumah Sakit Umum,D,Non BLU/BLUD,BUMN,50,21,49
+1671035,RS Umum dr. AK. Gani Kota Palembang,Sumatera Selatan,Kota Palembang,Jl. dr AK Gani no I Palembang,Rumah Sakit Umum,C,BLU,TNI AD,192,69,548
+1209077,RS Umum Daerah Tuan Rondahaim,Sumatera Utara,Simalungun,"Komplek Perkantoran SKPD Pemkab Simalungun, Desa/Kelurahan Sondi Raya, Kecamatan Raya",Rumah Sakit Umum,C,BLUD,Pemkab,103,48,186
+3201050,RS Umum Daerah Ciawi,Jawa Barat,Bogor,Jl. Raya Puncak 479 Ciawi Bogor,Rumah Sakit Umum,B,BLUD,Pemkab,421,81,813
+3175315,RS Umum  Satya Negara,DKI Jakarta,Kota Jakarta Utara,Jl. Agung Utara Raya No. 1 Jakut,Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,138,47,102
+3172758,RS Khusus Bedah Columbia Asia Pulomas,DKI Jakarta,Kota Jakarta Timur,Jl. Kayu Putih Raya No. 1 Kel. Kayu Putih Kec. Pulogadung,Rumah Sakit Khusus Bedah,A,Non BLU/BLUD,Perusahaan,154,79,300
+1805023,RS Umum Yukum Medical Centre,Lampung,Lampung Tengah,Jl. Negara No.99 Km.67 Yukum Jaya Lampung Tengah,Rumah Sakit Umum,B,Non BLU/BLUD,SWASTA/LAINNYA,207,38,370
+3273420,RS Umum Al-Islam Bandung,Jawa Barat,Kota Bandung,Jl. Soekarno. Hatta 644 Bandung,Rumah Sakit Umum,B,Non BLU/BLUD,SWASTA/LAINNYA,275,139,975
+1871438,RS Bhayangkara Polda Lampung,Lampung,Kota Bandar Lampung,Jl. Pramuka No.88 Rajabasa Bandar Lampung,Rumah Sakit Umum,C,BLU,POLRI,122,35,161
+1212045,RS Umum Sembiring Deli Tua,Sumatera Utara,Deli Serdang,"Jl. Besar No.77, Deli Tua",Rumah Sakit Umum,B,Non BLU/BLUD,Organisasi Sosial,402,46,555
+2071012,RS Umum Budi Kemuliaan Batam,Kepulauan Riau,Kota Batam,"Jl. Budi Kemuliaan No.1,Batam",Rumah Sakit Umum,B,Non BLU/BLUD,Organisasi Sosial,200,100,556
+3216126,RS Umum Annisa,Jawa Barat,Bekasi,Jl. Cikarang Baru No.31 Cikarang Utara Bekasi,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,189,80,526
+3205010,RS Umum Daerah dr. Slamet Garut,Jawa Barat,Garut,"Jl. Rumah Sakit No.12 RT 001 RW 001 Desa Sukakarya, Kecamatan Tarogong Kidul Kabupaten Garut, Provinsi Jawa Barat",Rumah Sakit Umum,B,BLUD,Pemkab,432,103,1095
+3217121,RS Umum Cahya Kawaluyan,Jawa Barat,Bandung Barat,Jl. Parahyangan KM. 3 - Kota Baru Parahyangan Kec. Padalarang KBB,Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Katholik,169,40,426
+3204123,RS Umum Humana Prima,Jawa Barat,Kota Bandung,Jl. Rancabolang No. 21 Kel. Manjahlega Kec. Rancasari Kota Bandung,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,120,27,120
+3171680,RS Umum Tria Dipa,DKI Jakarta,Kota Jakarta Selatan,"Jl. Raya Pasar Minggu No.3A Rt 004 Rw 01 Kelurahan Pancoran, Kecamatan Pancoran, Jakarta Selatan",Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,38,34,212
+1273102,RS Murni Teguh Horas Insani,Sumatera Utara,Kota Pematang Siantar,"Jl. Medan KM 2.5, Kel. Nagapitu, Kec. Siantar Martoba, Kota Pematang Siantar, Sumatra Utara",Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,105,35,275
+1903005,RS Gunung Manik,Kepulauan Bangka Belitung,Bangka Barat,"Jl. Raya Air Kuang Desa Puput Kecamatan Parittiga, Kabupaten Bangka Barat, Provinsi Bangka Belitung",Rumah Sakit Umum,D,Non BLU/BLUD,Perusahaan,67,6,13
+1107017,RS Tk. IV IM 07.02,Aceh,Aceh Barat,Jl. Pocut Baren Ujung Karang Desa Suak Indrapuri Kec. Johan Pahlawan Meulaboh Aceh Barat,Rumah Sakit Umum,D,Non BLU/BLUD,TNI AD,56,23,20
+3201273,RS Hermina Ciawi,Jawa Barat,Bogor,"Jl. Kampung Gadog, RT. 001 RW. 003, Desa Pandansari, Kec. Ciawi",Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,100,39,0
+1275050,RS Umum Deli,Sumatera Utara,Kota Medan,Jl Merbabu No.18-20 A Medan,Rumah Sakit Umum,D,Non BLU/BLUD,Organisasi Sosial,68,34,255
+3212031,RS Umum Daerah M. A. Sentot Patrol,Jawa Barat,Indramayu,Jl. Raya Patrol Km. 46 Patrol Kab. Indramayu,Rumah Sakit Umum,C,BLUD,Pemkab,120,38,443
+3202073,RS Umum Betha Medika ,Jawa Barat,Sukabumi, Jl. Raya Cisaat No.595 RT 025 RW 06 Desa Cibatu Kecamatan Cisaat Kabupaten Sukabumi Provinsi Jawa Barat 43152,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,174,24,320
+3213010,RS Umum Daerah Subang,Jawa Barat,Subang, Jl. Brigjen Katamso No. 37  Subang,Rumah Sakit Umum,B,BLUD,Pemkab,250,101,551
+3202084,RS Umum Bhakti Medicare,Jawa Barat,Sukabumi,"Jl. Raya Siliwangi No.186B, Cicurug - Sukabumi",Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,166,58,173
+3174542,RS Umum dr Abdul Radjak Cengkareng,DKI Jakarta,Kota Jakarta Barat,Jl. Daan mogot KM. 17. Komplek Imperial Business Center Blok A No.1-10 Kel. Kalideres Kec. Kalideres,Rumah Sakit Umum,D,Non BLU/BLUD,SWASTA/LAINNYA,59,69,0
+3212059,RS Mitra Plumbon Indramayu,Jawa Barat,Indramayu,Jl. By Pass Jalan Baru Desa Ujungaris Kec. Widasari Kab. Indramayu,Rumah Sakit Umum,B,Non BLU/BLUD,SWASTA/LAINNYA,552,31,78
+3372052,RS Jiwa Daerah Dr. Arif Zainudin Provinsi Jawa Tengah,Jawa Tengah,Kota Surakarta,"  Jl. K.H. Dewantoro 80, Jebres, Surakarta",Rumah Sakit Khusus Jiwa,A,BLUD,Pemprop,213,38,427
+3372030,RS Umum Tk III Slamet Riyadi Surakarta,Jawa Tengah,Kota Surakarta,"  Jl. Slamet Riyadi 321,Laweyan ,Surakarta",Rumah Sakit Umum,C,BLU,TNI AD,112,30,326
+1275930,RS Umum Hermina Medan,Sumatera Utara,Kota Medan,"JL. ASRAMA KEL. SEI SIKAMBING C II, KEC. MEDAN HELVETIA",Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,135,72,230
+3316062,RS Umum Bantuan Blora,Jawa Tengah,Blora,"Jl. Dr. Sutomo No. 45, Blora",Rumah Sakit Umum,D,Non BLU/BLUD,TNI AD,81,17,108
+3273191,RS Khusus Mata Cicendo,Jawa Barat,Kota Bandung,Jl. Cicendo No.4 Bandung,Rumah Sakit Khusus Mata,A,BLU,Kemkes ,88,37,428
+3205027,RS Medina,Jawa Barat,Garut,Jl. Raya Wanaraja No. 500 RT. 004 RW. 008 Desa Cinunuk Kecamatan Wanaraja Kabupaten Garut Provinsi Jawa Barat 44183,Rumah Sakit Umum,D,Non BLU/BLUD,Perusahaan,90,28,75
+3201130,RS Ibu dan Anak Citra Insani,Jawa Barat,Bogor,"Jl. Raya Parung No.242 Lebakwangi, Pemagarsari - Bogor",Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,SWASTA/LAINNYA,57,20,165
+3174063,RS Kanker Dharmais,DKI Jakarta,Kota Jakarta Barat,Jl. S Parman Kav.84-86 Slipi Jakarta Barat,Rumah Sakit Khusus Kanker,A,BLU,Kemkes ,350,96,1268
+1471387,RS Ibu dan Anak  Zainab,Riau,Kota Pekanbaru,Jl Ronggowarsito I No I Kelurahan Sukamaju Kecamatan Sail Kota Pekanbaru,Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,Perusahaan,74,23,205
+3201258,RS Eka Hospital,Jawa Barat,Bogor,"Perum Kota Wisata Kav. V2, Desa Nagrak, Kec. Gunung Putri Kab. Bogor",Rumah Sakit Umum,B,Non BLU/BLUD,Perusahaan,210,30,0
+3274020,RS Umum Tk. III Ciremai,Jawa Barat,Kota Cirebon,Jl. Kesambi No. 237 Cirebon,Rumah Sakit Umum,B,BLU,TNI AD,210,41,647
+1312036,RS Umum Daerah Ujung Gading,Sumatera Barat,Pasaman Barat,"Jl. Flores Jorong Kuamang Nagari Ujung Gading Kecamatan Lembah Melintang Kabupaten Pasaman Barat Provinsi Sumatera Barat, Kode Pos (26572)",Rumah Sakit Umum,D PRATAMA,Non BLU/BLUD,Pemkab,16,10,0
+3274031,RS Umum Panti Abdi Dharma,Jawa Barat,Kota Cirebon,Jl. Pulasaren No.07 Cirebon 45114,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,101,22,63
+1805045,RS Umum Harapan Bunda,Lampung,Lampung Tengah,"Jl. Raya Lintas Sumatera, Seputih Jaya No.31, Kec. Gunung Sugih, Kab. Lampung Tengah",Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,167,78,313
+3207056,RS Umum Al-Arif,Jawa Barat,Ciamis," Jl. R.E. Martadinata No.158, Baregbeg - Ciamis",Rumah Sakit Umum,D,Non BLU/BLUD,Organisasi Sosial,92,17,80
+3217132,RS Ibu dan Anak Parahyangan,Jawa Barat,Bandung Barat,"Jl. Parahyangan Raya No.Kav. 11, Kota Baru, Kec. Padalarang, Kab. Bandung Barat",Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,SWASTA/LAINNYA,31,28,0
+1771002,RS Umum Daerah Harapan dan Doa,Bengkulu,Kota Bengkulu, Jl. Let. Jend. Basuki Rahmad  Kecamatan Ratu Samban Kota Bengkulu,Rumah Sakit Umum,C,BLUD,Pemkot,138,42,335
+3273085,RS Umum Advent Bandung,Jawa Barat,Kota Bandung,Jl. Cihampelas No. 161 Bandung,Rumah Sakit Umum,B,Non BLU/BLUD,Organisasi Sosial,508,117,959
+1871234,RS Umum Bumi Waras,Lampung,Kota Bandar Lampung,"Jl. W. Monginsidi No.235,Bandar Lampung",Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,155,23,265
+1275046,RS Bhayangkara Tingkat II,Sumatera Utara,Kota Medan,"Jl KH Wahid Hasyim No.1, Medan",Rumah Sakit Umum,B,BLU,POLRI,205,55,72
+3306108,RS Umum Kasih Ibu Purworejo,Jawa Tengah,Purworejo,Jl. Mayjend Sutoyo No.19 Desa Pangenjurutengah Kec. Purworejo,Rumah Sakit Umum,D,Non BLU/BLUD,Organisasi Sosial,48,27,61
+3302232,RS Hermina Purwokerto,Jawa Tengah,Banyumas,"Jl. Yos Sudarso RT 003 RW 001 Karanglewas Lor Kec.Purwokerto Barat, Kab. Banyumas",Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,133,94,233
+3171511,RS Bedah Siloam Asri,DKI Jakarta,Kota Jakarta Selatan,"Jl. Duren Tiga Raya No. 20, Duren Tiga, Pancoran",Rumah Sakit Khusus Bedah,B,Non BLU/BLUD,Perusahaan,79,56,324
+3216462,RS Umum dr. Abdul Radjak Cibitung,Jawa Barat,Bekasi,"Jl. Al-Huda, Cikarang Jati NO 61, RT.02 RW.02 Desa Sukajaya ",Rumah Sakit Umum,D,Non BLU/BLUD,Perusahaan,50,18,0
+1406045,RS Ibu Anak  Bunda Anisyah,Riau,Kampar,"JL. Raya Pekanbaru-Bangkinang KM 52, Kampar",Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,Perorangan,37,11,21
+3303064,RS Umum Nirmala,Jawa Tengah,Purbalingga,"Jl. Letnan Yusup Babakan, Kalimanah Purbalingga",Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,101,40,273
+3209055,RS Pasar Minggu Cirebon,Jawa Barat,Cirebon,Jl. Ki Ageng Tepak Desa Semplo Kecamatan Palimanan ,Rumah Sakit Umum,D,Non BLU/BLUD,Perusahaan,75,24,47
+1371010,RSUP Dr. M. Djamil,Sumatera Barat,Kota Padang,"Jalan Perintis Kemerdekaan, Kel. Sawahan Timur, Kec. Padang Timur, Kota Padang, Sumatera Barat, 25127",Rumah Sakit Umum,A,BLU,Kemkes ,800,81,2152
+3172553,RS Umum Harapan Bunda,DKI Jakarta,Kota Jakarta Timur,Jl. Raya Bogor Km.22 No. 44 Jakarta Timur,Rumah Sakit Umum,B,Non BLU/BLUD,SWASTA/LAINNYA,200,106,107
+1471395,RS Ibu Anak  Budhi Mulia,Riau,Kota Pekanbaru,Jl Soekarno Hatta no 228 Pekanbaru,Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,Perusahaan,50,23,130
+1471215,RS Angkatan Udara dr. Sukirman Lanud Roesmin Nurjadin,Riau,Kota Pekanbaru,Jl. Adi Sucipto No. 123 Kelurahan Maharatu Kecamatan Marpoyan Damai Kota Pekanbaru Provinsi Riau,Rumah Sakit Umum,C,Non BLU/BLUD,TNI AU,50,21,76
+1107016,RS Umum Harapan Sehat,Aceh,Aceh Barat,"Jl. Sisingamangaraja, Dusun III, Desa Gampa, Kecamatan Johan Pahlawan, Kabupaten Aceh Barat. Provinsi Aceh",Rumah Sakit Umum,D,Non BLU/BLUD,SWASTA/LAINNYA,51,25,53
+3312295,RS Hermina Wonogiri,Jawa Tengah,Wonogiri,Jl. Raya Wonogiri-Ngadirojo KM 5 Wonogiri,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,110,64,210
+3275066,RS Umum Daerah Jatisampurna,Jawa Barat,Kota Bekasi,Jl. Raya Pasar Kranggan No. 26 RT 01 RW 04 Kelurahan Jatisampurna Kecamatan Jatisampurna Kota Bekasi Provinsi Jawa Barat 17433,Rumah Sakit Umum,D,BLUD,Pemkot,52,36,49
+1304031,RS Umum Daerah Kamang Baru,Sumatera Barat,Sijunjung,Jl. Lintas Sumatera Jorong Batang Kariang Kec. Kamang Baru,Rumah Sakit Umum,D PRATAMA,BLUD,Pemkab,50,19,0
+3172072,RS Umum Bhayangkara Tk. I R.Said Sukanto,DKI Jakarta,Kota Jakarta Timur,"Jl. Raya Bogor Kramat Jati,Jakarta Timur",Rumah Sakit Umum,A,BLU,POLRI,766,132,2696
+1274034,RS Umum Sri Pamela,Sumatera Utara,Kota Tebing Tinggi,Jl. Jend. Sudirman No. 299,Rumah Sakit Umum,C,Non BLU/BLUD,BUMN,167,55,285
+2071103,RS Umum Awal Bros Batam,Kepulauan Riau,Kota Batam,Jl. Gajah Mada Kav.I Baloi,Rumah Sakit Umum,B,Non BLU/BLUD,Perusahaan,257,112,617
+1904014,RS Siloam Bangka,Kepulauan Bangka Belitung,Bangka Tengah,Jl. Soekarno Hatta KM. 5 Kelurahan Dul Kecamatan Pangkalanbaru,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,107,73,187
+1209081,RS Umum Karya Husada,Sumatera Utara,Simalungun,Jl. Merdeka Nomor 12-18 Kelurahan Perdagangan III Kecamatan Bandar Kabupaten Simalungun,Rumah Sakit Umum,D,Non BLU/BLUD,SWASTA/LAINNYA,93,23,94
+3203039,RS Umum Daerah Pagelaran,Jawa Barat,Cianjur,JL.Raya Pagelaran No 18 Desa Pagelaran Kec. Pagelaran Kab. Cianjur 43266,Rumah Sakit Umum,C,BLUD,Pemkab,158,56,228
+1806035,RS Umum Handayani,Lampung,Lampung Utara,"Jl. Soekarno - Hatta No.94,Kotabumi lampung Utara",Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,184,80,336
+3302229,RS Umum Dadi Keluarga,Jawa Tengah,Banyumas,Jl. Sultan Agung No.8A  Kel. Teluk Kec. Purwokerto Selatan,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,115,65,319
+1213024,RS Umum PTP II Tg Selamat,Sumatera Utara,Langkat,Jl. Besar Batang Serangan Desa/Kelurahan Tanjung Selamat Kecamatan Padang Tualang Kabupaten Langkat Provinsi Sumatera Utara,Rumah Sakit Umum,C,Non BLU/BLUD,BUMN,106,17,160
+1901031,RS Bakti Timah Sungailiat,Kepulauan Bangka Belitung,Bangka,"Jl. Jend. Sudirman No. 03, Kel. Sungailiat Kec. Sungailiat, Kabupaten Bangka 33211 Provinsi Kepulauan Bangka Belitung",Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,110,54,331
+1372011,RS Umum Daerah Mohammad Natsir,Sumatera Barat,Kota Solok,"Jl. Simpang Rumbio, kec. lubuk sikarah Solok",Rumah Sakit Umum,B,BLUD,Pemprop,251,99,513
+1607012,RS Umum Daerah Banyuasin,Sumatera Selatan,Banyuasin,"Jl. Raya Palembang - Betung Km.48,Pangkalan Balai Kabupaten Banyuasin Provinsi Sumatera Selatan",Rumah Sakit Umum,C,BLUD,Pemkab,119,60,177
+3209040,RS Umum Daerah Arjawinangun,Jawa Barat,Cirebon,Jl. By Pass Palimanan - Jakarta KM. 2 No. 1  Arjawinangun,Rumah Sakit Umum,B,BLUD,Pemkab,254,112,766
+3216426,RS DKH Sukatani,Jawa Barat,Bekasi,"Jl Raya Pilar Sukatani No 9 Desa Karangsentosa, kec. Karang Bahagia, Kab. Bekasi, Jawa Barat",Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,110,24,42
+3273121,RS Umum Rajawali,Jawa Barat,Kota Bandung,"Jl. Rajawali No.38  Rt 005 / Rw 010, Kelurahan Maleber, Kecamatan Andir, Kota Bandung 40184",Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,102,30,405
+1471399,RS Hermina Pekanbaru,Riau,Kota Pekanbaru,Jl. Tuanku Tambusai RT. 03 RW. 02 Kel. Delima Kec. Tampan Kota Pekanbaru,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,100,28,75
+1371455,RS Ibu dan Anak Siti Hawa,Sumatera Barat,Kota Padang,Jl Parak Gadang Raya No 35 A Padang,Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,Perorangan,45,16,73
+3302180,RS Umum Sinar Kasih,Jawa Tengah,Banyumas,Jl. Martadireja II Purwokerto,Rumah Sakit Umum,D,Non BLU/BLUD,Organisasi Sosial,47,23,207
+2005002,RS Umum Daerah Bergerak Jemaja,Kepulauan Riau,Kepulauan Anambas, Jl. Padang Melang Desa Batu Berapit - Kecamatan Jemaja Kabupaten Kepulauan Anambas Provinsi Kepulauan Riau,Rumah Sakit Umum,D,BLUD,Pemkab,18,14,85
+1212177,RS Umum Yoshua,Sumatera Utara,Deli Serdang,Jl. Medan - Lubuk Pakam N0. 70,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,100,36,38
+1371456,RS Islam Siti Rahmah,Sumatera Barat,Kota Padang,JL.Raya by Pass KM 15 Air Pacah Padang,Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Islam ,133,61,353
+1372012,RS Tk. IV 01.07.06 Solok,Sumatera Barat,Kota Solok,JL. Proklamasi No. 03 kota Solok,Rumah Sakit Umum,D,Non BLU/BLUD,TNI AD,97,28,165
+1671336,RS Umum Graha Mandiri ,Sumatera Selatan,Kota Palembang,Jl.ANWAR ARSYAD NO.12 RT.02 RW.07 KEL SIRING AGUNG,Rumah Sakit Umum,D,Non BLU/BLUD,Perusahaan,104,43,75
+2171061,RS Bhayangkara Batam Polda Kepri,Kepulauan Riau,Kota Batam,Jl. Dang Merdu KM 2 Batu Besar Nongsa Kota Batam,Rumah Sakit Umum,D,BLU,POLRI,82,22,53
+3171515,RS Umum MMC,DKI Jakarta,Kota Jakarta Selatan,"Jl. H R. Rasuna Said Kav C 20 - 21, Karet Kuningan, Setiabudi, Jakarta Selatan",Rumah Sakit Umum,B,Non BLU/BLUD,SWASTA/LAINNYA,203,122,0
+1304014,RS Umum Daerah Ahmad Syafi'I Ma'arif,Sumatera Barat,Sijunjung,Jl. Lintas Sumatera Km. 110 Tanah Badantuang ,Rumah Sakit Umum,C,BLUD,Pemkab,130,35,384
+1274061,RS Umum Natama,Sumatera Utara,Kota Tebing Tinggi,Jl. Kartini No. 30A Tebing Tinggi,Rumah Sakit Umum,D,Non BLU/BLUD,Perusahaan,50,15,41
+3276147,RS Ibu dan Anak Asyifa Depok,Jawa Barat,Kota Depok,"Jl.Raya Depok - Cinere No 09, Rkp. Jaya Baru, Depok",Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,Perusahaan,30,24,28
+3273539,RS Umum Hermina Pasteur ,Jawa Barat,Kota Bandung,Jl. Dr. Djundjunan No.107 Kota Bandung,Rumah Sakit Umum,B,Non BLU/BLUD,SWASTA/LAINNYA,210,132,449
+1871427,RS Umum Bintang Amin,Lampung,Kota Bandar Lampung,"Jl. Pramuka No.27 Kecamatan Kemiling, Kota Bandar Lampung Provinsi Lampung",Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,191,39,320
+1275772,RS Umum Bandung,Sumatera Utara,Kota Medan,Jl Mistar No. 39-43,Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,112,35,36
+3306082,RS Umum Panti Waluyo Yakkum Purworejo,Jawa Tengah,Purworejo,Jl. Ahmad Yani No. 21 Purworejo,Rumah Sakit Umum,D,Non BLU/BLUD,Organisasi Sosial,60,27,159
+1212200,RS Umum Mitra Guray Petumbukan,Sumatera Utara,Deli Serdang,"Jl. Besar Petumbukan No. 29, Kec. Galang",Rumah Sakit Umum,D,Non BLU/BLUD,Perorangan,60,14,0
+3271072,RS Umum Azra,Jawa Barat,Kota Bogor,"Jl. Raya Pajajaran No.219, Bogor Utara Kota Bogor",Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,103,76,296
+3209144,Sentra Medika Hospital Gempol,Jawa Barat,Cirebon,Jl. KH. Agus Salim Blok Ketipa Desa Kedungbunder,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,126,49,0
+1872066,RS Azizah,Lampung,Kota Metro,Jl. Hanafiah No. 64/75 Kel. Imopuro Metro Pusat,Rumah Sakit Umum,D,Non BLU/BLUD,Perusahaan,71,20,0
+3204168,RS Oetomo,Jawa Barat,Bandung,Jl. Raya Bojongsoang No. 156 RT. 003 RW. 002 Desa Lengkong Kec. Bojongsoang,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,120,42,0
+3328082,RS Hawari Essa,Jawa Tengah,Tegal,"Jl. Raya Kajen RT 001 RW 005, Desa Kajen, Kec. Lebaksiu, Kab. Tegal",Rumah Sakit Umum,D,Non BLU/BLUD,Perorangan,50,25,40
+1607016,RS Umum Daerah Sukajadi,Sumatera Selatan,Banyuasin,Jl. Palembang Betung Km. 14.5 Kelurahan Tanah Mas Kecamatan  Talang kelapa Kabupaten Banyuasin Provinsi Sumatera Selatan kodepos 30961,Rumah Sakit Umum,D,BLUD,Pemkab,50,20,8
+1610005,RS Ar-Royyan,Sumatera Selatan,Ogan Ilir,"Jl Lintas Timur KM 33  LK I RT 02 Kel. Timbangan Kec. Indralaya Utara Kab. Ogan Ilir, Sumatera Selatan",Rumah Sakit Umum,D,Non BLU/BLUD,SWASTA/LAINNYA,100,26,34
+1275929,RS Ibu Dan Anak Artha Mahinrus,Sumatera Utara,Kota Medan,Jl. Pasar III No. 151  Kel. Tegal Rejo Kec. Medan Perjuangan,Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,Perusahaan,45,20,42
+3172751,RS Gigi Dan Mulut Angkatan Udara,DKI Jakarta,Kota Jakarta Timur,"Jl.Puntodewo 1 Dirgantara 2, Halim Perdanakusuma",Rumah Sakit Khusus Gigi dan Mulut,B,Non BLU/BLUD,TNI AU,12,18,85
+3174282,RS Jantung dan Pembuluh Darah Harapan Kita,DKI Jakarta,Kota Jakarta Barat,"Jl. S. Parman Kav 87, Slipi",Rumah Sakit Khusus Jantung,A,BLU,Kemkes ,403,52,2458
+3215164,RS Umum Rosela,Jawa Barat,Karawang,Jl. Interchange Tol Karawang Barat No.3 Karawang Jawa barat ,Rumah Sakit Umum,D,Non BLU/BLUD,Perusahaan,90,23,47
+3208046,RS Umum Juanda,Jawa Barat,Kuningan,"Jl. Ir. H. Juanda No.207, Purwawinangun, Kec. Kuningan, Kabupaten Kuningan, Jawa Barat 45511",Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,185,19,328
+3217004,RS Umum Daerah Lembang,Jawa Barat,Bandung Barat,"Jl. Raya Lembang KM.11,4 No.11 Desa Gudang Kahuripan Kec. Lembang, Kabupaten Bandung Barat, Provinsi Jawa Barat",Rumah Sakit Umum,C,BLUD,Pemkab,99,31,223
+1104013,RS Ibu dan Anak Keluarga Desa,Aceh,Aceh Tenggara,Jl. Iskandar Muda No. 58 Kutacane,Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,SWASTA/LAINNYA,80,28,3
+1204056,RS Umum Daerah Pandan,Sumatera Utara,Tapanuli Tengah,Jl. Dr. FL. Tobing No. 05 Pandan,Rumah Sakit Umum,C,BLUD,Pemkab,124,38,389
+2002010,RS Jiwa dan Ketergantungan Obat Engku Haji Daud,Kepulauan Riau,Bintan,"Jl. Indun Suri-Simpang Busung No.1, Tanjung Uban Kepulauan Riau",Rumah Sakit Khusus Jiwa,B,BLUD,Pemprop,119,46,168
+1376017,RS Ibu dan Anak Annisa Payakumbuh,Sumatera Barat,Kota Payakumbuh,"Jl. Sultan Hasanudin, Kel. Padangtongah Balainanduo, Kec. Payakumbuh Barat, Kota Payakumbuh",Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,Perorangan,43,23,97
+1372016,RS Umum Daerah Serambi Madinah Kota Solok,Sumatera Barat,Kota Solok,Jl. Tuanku Imam Bonjol No. 366 Kel. Tanah Garam Kec. Lubuk Sikarah,Rumah Sakit Umum,C,Non BLU/BLUD,Pemkot,139,18,30
+1871026,RS Tk. IV 02.07.04,Lampung,Kota Bandar Lampung,"Jl. Dr. A.Rivai No.7, Bandar Lampung",Rumah Sakit Umum,C,Non BLU/BLUD,TNI AD,113,22,256
+1375040,RS Islam Ibnu Sina Bukittinggi,Sumatera Barat,Kota Bukittinggi,"Jl. Batang Agam, Belakang Balok ",Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Islam ,131,57,482
+1810004,RS Ibu dan Anak Mutiara Hati,Lampung,Pringsewu,Jl. Raya Tambahsari No.15 Gading Rejo,Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,Perusahaan,30,26,31
+1803048,RS Siti Khodijah,Lampung,Lampung Selatan,"Jl. Kolonel Makmun Rasyid No. 59, Kel Way Urang",Rumah Sakit Umum,D,Non BLU/BLUD,Perusahaan,40,17,0
+3210036,RS Bedah Budi Kasih,Jawa Barat,Majalengka,Jl. Raya Siliwangi Panyingkiran Km.7 No.84 Kel. Karyamukti Kec. Panyingkiran Kab. Majalengka Prov. Jawa Barat,Rumah Sakit Khusus Bedah,C,Non BLU/BLUD,Organisasi Sosial,25,21,68
+1671331,RS Bhayangkara M. Hasan Palembang,Sumatera Selatan,Kota Palembang,Jl. Jenderal Sudirman KM. 4.5,Rumah Sakit Umum,C,BLU,POLRI,185,43,345
+3327043,RS Umum Islam Al-Ikhlas,Jawa Tengah,Pemalang,Jl. Kolonel Soegiono NO. 13 Taman,Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Islam ,114,27,152
+1212186,RS Ibu dan Anak Maharani,Sumatera Utara,Deli Serdang,"Jl. Sultan Serdang No. 100, Desa Buntu Bedimbar, Kecamatan Tanjung  Morawa, Kabupaten Deli Serdang, Provinsi Sumatera Utara 20362",Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,Perusahaan,37,21,26
+3209054,RS Umum Permata Cirebon,Jawa Barat,Cirebon,Jl. Tuparev No.117 Cirebon,Rumah Sakit Umum,B,Non BLU/BLUD,SWASTA/LAINNYA,195,68,486
+1371462,RS Umum Naili DBS,Sumatera Barat,Kota Padang,JL.Ratulangi N0.24 RT.001 RW.008 Kelurahan Kampung Jao ,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,100,39,134
+1371460,RS Ibu dan Anak Mutiara Bunda,Sumatera Barat,Kota Padang,Jl. S. Parman No. 142 Padang,Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,Perusahaan,27,14,40
+1971003,RS Ibu dan Anak Muhaya,Kepulauan Bangka Belitung,Kota Pangkal Pinang,Jl.Jend.Sudirman Pangkalpinang Kepulauan Bangka Belitung,Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,Perusahaan,55,14,72
+1504015,RS Umum Daerah Haji Abdoel Madjid Batoe,Jambi,Batang Hari,"Jl. Prof. Dr. Sri Soedewi, SH Muara Bulian",Rumah Sakit Umum,C,BLUD,Pemkab,160,42,437
+1671323,RS Khusus Mata Masyarakat Provinsi Sumatera Selatan,Sumatera Selatan,Kota Palembang,"Jl. Kol. H. Burlian KM.6 , Desa/Kelurahan Sukajaya, Kec.Sukarami, Kota Palembang, Prov.Sumatera Selatan , Kode Pos : 30151",Rumah Sakit Khusus Mata,B,BLUD,Pemprop,37,23,193
+1219003,RS Umum Daerah Batu Bara,Sumatera Utara,Batu Bara,"Jl Datuk Kubah Batu Bara, Kwala  Gunung Kec. Datuk Lima Puluh Kab. Batu Bara",Rumah Sakit Umum,C,BLUD,Pemkab,104,24,344
+1603087,RS Umum Daerah Semende Darat Laut,Sumatera Selatan,Muara Enim,Jl. Lingkar Desa Muara Dua Desa Muara Dua Kecamatan Semende Darat Laut Kabupaten Muara Enim Provinsi Sumatera Selatan Kode Pos 31356,Rumah Sakit Umum,D,Non BLU/BLUD,Pemkab,50,11,62
+1604020,RS Tk. IV Lahat,Sumatera Selatan,Lahat,"Jl. Letjen harun sohar No.26,Lahat",Rumah Sakit Umum,D,Non BLU/BLUD,TNI AD,69,27,144
+3316077,RS Bhayangkara Blora,Jawa Tengah,Blora,"Jl. Raya Blora-Purwodadi No. 103, Desa Jagong, Kec. Kunduran",Rumah Sakit Umum,D,Non BLU/BLUD,POLRI,48,16,0
+1471135,RS Umum  Islam Ibnu Sina,Riau,Kota Pekanbaru,Jl Melati No.60 Pekanbaru,Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Islam ,124,92,575
+3173025,RS Umum PAD Gatot Soebroto,DKI Jakarta,Kota Jakarta Pusat,Jl. dr. Abdul  Rahman Saleh No. 24  Senen Jakarta Pusat,Rumah Sakit Umum,A,BLU,TNI AD,568,58,2933
+3373092,RS Ibu dan Anak Hermina Mutiara Bunda,Jawa Tengah,Kota Salatiga,Jl. Merak No. 8 Mangunsari Sidomukti,Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,Perorangan,30,36,53
+3171724,RS Khusus Ibu dan Anak Brawijaya,DKI Jakarta,Kota Jakarta Selatan,Jl..Taman Brawijaya No.1 Kel. Cepete Utara Kec. Kebayoran Baru,Rumah Sakit Khusus Ibu dan Anak,B,Non BLU/BLUD,SWASTA/LAINNYA,75,44,282
+1806036,RS Umum HI. Muhammad Yusuf,Lampung,Lampung Utara,"Jl. Lintas Sumatera No. 12 KelurahanKalibalangan, Kecamatan Abung Selatan , Kabupaten Lampung Utara, Provinsi Lampung",Rumah Sakit Umum,D,Non BLU/BLUD,Perusahaan,59,24,54
+1275996,RS SUFINA AZIZ,Sumatera Utara,Kota Medan,"Jl Karya Baru No.1,Medan",Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,109,35,153
+3201272,RS Paragon,Jawa Barat,Bogor,Kp. Kamurang RT 002 RW 006 Kelurahan Puspanegara Kec. Citeureup,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,110,36,0
+3215023,RS Umum Bayukarta,Jawa Barat,Karawang,Jl. Kertabumi No.44 Karawang,Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Protestan,161,72,289
+1701016,RS As-syifa,Bengkulu,Bengkulu Selatan,Jl. Gerak Alam RT. 13 Kelurahan Kota Medan Kecamatan Kota Manna,Rumah Sakit Umum,D,Non BLU/BLUD,SWASTA/LAINNYA,90,36,135
+1311013,RS Umum Daerah Sungai Dareh,Sumatera Barat,Dharmasraya,"Jl. Lintas Sumatera KM 4, Kenagarian Sungai Kambut, Kec. Pulau Punjung",Rumah Sakit Umum,C,BLUD,Pemkab,166,72,541
+3215182,RS Hastien,Jawa Barat,Karawang,"Cikangkung Barat II RT.007 RW.002 Desa Rengasdengklok Utara, Kecamatan Rengasdengklok",Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,175,28,0
+3315057,RS Umum Habibullah,Jawa Tengah,Grobogan,Banjarasem RT 05 RW 02 Desa Tahunan Kec. Gabus Kab.Grobogan,Rumah Sakit Umum,D,Non BLU/BLUD,Organisasi Sosial,59,31,101
+3216435,RS Umum Tarumajaya,Jawa Barat,Bekasi,"Jalan Raya Tarumajaya No. 1B RT 05 RW 01 , Desa Pantai Makmur, Kecamatan Tarumajaya, Kabupaten Bekasi, Provinsi Jawa Barat 17212",Rumah Sakit Umum,D,Non BLU/BLUD,SWASTA/LAINNYA,73,24,62
+3276041,RS Umum Grha Permata Ibu,Jawa Barat,Kota Depok,Jl. KH. M. Usman No 168 Kukusan Depok,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,137,50,519
+1706019,RS Umum Daerah Mukomuko,Bengkulu,Muko Muko,Jl. Danau Nibung Desa Kota Praja Kecamatan Air Manjunto Kabupaten Mukomuko Provinsi Bengkulu,Rumah Sakit Umum,C,BLUD,Pemkab,165,45,491
+1871223,RS Khusus Mata Permana Sari,Lampung,Kota Bandar Lampung,Jl.Bougenvile 1 Rawa Laut Kec.Enggal-Bandar Lampung,Rumah Sakit Khusus Mata,C,Non BLU/BLUD,Organisasi Sosial,20,16,15
+1202028,RS Umum Permata Madina Panyabungan,Sumatera Utara,Mandailing Natal,Jl Merdeka No. 155 Kelurahan Kayu Jati Kecamatan Panyabungan,Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,108,37,100
+3201254,Bogor Senior Hospital,Jawa Barat,Kota Bogor,Jl. Raya Tajur No. 168 Muarasari Bogor,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,112,49,173
+3209133,RS Umum Sumber Waras,Jawa Barat,Cirebon,"Jl. Urip Sumoharjo No.5 Ciwaringin, Kab. Cirebon",Rumah Sakit Umum,B,Non BLU/BLUD,SWASTA/LAINNYA,265,92,472
+1409022,RS Umum Daerah  Dr. RM. Pratomo Bagansiapiapi,Riau,Rokan Hilir,"Jl Pahlawan No.13, Bagansiapiapi",Rumah Sakit Umum,C,BLUD,Pemkab,121,24,236
+3302154,RS Umum Bunda,Jawa Tengah,Banyumas,Jl. Pramuka No. 249 Kelurahan Purwokerto Kidul Kecamatan Purwokerto Selatan Kabupaten Banyumas Provinsi Jawa Tengah,Rumah Sakit Umum,D,Non BLU/BLUD,Organisasi Sosial,55,27,95
+1801017,RS Umum Daerah Dr H Abdul Moeloek,Lampung,Kota Bandar Lampung,"Jl. Dr. Rivai 6, Kelurahan Penengahan Kecamatan Tanjungkarang Pusat, Kota Bandar Lampung, Provinsi Lampung  35112",Rumah Sakit Umum,A,BLUD,Pemprop,625,52,1352
+1276036,RS Umum Artha Medica,Sumatera Utara,Kota Binjai,Binjai Sumatera Utara,Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,143,34,196
+1771025,RS Jiwa Soeprapto Provinsi Bengkulu,Bengkulu,Kota Bengkulu,Jl. Bhakti Husada Lingkar Barat Bengkulu,Rumah Sakit Khusus Jiwa,B,BLUD,Pemprop,194,33,356
+3278015,RS Ibu dan Anak Ummi,Jawa Barat,Kota Tasikmalaya,Jl. Paseh No. 10 Tuguraja Cihideung Kota Tasikmalaya,Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,SWASTA/LAINNYA,30,14,11
+1275899,RS Umum Tere Margareth,Sumatera Utara,Kota Medan,Jl Ring Road Setia Budi Kel. Tj. Sari,Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,106,27,39
+1471011,RS Umum Daerah  Arifin Achmad,Riau,Kota Pekanbaru,"Jl Diponegoro No. 2, Pekanbaru",Rumah Sakit Umum,B,BLUD,Pemprop,539,146,1487
+1408032,RS Umum Daerah  Kec.Mandau,Riau,Bengkalis,Jl Stadion No.10 Duri Bengkalis,Rumah Sakit Umum,C,BLUD,Pemkab,218,63,306
+3202062,RS Umum Hermina Sukabumi,Jawa Barat,Sukabumi,"Jl. Raya Sukaraja, Kabupaten Sukabumi",Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,215,88,408
+1571034,RS Bhayangkara Jambi,Jambi,Kota Jambi,Jl. Raden Mathaher No.03 Jambi,Rumah Sakit Umum,C,Non BLU/BLUD,POLRI,199,40,498
+1671046,RS Umum Pusri Palembang,Sumatera Selatan,Kota Palembang,"Jl May Zen Kompl Pusri, 2 Ilir Palembang",Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,101,49,331
+3216427,RS Dokter Adam Talib Cikunir,Jawa Barat,Kota Bekasi,"Jl. Cikunir Raya dh/H. Napiah No.8, RT 006/RW 003 Jakamulya, Kec. Bekasi Selatan. Kota Bekasi Jawa Barat 17146",Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,101,22,106
+3315075,RS Umum Trimedika Ketapang,Jawa Tengah,Grobogan,Jl. Pangeran Puger (Jl. Raya Purwodadi-Pati Km. 6) Kec. Grobogan Kab. Grobogan,Rumah Sakit Umum,D,Non BLU/BLUD,Perusahaan,49,25,0
+3273026,RSU Bhayangkara Tk. II Sartika Asih,Jawa Barat,Kota Bandung,Jl. Moch. Toha No. 369 Bandung,Rumah Sakit Umum,B,Non BLU/BLUD,POLRI,220,63,468
+1571163,RS Umum Baiturahim Jambi,Jambi,Kota Jambi,"Jl. Prof. M. Yamin SH, No. 30 Kel. Lebak Bandung",Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,100,47,239
+1218024,RS Umum Melati ,Sumatera Utara,Serdang Bedagai,"Jl Deli No. 105-115 Perbaungan, Serdang Bedagai",Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,172,28,129
+1401011,RS Umum Daerah Teluk Kuantan,Riau,Kuantan Singingi,Jl Kesehatan No. 1 Sinambek,Rumah Sakit Umum,C,BLUD,Pemkab,113,63,199
+3276124,RS Umum Daerah Khidmat Sehat Afiat Kota Depok,Jawa Barat,Kota Depok,Jl. Raya Muchtar No. 99 Sawangan ,Rumah Sakit Umum,C,BLUD,Pemkot,229,47,490
+3216400,RS Uni Medika Setu Bekasi,Jawa Barat,Bekasi,Jl. Raya setu No.99 Desa Lubang Buaya Kec. Setu,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,140,34,49
+3201046,RS Umum Daerah Cibinong,Jawa Barat,Bogor,JL. KSR Dadi Kusmayadi No. 27 Cibinong Bogor,Rumah Sakit Umum,B,BLUD,Pemkab,515,103,795
+3273074,RS Umum Santo Borromeus,Jawa Barat,Kota Bandung,Jl. Ir. H. Juanda  No.100,Rumah Sakit Umum,B,Non BLU/BLUD,Organisasi Katholik,350,140,1656
+3208058,RS Umum Kuningan Medical Center,Jawa Barat,Kuningan,Jl.R.E. Martadinata No. 1 Kertawangunan Kec. Sindangagung Kab. Kuningan,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,159,45,238
+1807014,RS Umum Daerah Zainal Abidin Pagar Alam,Lampung,Way Kanan,"Jl. Raya Lintas Sumatera, Umpu Semenguk",Rumah Sakit Umum,C,BLUD,Pemkab,106,38,325
+3174416,RS Umum Patria IKKT,DKI Jakarta,Kota Jakarta Barat,"Jl. Cendrawasih No.1, Komplek Kemhan Mabes TNI Slipi, Kel. Palmerah, Kec. Palmerah, Kota Adm. Jakarta Barat, Prov. DKI Jakarta 11480",Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,100,62,54
+3173036,RS Umum AL Dr. Mintoharjo,DKI Jakarta,Kota Jakarta Pusat,"Jl. Bendungan Hilir No.17, RT.4/RW.3, Bendungan. Hilir, Kecamatan Tanah Abang, Kota Jakarta Pusat, Daerah Khusus Ibukota Jakarta 10210",Rumah Sakit Umum,B,BLU,TNI AL,217,91,705
+3172516,RS Umum Kartika Pulo Mas,DKI Jakarta,Kota Jakarta Timur,Jl. Pulo Mas Timur K No 2 Jakarta Timur,Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,140,53,272
+3171435,RS Ketergantungan Obat,DKI Jakarta,Kota Jakarta Timur,Jl. Lapangan Tembak No 75 Kelurahan Cibubur Kecamatan  Ciracas Jakarta Timur 13720,Rumah Sakit Ketergantungan Obat,B,BLU,Kemkes ,185,25,327
+1376011,RS Umum Ibnu Sina Kota Payakumbuh,Sumatera Barat,Kota Payakumbuh,Jl. Veteran No 14 Payakumbuh,Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Islam ,100,29,223
+1674008,RS Umum Daerah Petanang,Sumatera Selatan,Kota Lubuk Linggau,Jl. Soekarno Hatta KM 12.5 Kelurahan. Petanang Ilir Kecamatan. Lubuklinggau Utara 1. Kota Lubuk Linggau. Provinsi Sumatera Selatan,Rumah Sakit Umum,D,BLUD,Pemkot,50,14,30
+3324040,RS Umum Charlie Hospital,Jawa Tengah,Kendal,Dusun Balak RT 001 RW 006 Desa Ngabean Kec. Boja Kab. Kendal,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,100,25,103
+1205035,RS Umum Daerah Dolok Sanggul,Sumatera Utara,Humbang Hasundutan,Jl. dr. Ferdinand Lumban Tobing No. 1 Dolok Sanggul,Rumah Sakit Umum,C,BLUD,Pemkab,107,61,335
+3203015,RS Umum Daerah Sayang,Jawa Barat,Cianjur,Jl. Rumah Sakit No.1 Cianjur,Rumah Sakit Umum,B,BLUD,Pemkab,467,41,1431
+3305023,RS Umum Permata Medika Kebumen,Jawa Tengah,Kebumen,"JL. INDRAKILA NO.17, KEBUMEN, KEBUMEN, JAWA TENGAH",Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,158,34,309
+1771051,RS Bhayangkara Jitra Kota Bengkulu,Bengkulu,Kota Bengkulu,Jl. Veteran No.2 Kelurahan Jitra Kota Bengkulu,Rumah Sakit Umum,C,BLU,POLRI,100,47,458
+3172702,RS Umum Dharma Nugraha,DKI Jakarta,Kota Jakarta Timur,Jl. Balai Pustaka Baru 19 Rawamangun,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,101,43,72
+3311213,RS Umum Nirmala Suri,Jawa Tengah,Sukoharjo,Jl. Raya Solo Sukoharjo KM. 09 Sukoharjo 57527,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,116,112,196
+3201072,RS Umum Puri Cinere,Jawa Barat,Kota Depok,"Jl. Maribaya No.1 Puri Cinere,Kelurahan Pangkalan Jati, Kecamatan Cinere, Kota Depok, Provinsi Jawa Barat",Rumah Sakit Umum,B,Non BLU/BLUD,SWASTA/LAINNYA,202,114,901
+3216318,RS Umum Hermina Grand Wisata,Jawa Barat,Bekasi,Jl. Festival Boulevard Blok J AI No.1 Desa Lambang Sari Kec.Tambun Selatan Kab.Bekasi,Rumah Sakit Umum,B,Non BLU/BLUD,SWASTA/LAINNYA,250,102,592
+1308010,RS Umum Daerah dr. Achmad Darwis,Sumatera Barat,Lima Puluh Kota,"Jl. Tan Malaka No.1, Kec.Suliki",Rumah Sakit Umum,C,BLUD,Pemkab,100,39,366
+3328079,RS Ibu dan Anak Pala Raya,Jawa Tengah,Tegal,Jl. Pala Raya 11A Mejasem Barat Tegal Kec.Kramat,Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,SWASTA/LAINNYA,66,18,78
+3212042,RS Umum Bhayangkara Indramayu,Jawa Barat,Indramayu, Jl. Raya Pantura Km.73-75 Losarang - Indramayu,Rumah Sakit Umum,C,BLU,POLRI,132,30,304
+1306056,RS Umum Daerah Padang Pariaman,Sumatera Barat,Padang Pariaman,Jl.raya Padang bukittingi Km.42 Parit malintang,Rumah Sakit Umum,C,BLUD,Pemkab,181,42,269
+1671327,Charitas Hospital Kenten,Sumatera Selatan,Kota Palembang,JL.BETAWI RAYA NO 1340 RT 22 RW 06 KELURAHAN LEBONG GAJAH KECAMATAN SEMATANG BORANG PALEMBANG,Rumah Sakit Umum,D,Non BLU/BLUD,Organisasi Sosial,50,38,82
+3310425,RS Umum PKU Muhammadiyah Pedan,Jawa Tengah,Klaten,Jl. Pedan-Cawas KM. 01 Sobayan Pedan Klaten,Rumah Sakit Umum,D,Non BLU/BLUD,Organisasi Islam ,61,39,59
+3209014,RS Umum Daerah Waled,Jawa Barat,Cirebon," Jl. Prabu Kiansantang No. 4 Waled, Cirebon",Rumah Sakit Umum,B,BLUD,Pemkab,306,82,733
+1803034,RS Ibu Anak Hidayah Ibu,Lampung,Lampung Selatan,"JL. KESUMA BANGSA NO.128 WAY URANG, KALIANDA, Desa/Kelurahan Way Urang, Kec. Kalianda, Kab. Lampung Selatan, Provinsi Lampung, Kode Pos: 35551",Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,SWASTA/LAINNYA,41,19,48
+1504017,RS Royal Prima,Jambi,Kota Jambi,Jl. Raden Wijaya RT 35 Kebon Kopi Kec Jambi Selatan,Rumah Sakit Umum,C,Non BLU/BLUD,Perorangan,154,85,170
+1471022,RS Tk. IV Pekanbaru,Riau,Kota Pekanbaru,Jl Kesehatan No 2 Pekanbaru,Rumah Sakit Umum,D,Non BLU/BLUD,TNI AD,57,30,54
+1371444,RS Umum Daerah dr. Rasidin Padang,Sumatera Barat,Kota Padang,Jl. Air Paku Sungai Sapih Kecamatan Kuranji Kota Padang Sumatera Barat,Rumah Sakit Umum,C,BLUD,Pemkot,111,4,372
+3171802,RS Khusus Bedah Halimun,DKI Jakarta,Kota Jakarta Selatan,"Jl. Halimun No.9, Guntur Setiabudi, Desa/Kelurahan Guntur, Kec.Setiabudi, Kota Adm. Jakarta Selatan, Provinsi DKI Jakarta,Kode Pos: 12980",Rumah Sakit Khusus Bedah,C,Non BLU/BLUD,Perusahaan,28,21,43
+3201239,RS Ibu dan Anak Assalam,Jawa Barat,Bogor,"Jl. Raya Bogor KM 46,7 Nanggewer Mekar Cibinong Bogor",Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,Perusahaan,61,20,153
+2171077,RS Jasmine,Kepulauan Riau,Kota Batam,Komplek Pertokoan Duta Raya No. 05-11 Kel.Belian Kec. Batam Kota,Rumah Sakit Umum,D,Non BLU/BLUD,SWASTA/LAINNYA,50,16,18
+3326063,RS Prima Sehat Pekalongan,Jawa Tengah,Pekalongan,"Jl. Pantura Rembun No. 1, Kec. Siwalan, Kab. Pekalongan, 51137",Rumah Sakit Umum,D,Non BLU/BLUD,Perorangan,50,17,0
+1605044,RS Umum Daerah Muara Beliti,Sumatera Selatan,Musi Rawas," Jl. Pangeran Moehammad Amin, Komplek Perkantoran Pemerintah Kabupaten Musi Rawas, Ds. Muara Beliti Baru, Kec. Muara Beliti, Kab. Musi Rawas, Prov. Sumatera Selatan",Rumah Sakit Umum,D,BLUD,Pemkab,52,16,142
+1305015,RS Ibu dan Anak Sayang Ibu,Sumatera Barat,Tanah Datar,Jl. Hamka no. 273  Batusangkar Jorong Simpuruik Nagari Simpuruik Kecamatan Sungai Tarab Kabupaten Tanah Datar Provinsi Sumatera Barat,Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,SWASTA/LAINNYA,32,19,71
+1372013,RS Ibu dan Anak Permata Bunda Solok,Sumatera Barat,Kota Solok,"Jl. Nasir Sutan Pamuncak, By Pass Kelurahan KTK, Kecamatan Lubuk Sikarah Kota Solok",Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,Perusahaan,59,20,85
+3316063,RS Umum PKU Muhammadiyah Blora,Jawa Tengah,Blora,Jl. Raya Blora-Cepu Km 3 Desa Seso Kec. Jepon,Rumah Sakit Umum,D,Non BLU/BLUD,SWASTA/LAINNYA,86,20,133
+3275024,RS Mekar Sari,Jawa Barat,Kota Bekasi,Jl. Mekar Sari No. 1 Bekasi,Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,106,42,106
+1110075,RS Umum Daerah Dr. Fauziah Bireun,Aceh,Bireuen,Jl. Mayjen T. Hamzah Bendahara No. 13 Bireuen,Rumah Sakit Umum,B,BLUD,Pemkab,251,84,1178
+1223006,RS Umum Flora,Sumatera Utara,Labuhan Batu Utara,Jl. Jenderal Sudirman No. 29 Aek Kanopan  Kec.kualuh Hulu kab.Labuhanbatu utara/Kota. Aek kanopan provinsi Sumatera Utara kode pos 21457.,Rumah Sakit Umum,D,Non BLU/BLUD,Perusahaan,31,12,0
+1202029,RS Umum Armina Madina Panyabungan,Sumatera Utara,Mandailing Natal,Jl Merdeka No. 23 Kayu Jati - Panyabungan,Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,102,26,0
+3172137,RS Ibu dan Anak Sayyidah,DKI Jakarta,Kota Jakarta Timur," Jl. Taman malaka Selatan No.6 Pondok Kelapa, Jaktim",Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,SWASTA/LAINNYA,40,26,49
+3310395,RS Umum Cakra Husada,Jawa Tengah,Klaten,Jl. Merbabu No. 7 Klaten,Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,103,80,190
+3171785,RS Umum Bhayangkara Lemdiklat Polri,DKI Jakarta,Kota Jakarta Selatan,"JL. CIPUTAT RAYA NO 40, KELURAHAN  PONDOK PINANG, KECAMATAN KEBAYORAN LAMA",Rumah Sakit Umum,C,BLU,POLRI,4,55,248
+1275622,RS Umum Imelda Pekerja Indonesia,Sumatera Utara,Kota Medan,"Jl. Bilal No. 24, kel.Pulo Brayan Darat I, Kec.Medan Timur, Kode Pos 20239",Rumah Sakit Umum,B,Non BLU/BLUD,Perusahaan,224,98,458
+1604016,RS Umum Daerah Lahat,Sumatera Selatan,Lahat,Jl. Letjend Harun Sohar  I  No.28 Kelurahan Pasar Baru Kabupaten Lahat Sumatera Selatan,Rumah Sakit Umum,C,BLUD,Pemkab,204,30,385
+1805060,RS Artha Bunda,Lampung,Lampung Tengah,"Jl. Lintas Timur RT/RW 017/08 Desa Sido Binangun,Kec.Way Seputih,Kab. Lampung Tengah Propinsi Lampung",Rumah Sakit Umum,D,Non BLU/BLUD,Perusahaan,50,16,0
+3172083,RS Tk. IV Cijantung,DKI Jakarta,Kota Jakarta Timur,Jl. Mahoni No. 1 Cijantung II Rt 005/004  Pasar Rebo Jakarta Timur,Rumah Sakit Umum,C,Non BLU/BLUD,TNI AD,100,27,88
+3173723,RS Siloam Agora,DKI Jakarta,Kota Jakarta Pusat,Jl. Letjend Suprapto No.1 ,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,100,84,0
+1601088,RS Ibu dan Anak Graha Kurnia,Sumatera Selatan,Ogan Komering Ulu,Jl.Syekh Kaliyudin (Kemiling) Rt. 11 Rw. 04 Desa Tanjung Baru Kec. Baturaja Timur Kab. Ogan Komering Ulu Provinsi Sumatera Selatan,Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,SWASTA/LAINNYA,26,8,21
+1207052,RS Sri Pamela Torgamba,Sumatera Utara,Labuhan Batu Selatan,Jl. Lintas Sumatera - Riau KM. 380,Rumah Sakit Umum,D,Non BLU/BLUD,BUMN,58,24,85
+3217005,RS Karisma Cimareme,Jawa Barat,Bandung Barat,Jl. Raya Cimareme No. 235 RT. 03 RW. 01 Kec.Ngamprah,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,112,46,132
+3272014,"RS Umum Daerah R. Syamsudin, SH",Jawa Barat,Kota Sukabumi,Jl. Rumah Sakit No. 1 Kota Sukabumi,Rumah Sakit Umum,B,BLUD,Pemkot,538,108,1509
+1275600,RS Umum Prima Husada Cipta Medan,Sumatera Utara,Kota Medan,"Jalan Stasiun No.92, Belawan II, Medan Kota Belawan, Belawan Bahagia, Medan Kota Belawan, Kota Medan, Sumatera Utara 20411",Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,116,34,135
+3275067,RS Umum Daerah Pondokgede,Jawa Barat,Kota Bekasi,Jl. Raya Jatiwaringin 1 RT 01 RW 11 Kel. Jatiwaringin Kec. Pondok gede,Rumah Sakit Umum,D,BLUD,Pemkot,72,29,26
+1404027,RS Umum  Amalia Medika,Riau,Pelalawan,Jl Lintas Timur Pangkalan Kerinci - Pelalawan - Riau,Rumah Sakit Umum,D,Non BLU/BLUD,Perusahaan,70,21,85
+1311002,RS Umum Daerah Sungai Rumbai,Sumatera Barat,Dharmasraya,Jl. Lintas Sumatera Jorong Ujung Koto Nagari Sungai Rumbai Timur Kecamatan Sungai Rumbai Kabupaten,Rumah Sakit Umum,D,BLUD,Pemkab,63,12,96
+1376016,RS Ibu dan Anak Sukma Bunda,Sumatera Barat,Kota Payakumbuh,Jl. Soekarno-Hatta Kelurahan Bulakan Balai Kandi Kecamatan Payakumbuh Barat Kota Payakumbuh Provinsi Sumatera Barat,Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,Perusahaan,38,15,48
+3204130,RS Mata Bandung Eye Center,Jawa Barat,Kota Bandung,"Jl. Buah Batu No.147 Kel. Turangga Kec. Lengkong Kota Bandung 40265 -6.9377070, 107.6238201",Rumah Sakit Khusus Mata,C,Non BLU/BLUD,SWASTA/LAINNYA,16,25,52
+3273464,RS Khusus Gigi dan Mulut UNPAD,Jawa Barat,Kota Bandung,Jl. Sekeloa Selatan I Bandung,Rumah Sakit Khusus Gigi dan Mulut,A,Non BLU/BLUD,Kementerian Lain,13,20,142
+1872042,RS Umum Muhammadiyah Metro,Lampung,Kota Metro,"Jl. Soekarno Hatta No.42 Mulyojati 16B, Metro Barat",Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,201,42,481
+3314012,RS Umum Daerah dr. Soehadi Prijonegoro,Jawa Tengah,Sragen," Jl. Raya Sukowati No.534, Sragen",Rumah Sakit Umum,B,BLUD,Pemkab,275,77,853
+3273030,RSAU dr. M. Salamun,Jawa Barat,Kota Bandung,Jl. Ciumbuleuit 203 Bandung,Rumah Sakit Umum,B,BLU,TNI AU,200,104,212
+3213045,RS Umum Pamanukan Medical Center (PMC),Jawa Barat,Subang,"Jl. Raya Rancasari KM 4,35  Rt 10/Rw 04 Ds.Rancasari Kec.Pamanukan Kab.Subang",Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,100,32,185
+1771036,RS Rafflesia Bengkulu,Bengkulu,Kota Bengkulu,Jln. Mahoni No.10 Kelurahan Padang Jati Kecamatan Ratu Samban Kota Bengkulu Kode Pos 38227,Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,100,33,266
+1671328,RS Khusus Gigi dan Mulut Palembang Provinsi Sumate,Sumatera Selatan,Kota Palembang,Jl. Kolonel. H. Burlian KM. 6 Palembang,Rumah Sakit Khusus Gigi dan Mulut,C,BLUD,Pemprop,21,17,141
+3206055,RS Umum Islam Hj. Siti Muniroh,Jawa Barat,Kota Tasikmalaya,Jl. Tamansari No 228 Kelurahan Mulyasari Kecamatan Tamansari ,Rumah Sakit Umum,D,Non BLU/BLUD,Organisasi Islam ,70,29,41
+1171163,RS Gigi Mulut Universitas Syiah Kuala,Aceh,Kota Banda Aceh,Jl. Prof A. Madjid Ibrahim I No. 5 Banda Aceh Kel. Punge Jurong,Rumah Sakit Khusus Gigi dan Mulut,B,BLU,Kementerian Lain,11,24,0
+3374145,RS Umum Hermina Pandanaran,Jawa Tengah,Kota Semarang,Jl. Pandanaran No.24 Semarang,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,150,112,590
+1571164,RS Umum Rimbo Medika,Jambi,Kota Jambi,"Jalan, Kapten  Pattimura RT. 02 No. 58 kelurahan kenali besar,kecamatan Alam Barajo Kota Jambi Provinsi Jambi",Rumah Sakit Umum,D,Non BLU/BLUD,Organisasi Sosial,36,17,22
+1302015,RS Khusus Ibu dan Anak Permata Hati,Sumatera Barat,Pesisir Selatan,"Jl. Rawang Painan Utara, Nagari Painan Kec. IV Jurai, Kab Pesisir Selatan, Provinsi Sumatra Barat",Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,SWASTA/LAINNYA,30,20,1
+1106013,RS Umum Daerah Datu Beru Takengon,Aceh,Aceh Tengah,Jl. Rumah Sakit No.153 Kec. Kebayakan ,Rumah Sakit Umum,B,BLUD,Pemkab,376,80,470
+3214040,RS Umum Karina Medika,Jawa Barat,Purwakarta,JL Baru Kp. Krajan RT 31 RW 09 Desa Maracang  Kec. Babakancikao Kab. Purwakarta  41151,Rumah Sakit Umum,D,Non BLU/BLUD,Perusahaan,75,21,133
+1671276,RS Umum Myria Palembang,Sumatera Selatan,Kota Palembang,Jl. Kol. H. Barlian Km. 7 No. 228 Kota. Palembang,Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Katholik,103,37,421
+3216407,RS Cahaya Medika,Jawa Barat,Bekasi,Kampung Kebon RT. 002 RW. 01 Desa Jejalen Kec. Tambun Utara,Rumah Sakit Umum,D,Non BLU/BLUD,Perusahaan,30,18,6
+1103021,RS Cahaya Sehat,Aceh,Aceh Selatan,"Jl. Panglima Raja Lelo, No. 10, Gampong Hilir, Kec. Tapaktuan",Rumah Sakit Umum,D,Non BLU/BLUD,Kementerian Lain,71,20,0
+1671343,RS Umum Ar-Rasyid Palembang,Sumatera Selatan,Kota Palembang,JL. H. M. Saleh No. 02 KM. 7 Kel. Sukarami Kec. Sukarami Palembang,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,100,29,336
+1221002,RS Umum Permata Madina Sibuhuan,Sumatera Utara,Padang Lawas,Jl Ki Hajar Dewantara Sibuhuan,Rumah Sakit Umum,D,Non BLU/BLUD,SWASTA/LAINNYA,62,20,96
+1207067,RS Umum Karya Bakti Ujung Bandar,Sumatera Utara,Labuhan Batu,Jalan Karya Bakti No. 20 Kelurahan Ujung Bandar Kecamatan Rantau Selatan Kabupaten Labuhanbatu Sumatera Utara,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,100,23,93
+1805046,RS Umum Kartini,Lampung,Lampung Tengah,Jl. KARTINI NO. 104 KALIREJO,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,113,24,117
+3175031,RS Umum Akademik Atma Jaya,DKI Jakarta,Kota Jakarta Utara,Jl. Pluit Raya Jakarta Utara No. 02,Rumah Sakit Umum,B,Non BLU/BLUD,Organisasi Katholik,202,48,259
+3172749,RS Pusat Otak Nasional Prof DR. dr. Mahar Mardjono,DKI Jakarta,Kota Jakarta Timur,Jl. MT Haryono Kav. 11 Kel. Cawang Kec. Kramat Jati,Rumah Sakit Khusus Otak,A,BLU,Kemkes ,287,61,1673
+3216465,RS Mitra Keluarga Grand Wisata,Jawa Barat,Bekasi,"Jl. Boulevard Grand Wisata, Kel. Lambangsari",Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,101,29,0
+3325037,RS Umum Qim,Jawa Tengah,Batang,"Jl. Urip Sumoharjo, Sambong",Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,192,49,484
+1708010,RS Umum Daerah Kepahiang,Bengkulu,Kepahiang,Jl. Lintas Kepahiang-Bengkulu KM 03 Desa Tebat Monok Kepahiang,Rumah Sakit Umum,C,BLUD,Pemkab,137,35,353
+3314090,RS Umum PKU Muhammadiyah Sragen ,Jawa Tengah,Sragen,"Jl. Raya Sragen-Solo Km. 8, Masaran, Sragen",Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,104,33,210
+3173441,RS Umum Primaya Evasari Hospital,DKI Jakarta,Kota Jakarta Pusat,"Jl. Rawamangun No. 47, Rawasari, Cempaka Putih, Jakarta Pusat",Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,102,76,518
+3375071,RS Umum Karomah Holistic,Jawa Tengah,Kota Pekalongan,"Jl. Gajah Mada Barat No.124,Pekalongan",Rumah Sakit Umum,D,Non BLU/BLUD,SWASTA/LAINNYA,56,16,61
+1471391,RS Khusus Mata Pekanbaru Eye Center ,Riau,Kota Pekanbaru,Jl Soekarno Hatta No 236 Pekanbaru,Rumah Sakit Khusus Mata,C,Non BLU/BLUD,Perusahaan,16,17,63
+1305014,RS Umum Daerah Prof. Dr. M.A. Hanafiah,Sumatera Barat,Tanah Datar,Jl. Bundo Kanduang no 1 Batusangkar,Rumah Sakit Umum,C,BLUD,Pemkab,176,39,450
+1509043,RS Kuamang Kuning,Jambi,Bungo,Jl. Asahan Desa Purwasari Kecamatan Pelepat Ilir,Rumah Sakit Umum,Belum Ditetapkan,Non BLU/BLUD,Pemkab,14,8,0
+1371464,RS. Universitas Andalas,Sumatera Barat,Kota Padang,"Kompleks kampus Unand, Limau Manis, Kec. Pauh, PADANG",Rumah Sakit Umum,B,Non BLU/BLUD,Kementerian Lain,202,63,390
+3318114,RS Keluarga Sehat Tayu,Jawa Tengah,Pati,"Jl. Pati-Tayu KM 27, Tayu Pati ",Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,144,37,122
+3174030,RS Umum Bhakti Mulia,DKI Jakarta,Kota Jakarta Barat,Jl. KS Tubun No.79 Slipi Jakbar,Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,206,34,200
+3277031,RS Umum Tk. II Dustira,Jawa Barat,Kota Cimahi,Jl. dr. Dustira No.1 Kel. Baros Kec. Cimahi Tengah ,Rumah Sakit Umum,B,BLU,TNI AD,453,127,1422
+1471389,RS Ibu dan Anak Hermina Rumbai,Riau,Kota Pekanbaru,"Jl. Khayangan No.53, Limbungan Baru, Rumbai Pesisir, Pekanbaru City, Riau 28261",Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,Perusahaan,25,14,19
+1674002,RS AR Bunda Kota Lubuk Linggau,Sumatera Selatan,Kota Lubuk Linggau,"Jl. Garuda No. 245 RT. 03 Kel. Bandung Kiri Kec. Lubuklinggau Barat I Kota Lubuklinggau, Sumsel",Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,280,34,206
+1771014,RS Umum Daerah Dr. M. Yunus Bengkulu,Bengkulu,Kota Bengkulu,Jl. Bayangkara Kel. Sido Mulyo Kec. Gading Cempaka Kota Bengkulu,Rumah Sakit Umum,B,BLUD,Pemprop,240,52,699
+3172755,RS Jantung Jakarta,DKI Jakarta,Kota Jakarta Timur,"Jl. Matraman Raya No. 23, RT 002 RW 001, Jakarta Timur, DKI Jakarta. 13140",Rumah Sakit Khusus Jantung,B,Non BLU/BLUD,Perusahaan,81,50,233
+3328035,RS Umum Daerah Suradadi,Jawa Tengah,Tegal,Jl. Raya Tegal-Pemalang KM.12 ,Rumah Sakit Umum,C,BLUD,Pemkab,152,38,256
+3215100,RS Umum Delima Asih Sisma Medika,Jawa Barat,Karawang,"Jl. Wirasaba No.54, Johar - Karawang",Rumah Sakit Umum,D,Non BLU/BLUD,SWASTA/LAINNYA,55,22,21
+3275414,RS CItra Arafiq Bekasi,Jawa Barat,Kota Bekasi,Jl. Macem Sumur Batu RT.004 RW.001 Kel. Cikiwul Kec. Bantar Gebang-Kota Bekasi,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,133,24,0
+1274062,RS Umum Universitas Prima Indonesia,Sumatera Utara,Kota Tebing Tinggi,Jl. Simalungun No. 7A,Rumah Sakit Umum,D,Non BLU/BLUD,Organisasi Sosial,54,9,6
+2071034,RS Badan Pengusahaan Batam,Kepulauan Riau,Kota Batam,"Jl. Dr. Cipto Mangunkusumo No.1,  Sekupang,Batam",Rumah Sakit Umum,B,Non BLU/BLUD,Kementerian Lain,219,101,417
+3172301,RS Khusus Bedah Rawamangun,DKI Jakarta,Kota Jakarta Timur,"Jl. Balai Pustaka Raya No. 29 - 31, Rawamangun",Rumah Sakit Khusus Bedah,C,Non BLU/BLUD,Organisasi Sosial,35,21,81
+3208061,RS Jantung Hasna Medika Kuningan,Jawa Barat,Kuningan,Jl. Raya Cigugur Lingkungan Manis RT. 030 RW. 011 Kecamatan Cigugur,Rumah Sakit Khusus Jantung,B,Non BLU/BLUD,Perusahaan,75,33,134
+3201256,RS Universitas Indonesia,Jawa Barat,Kota Depok,"Jl. Prof. Dr. Bahder Djohan, Kampus Universitas Indonesia Depok",Rumah Sakit Umum,A,Non BLU/BLUD,Kementerian Lain,300,147,120
+1174016,RS Umum Cut Meutia Kab. Aceh Utara,Aceh,Kota Lhokseumawe,Jl. Banda Aceh-Medan Km.6 Buket Rata Lhokseumawe,Rumah Sakit Umum,B,BLUD,Pemkab,275,106,1352
+1471386,RS Ibu dan Anak Annisa,Riau,Kota Pekanbaru,Jl Garuda No.66 Kel.Tangkerang Tengah Kec.Marpoyan Damai,Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,Perusahaan,27,14,43
+1771007,RS Umum Ummi Bengkulu,Bengkulu,Kota Bengkulu,Jln. Hibrida Raya No. 01 RT 23 RW 08,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,119,38,267
+3277021,RS Umum Kasih Bunda,Jawa Barat,Kota Cimahi,Jl. Mahar Martanegara No.166 Kel. Baros Kec. Cimahi Tengah,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,190,75,340
+1275913,RS Umum Universitas Sumatera Utara,Sumatera Utara,Kota Medan,Jl. Dr. T. Mansur No. 66 Kampus USU Medan 20154,Rumah Sakit Umum,C,Non BLU/BLUD,Kementerian Lain,210,55,683
+3271161,RS Umum Melania,Jawa Barat,Kota Bogor,"Jl. Pahlawan No.91, Kota Bogor",Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,109,57,638
+3172748,RS Umum Alia Hospital,DKI Jakarta,Kota Jakarta Timur,Jl. Pahlawan Revolusi No. 100 Pondok Bamabu,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,100,40,326
+1605043,RS Umum Daerah Rupit Kabupaten Musi Rawas Utara,Sumatera Selatan,Musi Rawas Utara,Jl. Kesehatan No. 1 Desa Lawang Agung Kec. Rupit Kab. Musi Rawas Utara Provinsi Sumatera Selatan ,Rumah Sakit Umum,D,BLUD,Pemkab,88,35,347
+3171450,RS Umum Setia Mitra,DKI Jakarta,Kota Jakarta Selatan,"Jl. Fatmawati No. 80-82, RT 3 RW 10, Kel. Cilandak Barat, Kec. Cilandak, Jakarta Selatan, DKI Jakarta, 12430",Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,105,75,260
+1872053,RS Ibu dan Anak Anugerah Medical Center Metro,Lampung,Kota Metro,"Jl. Kunang 15 Kauman, Metro",Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,Organisasi Sosial,60,24,81
+1212198,RS Umum Daerah Bangun Purba,Sumatera Utara,Deli Serdang,Jl. Perintis Kemerdekaan No. 60 Desa Bangun Purba Kec.Bangun Purba,Rumah Sakit Umum,D,BLUD,Pemkab,55,13,0
+3319025,RS Ibu dan Anak Miriam,Jawa Tengah,Kudus,"Jl. Ahmad Yani 58 Kelurahan Panjunan Kecamatan Kota, Kabupaten Kudus, Provinsi Jawa Tengah ",Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,Organisasi Katholik,28,17,43
+3311230,RS PKU Muhammadiyah Kartasura,Jawa Tengah,Sukoharjo,"Jl. Slamet Riyadi No. 06, Kelurahan Kartasura, Kec. Kartasura, Kab. Sukoharjo, Jawa Tengah",Rumah Sakit Umum,D,Non BLU/BLUD,Organisasi Islam ,56,21,71
+3173521,RS Umum Daerah Tarakan,DKI Jakarta,Kota Jakarta Pusat,"Jl. Kyai Caringin no. 7 RT 11 / RW 04, Cideng, Kec. Gambir",Rumah Sakit Umum,A,BLUD,Pemprop,437,125,1065
+1872016,RS Umum Daerah Ahmad Yani Metro,Lampung,Kota Metro,Jl.Jend. A.Yani No.13 Kota Metro,Rumah Sakit Umum,B,BLUD,Pemkot,280,95,973
+3302030,RS Umum Tk. III Wijayakusuma,Jawa Tengah,Banyumas,Jl. Prof.Dr. HR Bunyamin Purwokerto Kel. Bancarkembar Kec. Purwokerto Utara Kab. Banyumas,Rumah Sakit Umum,C,BLU,TNI AD,154,88,30
+1871020,RS Umum  Mardi Waluyo,Lampung,Kota Metro,"Jl. Jenderal Sudirman 156,Kota Metro, Lampung",Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,199,31,293
+3276039,RS Umum Bhayangkara Brimob,Jawa Barat,Kota Depok,"JL Komjen Pol. M Yasin, Kelapadua, Cimanggis",Rumah Sakit Umum,C,BLU,POLRI,157,67,164
+3305081,RS Umum Wijayakusuma,Jawa Tengah,Kebumen,"Jl. Gelatik No.1 Panjer, Kebumen",Rumah Sakit Umum,D,Non BLU/BLUD,Organisasi Sosial,70,20,122
+3273096,RS Umum Pindad,Jawa Barat,Kota Bandung,Jl. Gatot Soebroto No. 517 Kel. Sukapura Kec. Kiaracondong,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,103,44,320
+1276078,RS Umum AL Fuadi,Sumatera Utara,Kota Binjai,Jl Ahmad Yani No 23 Kel. Kartini Kec. Binjai Kota,Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,124,31,106
+2105005,RS Umum Daerah Tarempa,Kepulauan Riau,Kepulauan Anambas,"Jl. Imam Bonjol No. 61, Kelurahan Tarempa, Kec. Siantan,  Kabupaten Kepualauan Anambas, Provinsi Kepulauan Riau",Rumah Sakit Umum,D,Non BLU/BLUD,Pemkab,65,18,68
+1471150,RS Prof. Dr. Tabrani,Riau,Kota Pekanbaru,"Jl Jend. Sudirman 410, Pekanbaru",Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,123,54,197
+1806037,RS Maria Regina,Lampung,Lampung Utara,"Jl. Abdoel Moeloek No. 119 Tanjung Aman, Kotabumi, Lampung Utara",Rumah Sakit Umum,D,Non BLU/BLUD,Organisasi Katholik,63,44,50
+1171110,RS Umum Daerah Meuraxa,Aceh,Kota Banda Aceh,Jl. Soekarno Hatta Km. 2 Desa Mibo Kecamatan Banda Raya,Rumah Sakit Umum,B,BLUD,Pemkot,310,77,487
+1109028,RS Umum Mufid,Aceh,Pidie,"JL. PROF. A. MAJID IBRAHIM, NO. 62-66, KEC. KOTA SIGLI KABUPATEN PIDIE, ACEH",Rumah Sakit Umum,D,Non BLU/BLUD,Perusahaan,102,64,208
+1375051,RS Umum Madina,Sumatera Barat,Kota Bukittinggi,"Jl. Urip Sumoharjo, Kel. Tarok Dipo, Kec. Guguak Panjang, Kota Bukittinggi, Prov. Sumatera Barat",Rumah Sakit Umum,D,Non BLU/BLUD,Organisasi Islam ,61,27,229
+3278016,RS Ibu dan Anak Sayang Bunda,Jawa Barat,Kota Tasikmalaya,"Jln. Sukalaya 1 No 22 Kel. Argasari Kec. Cihideung Kota Tasikmalaya 46122,  Jawa Barat",Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,SWASTA/LAINNYA,26,11,17
+3204101,RS Umum Daerah Cicalengka,Jawa Barat,Bandung,"  Jl. H. Darham No.35 - Cikopo, Cicalengka Kab. Bandung ",Rumah Sakit Umum,C,BLUD,Pemkab,136,32,332
+3329112,RS Harapan Sehat Jatibarang,Jawa Tengah,Brebes,"Jl. Raya Jatibarang-Brebes, Janegara, Jatibarang",Rumah Sakit Umum,D,Non BLU/BLUD,Perusahaan,50,25,37
+1212093,RS Umum Sari Mutiara Lubuk Pakam,Sumatera Utara,Deli Serdang,"Jl. Medan No.17,Lubuk Pakam",Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,104,33,148
+3277020,RS Umum Daerah Cibabat,Jawa Barat,Kota Cimahi, Jl. Jend. H. Amir Machmud No. 140 Kel. Cibabat Kec. Cimahi Utara,Rumah Sakit Umum,B,BLUD,Pemkot,303,78,647
+1109027,RS Umum Daerah TGK. Abdullah Syafii Beureuneun,Aceh,Pidie,"Jl. Banda Aceh-Medan Km. 125,5 Kota Mini  Beureunuen Kec. Mutiara Timur",Rumah Sakit Umum,C,BLUD,Pemkab,200,25,801
+3374372,RS Islam Gigi dan Mulut Sultan Agung,Jawa Tengah,Kota Semarang,Jl. Raya Kaligawe Km. 4,Rumah Sakit Khusus Gigi dan Mulut,B,Non BLU/BLUD,SWASTA/LAINNYA,14,17,75
+3214032,RS Umum dr. Abdul Radjak Purwakarta,Jawa Barat,Purwakarta,Jl. Raya Bungur Sari No. 36 Purwakarta,Rumah Sakit Umum,B,Non BLU/BLUD,Perusahaan,247,58,605
+3171786,RS Umum Mayapada,DKI Jakarta,Kota Jakarta Selatan,Jalan Lebak Bulus I. Kav. 29,Rumah Sakit Umum,B,Non BLU/BLUD,Perusahaan,260,41,959
+1803021,"RS Umum Daerah Dr. H. Bob Bazar, SKM",Lampung,Lampung Selatan,"Jl. Lettu Rohani No. 14 B, Desa Kedaton, Kecamatan Kalianda, Kabupaten Lampung Selatan, Provinsi Lampung",Rumah Sakit Umum,C,BLUD,Pemkab,166,38,446
+3174509,RS Ibu dan Anak St. Yusuf,DKI Jakarta,Kota Jakarta Utara,Jl. Ganggeng Raya No. 9 Kel. Sungai Bambu Tanjung Priok,Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,Organisasi Katholik,41,14,129
+3174519,RS Umum Mitra Keluarga Kalideres,DKI Jakarta,Kota Jakarta Barat,JL PETA SELATAN NO 1 RT/RW 007/011 KEL KALIDERES KEC KALIDERES JAKARTA BARAT,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,92,75,465
+1809002,RS Umum Daerah Pesawaran,Lampung,Pesawaran,"Jln. Raya Kedondong, Sukamarga, Desa Gedong Tataan Kec. Gedong Tataan, kab. Pesawaran",Rumah Sakit Umum,C,BLUD,Pemkab,107,26,115
+3172746,RS Khusus Daerah Duren Sawit,DKI Jakarta,Kota Jakarta Timur,Jl. Duren Sawit Baru Jakarta Timur,Rumah Sakit Khusus Jiwa,A,BLUD,Pemprop,534,53,422
+1273108,RS Rasyida Siantar,Sumatera Utara,Kota Pematang Siantar,"Jl. Seram Atas No. 5B, Kel. Bantan Kec. Siantar Barat Kota Pematang Siantar, Prov. Sumatera Utara - INDONESIA",Rumah Sakit Umum,D,Non BLU/BLUD,SWASTA/LAINNYA,44,14,47
+1103022,RS Umum Daerah Type D Pratama T. Cut Ali,Aceh,Aceh Selatan,Jl. Padang Ketek Gampong Kedai Rundeng Kec. Kluet Selatan,Rumah Sakit Umum,D PRATAMA,Non BLU/BLUD,Pemkab,0,3,0
+1371463,RS Khusus Bedah Kartika Docta,Sumatera Barat,Kota Padang,"Jl. Gajah Mada No.14 Kelurahan Gunung Pangilun, Kecamatan Padang Utara, Kota Padang",Rumah Sakit Khusus Bedah,C,Non BLU/BLUD,SWASTA/LAINNYA,25,16,53
+1702047,RS Assalam,Bengkulu,Rejang Lebong,"Jl. MH. Thamrin No. 04 Kel. Air Rambai, Kec. Curup",Rumah Sakit Umum,D,Non BLU/BLUD,SWASTA/LAINNYA,67,4,0
+1171015,RS Umum Daerah  Dr. Zainoel Abidin,Aceh,Kota Banda Aceh,"Jl. Tgk Daud Beureueh, NO. 108 B. Aceh",Rumah Sakit Umum,A,BLUD,Pemprop,833,141,2039
+1275932,RS Gigi dan Mulut Prima,Sumatera Utara,Kota Medan,Jl. Pabrik Tenun No. 103,Rumah Sakit Khusus Gigi dan Mulut,C,Non BLU/BLUD,SWASTA/LAINNYA,10,13,33
+1307017,RS Ibu dan Anak Rezki Bunda,Sumatera Barat,Agam,"Jln. Gajah Mada No. 435A Lansano. Kec. Lubuk Basung, Kabupaten Agam, Provinsi Sumatera Barat",Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,Perorangan,40,21,110
+1104011,RS Umum Daerah H. Sahudin Kutacane,Aceh,Aceh Tenggara,Jl. Kutacane - Blangkejeren Km. 3 Kec. Badar Kabupaten Aceh Tenggara Provinsi Aceh,Rumah Sakit Umum,C,BLUD,Pemkab,180,32,493
+3174453,RS Umum Cinta Kasih Tzu Chi,DKI Jakarta,Kota Jakarta Barat,JL. KAMAL RAYA OUTER RING ROAD CENGKARENG,Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,145,36,213
+1209065,RS Umum Daerah Parapat,Sumatera Utara,Simalungun,Jl. Kolonel TPR Sinaga Parapat,Rumah Sakit Umum,D,BLUD,Pemkab,54,13,110
+1275997,RS Umum Bina Kasih,Sumatera Utara,Kota Medan,Jl Jend. TB.Simatupang No.148 Sunggal ,Rumah Sakit Umum,B,Non BLU/BLUD,Organisasi Sosial,327,84,158
+3172126,RS Umum Daerah Pasar Rebo,DKI Jakarta,Kota Jakarta Timur,Jl. TB Simatupang No.30,Rumah Sakit Umum,B,BLUD,Pemprop,295,55,387
+3175016,RS Umum Daerah Koja,DKI Jakarta,Kota Jakarta Utara,"Jl. Deli No.4 Tanjung Priok,Jakut",Rumah Sakit Umum,B,Non BLU/BLUD,Pemprop,818,85,1773
+1114011,RS Umum Daerah Muda Sedia Kabupaten Aceh Tamiang,Aceh,Aceh Tamiang,Jl. Kesehatan Kab.Aceh Tamiang ,Rumah Sakit Umum,C,BLUD,Pemkab,287,31,398
+3311231,RS Islam Surakarta YARSIS,Jawa Tengah,Sukoharjo,Jl. Ahmad Yani Mendungan Pabelan Kartasura Sukoharjo,Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Islam ,8,84,0
+2171065,RS Hj. Bunda Halimah Batam,Kepulauan Riau,Kota Batam,Jl. Uniba Bl. A09 Kawasan Uniba Batam Center Kelurahan Belian Kecamatan Batam Kota Provinsi Kepulauan Riau,Rumah Sakit Umum,B,Non BLU/BLUD,SWASTA/LAINNYA,229,22,53
+1171146,RS Ibu dan Anak Cempaka Az Zahra Banda Aceh,Aceh,Kota Banda Aceh,"Jl. Syiah Kuala No. 88, Bandar Baru, Kec. Kuta Alam, Kota Banda Aceh, Provinsi Aceh",Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,Perusahaan,46,18,66
+3201241,RS Umum Ummi,Jawa Barat,Kota Bogor,Jl. Empang II No. 2 Bogor Selatan Kota Bogor,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,201,42,343
+1603101,RS Umum Trijaya Medical Center,Sumatera Selatan,Muara Enim,"Jl. Lintas Baturaja No. 541 Tanjung Buhuk, Kelurahan Tanjung Enim, Kecamatan Lawang Kidul, Kabupaten Muara Enim, Provinsi Sumatera Selatan",Rumah Sakit Umum,D,Non BLU/BLUD,Perusahaan,52,26,0
+3172771,RS Umum Daerah Cipayung,DKI Jakarta,Kota Jakarta Timur,"Jl. Mini III RT 004 RW 003 Kelurahan Bambu Apus, Kecamatan Cipayung Kota Jakarta Timur DKI Jakarta",Rumah Sakit Umum,D,BLUD,Pemprop,56,25,237
+3275415,RS Paramedika,Jawa Barat,Kota Bekasi,"Jl. Raya Kali Abang Tengah RT. 003/031 Kelurahan Pejuang, Kec. Medan Satria",Rumah Sakit Umum,D,Non BLU/BLUD,SWASTA/LAINNYA,31,2,0
+3203037,RS Umum Daerah Cimacan,Jawa Barat,Cianjur,"Jl. Raya Cimacan No.17, Cianjur",Rumah Sakit Umum,C,BLUD,Pemkab,170,92,261
+3171023,RS Umum Pusat Pertamina,DKI Jakarta,Kota Jakarta Selatan,"Jl. Kyai Maja No.43 Kebayoran Baru,Jakarta Selatan",Rumah Sakit Umum,B,Non BLU/BLUD,BUMN,228,65,962
+1601013,RS Umum Daerah Dr. Ibnu Sutowo Baturaja,Sumatera Selatan,Ogan Komering Ulu,"Jl. Dr. Moh.Hatta No.1,Baturaja",Rumah Sakit Umum,C,BLUD,Pemkab,170,90,679
+3273015,RS Umum Pusat Dr. Hasan Sadikin,Jawa Barat,Kota Bandung,Jl. Pasteur No. 38 Bandung,Rumah Sakit Umum,A,BLU,Kemkes ,926,81,2979
+1801016,RS Ibu dan Anak Bunda,Lampung,Lampung Barat,"Jl. Raden Intan II, No.36, Kelurahan Way Mengaku, Kecamatan Balik Bukit",Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,Perusahaan,49,18,86
+1509029,RS Ibu dan Anak Moelia,Jambi,Bungo,Jl. Diponegoro RT. 13 RW. 04 Pasir Putih Muara Bungo,Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,Perorangan,47,27,18
+3216252,RS Umum Daerah Kab.Bekasi,Jawa Barat,Bekasi," Jl. Teuku Umar Cibitung,Bekasi",Rumah Sakit Umum,B,BLUD,Pemkab,256,118,861
+3216185,RS Umum Hosana Medica,Jawa Barat,Bekasi,"Jl. BIIE Utama no. 1, Lippo Cikarang, Kelurahan Cibatu, Kecamatan Cikarang Selatan, Kabupaten Bekasi Jawa Barat",Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,104,29,84
+3311225,RS Umum PKU Muhammadiyah Sukoharjo,Jawa Tengah,Sukoharjo,"Jl. Mayor Sunaryo No. 37, Kelurahan Sukoharjo, Kecamatan Sukoharjo, Kabupaten Sukoharjo, Provinsi Jawa Tengah",Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Islam ,6,95,156
+3205021,RS Umum Tk. IV Guntur,Jawa Barat,Garut,Jl. Bratayuda No. 101 Kelurahan Kota Kulon Kecamatan Garut Kota Kabupaten Garut Provinsi Jawa Barat,Rumah Sakit Umum,C,BLU,TNI AD,164,46,310
+1112011,RS Umum Daerah Teungku Peukan,Aceh,Aceh Barat Daya,"Jl. Nasional Padang Meurante Desa Ujung Padang, Kec. Susoh",Rumah Sakit Umum,C,BLUD,Pemkab,256,96,1100
+3171461,RS Umum Tebet,DKI Jakarta,Kota Jakarta Selatan,Jl. Letjen MT Haryono kav 13 Jakarta Selatan,Rumah Sakit Umum,B,Non BLU/BLUD,Organisasi Sosial,203,66,142
+1275126,RS Umum Methodist,Sumatera Utara,Kota Medan,"Jl M. H. Thamrin No. 105, Medan",Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Protestan,106,57,104
+1871002,RS Wisma Rini,Lampung,Pringsewu,Jl. Wisma Rini Nomor 1 Kel. Pringsewu Selatan Kec. Pringsewu Kab. Pringsewu Prov. Lampung,Rumah Sakit Umum,D,Non BLU/BLUD,Perorangan,68,34,145
+2071054,RS Ibu dan  Anak Griya Medika Batam,Kepulauan Riau,Kota Batam,Komp. Mega Indah A-B No.3-4,Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,Perusahaan,29,18,40
+1275830,RS Umum Wulan Windy,Sumatera Utara,Kota Medan,Jl. Marelan Raya No. 17 Rengas Pulau - Medan,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,223,12,97
+1218026,RS Umum Pabatu,Sumatera Utara,Serdang Bedagai,"DESA KEDAI DAMAR, KEC.TEBING TINGGI,KAB.SERDANG BEDAGAI,SUMATERA UTARA",Rumah Sakit Umum,C,Non BLU/BLUD,BUMN,100,30,190
+1901044,RS Umum Daerah DR. Eko Maulana Ali,Kepulauan Bangka Belitung,Bangka,JL. RAYA BELINYU DUSUN SIMPANG CANGKUM DESA RIDING PANJANG KECAMATAN BELINYU KABUPATEN BANGKA PROVINSI KEPULAUAN BANGKA BELITUNG,Rumah Sakit Umum,D,Non BLU/BLUD,Pemkab,50,26,154
+1404014,RS Umum Daerah  Selasih Riau,Riau,Pelalawan,Jl Rumah Sakit No.01 Pkl Kerinci,Rumah Sakit Umum,C,BLUD,Pemkab,130,33,436
+1607015,RS Umum Daerah Pratama Makarti Jaya,Sumatera Selatan,Banyuasin,Jl. Sultan Agung No. 56 Lingkungan II Kelurahan Makarti Jaya Kecamatan Makarti Jaya Kabupaten Banyuasin Sumatera Selatan,Rumah Sakit Umum,D PRATAMA,Non BLU/BLUD,Pemkab,30,13,58
+3175374,RS Umum Puri Medika,DKI Jakarta,Kota Jakarta Utara,Jl. Sungai Bambu No.5 Tanjung Priok,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,104,69,142
+3171782,RS Umum Andhika,DKI Jakarta,Kota Jakarta Selatan,"Jl. Warung Sila No. 8, RT.06/RW.04, Gudang Baru Ciganjur, Jagakarsa Jakarta Selatan",Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,114,32,132
+1277011,RS Umum Daerah Padang Sidempuan,Sumatera Utara,Kota Padang Sidempuan,"Jl Dr. F.L. Tobing No. 10, Kel. Wek. V Kec. Padangsidimpuan Utara Kota Padangsidimpuan",Rumah Sakit Umum,C,BLUD,Pemkot,151,28,477
+3307062,RS Umum AISs Wonosobo,Jawa Tengah,Wonosobo,"Jl. A. Yani / T. Jogonegoro No. 2A RT. 02 RW. 07, Jaraksari Kec. Wonosobo",Rumah Sakit Umum,D,Non BLU/BLUD,Perusahaan,63,22,0
+1275998,RS Ibu dan Anak Stella Maris,Sumatera Utara,Kota Medan,"Jl Samanhudi No.20-22, Kel. Jati, Kec. Medan Maimun, Kota Medan",Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,Perusahaan,76,32,263
+1171161,RS Umum Cempaka Lima,Aceh,Kota Banda Aceh,"Jl. Politeknik No 23 Dusun Meunasah Dayah, Lr B, Gp.Beurawe, Kecamatan Kuta Alam, Banda Aceh",Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,135,96,0
+3273176,RS Umum Tk. IV 03.07.03 Sariningsih,Jawa Barat,Kota Bandung,"Jl. L. L. R.E. Martadinata No.09, Kel.Citarum, Kec. Bandung Wetan, Kota Bandung, Jawa Barat 40115",Rumah Sakit Umum,D,Non BLU/BLUD,TNI AD,108,29,92
+1275130,RS Umum Materna,Sumatera Utara,Kota Medan,Jl Teuku Umar 9-11 Medan,Rumah Sakit Umum,D,Non BLU/BLUD,Organisasi Sosial,60,17,187
+3174522,RS Umum Ciputra Hospital Citragarden City,DKI Jakarta,Kota Jakarta Barat,Jl. Boulevard Blok G1 No.1 Citra 5 - CitraGarden City Jakarta Barat,Rumah Sakit Umum,B,Non BLU/BLUD,SWASTA/LAINNYA,200,94,245
+1172016,RS Umum Daerah Sabang,Aceh,Kota Sabang,Jl. Teuku Umar No. 21 Gampong Kuta Ateuh Kec. Sukakarya,Rumah Sakit Umum,C,Non BLU/BLUD,Pemkot,104,29,289
+1609046,Charitas Hospital Belitang,Sumatera Selatan,Ogan Komering Ulu Timur,Jl. H. Muhammad Shaleh Mualim BK 10 Tegal Rejo Belitang,Rumah Sakit Umum,D,Non BLU/BLUD,Organisasi Sosial,119,30,122
+3326011,RS Umum Daerah Kraton Kab. Pekalongan,Jawa Tengah,Pekalongan,"  Jl. Veteran 31,Pekalongan",Rumah Sakit Umum,B,BLUD,Pemkab,249,135,694
+3216438,RS Umum Pinna,Jawa Barat,Bekasi,Jl. Raya KarangSatria No:4-5 RT/RW :002/006 Tambun Utara 17511 Kabupaten Bekasi. Jawa Barat,Rumah Sakit Umum,D,Non BLU/BLUD,SWASTA/LAINNYA,98,24,50
+3309063,RS Umum PKU Aisyiyah Boyolali,Jawa Tengah,Boyolali,"Jl. Pasar Sapi Baru, Desa/Kelurahan Karanggeneng, Kecamatan Boyolali, Kabupaten Boyolali, Provinsi Jawa Tengah",Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Islam ,109,53,109
+3174544,RS Kapal Nusa Waluya II,DKI Jakarta,Kota Jakarta Barat,"RUKO MAQNA UNIT 12 & 15 APARTEMEN MAQNA  RESIDENCE KOMP. BUSINESS PARK KEBON JERUK JL RAYA MERUYA ILIR NO. 88, Desa/Kelurahan Meruya Utara, Kec. Kembangan",RS Kapal/Bergerak,C,Non BLU/BLUD,Kementerian Lain,26,28,0
+1276040,RS Tk. IV 01.07.02 Binjai,Sumatera Utara,Kota Binjai,Jl. Bandung No.4 Binjai,Rumah Sakit Umum,C,Non BLU/BLUD,TNI AD,125,27,119
+1275874,RS Khusus Gigi dan Mulut Univ. Sumatera Utara,Sumatera Utara,Kota Medan,Jl Alumni No.2 Kampus USU Medan,Rumah Sakit Khusus Gigi dan Mulut,B,Non BLU/BLUD,Kementerian Lain,12,16,65
+3271163,RS Umum Vania,Jawa Barat,Kota Bogor,"JL. Siliwangi No. 11, Kel. Sukasari, Kec. Bogor Timur Kota Bogor",Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,113,53,138
+1213059,RS Umum Putri Bidadari,Sumatera Utara,Langkat,JL. STABAT-TANJUNG PURA RT.002/RW.007 DUSUN DONDONG SEJATI DESA JENTERA STABAT KEC. WAMPU KAB. LANGKAT,Rumah Sakit Umum,B,Non BLU/BLUD,SWASTA/LAINNYA,367,44,721
+3276017,RS Umum Sentra Medika,Jawa Barat,Kota Depok," Jl. Raya Bogor KM. 33 Cisalak, Sukmajaya, Depok",Rumah Sakit Umum,B,Non BLU/BLUD,SWASTA/LAINNYA,210,48,542
+1210021,RS Umum Serenapita,Sumatera Utara,Dairi,Jl. Sisingamangaraja No. 91 Sidikalang,Rumah Sakit Umum,D,Non BLU/BLUD,Perusahaan,53,20,0
+1671013,RS Umum Pusat Dr. Mohammad Hoesin Palembang,Sumatera Selatan,Kota Palembang,"Jl. Jendral Sudirman KM 3,5 Palembang",Rumah Sakit Umum,A,BLU,Kemkes ,926,155,3030
+3327047,RS Umum Muhammadiyah Mardhatillah,Jawa Tengah,Pemalang,Jl. Jend. Sudirman Timur Kecamatan Randudongkal ,Rumah Sakit Umum,D,Non BLU/BLUD,Organisasi Islam ,100,29,121
+1508002,RS Umum Setia Budi,Jambi,Tebo,Jl. Pahlawan RT. 001 RW. 005 Kelurahan Wirotho Agung Kecamatan Rimbo Bujang Kabupaten Tebo Provinsi Jambi Kode Pos 37553,Rumah Sakit Umum,D,Non BLU/BLUD,Perusahaan,51,8,21
+1212184,RS Jiwa Bina Karsa Tuntungan,Sumatera Utara,Deli Serdang,Jl. Besar Tuntungan No. 142G Desa Tuntungan I Kec. Pancur Batu,Rumah Sakit Khusus Jiwa,C,Non BLU/BLUD,SWASTA/LAINNYA,65,15,35
+1275885,RS Umum Muhammadiyah Sumatera Utara,Sumatera Utara,Kota Medan,"Jl Mandala By Pass No.27, Desa/Kelurahan Tegal S Mandala I, Kec. Medan Denai, Kota Medan, Provinsi Sumatera Utara, Kode Pos : 20226",Rumah Sakit Umum,D,Non BLU/BLUD,Organisasi Sosial,62,28,81
+1309024,RS Umum Daerah Tuanku Rao,Sumatera Barat,Pasaman,"Jl. Lintas Sumatera KM. 8 Jorong Selamat Utara, Nagari Sitombol, Kecamatan Padang Gelugur Kabupaten Pasaman Provinsi Sumatera Barat",Rumah Sakit Umum,D,BLUD,Pemkab,55,28,42
+1571159,RS Islam Arafah,Jambi,Kota Jambi,Jl. Mpu Gandring No.1 Kebun Jeruk,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,108,26,423
+3175407,RS Umum Gading Pluit,DKI Jakarta,Kota Jakarta Utara,"Jl. Boulevard Timur Raya Pegangsaan Dua,Kelapa Gading ",Rumah Sakit Umum,B,Non BLU/BLUD,SWASTA/LAINNYA,194,109,428
+1372014,RS Ibu Dan Anak Ananda,Sumatera Barat,Kota Solok,"Jl. Prof. M. Yamin Pandan Ujung No. 76, Kelurahan PPA, Kecamatan Tanjung Harapan, Kota Solok, Sumatera Barat",Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,SWASTA/LAINNYA,42,13,0
+1275928,RS Khusus Mata Prima Vision,Sumatera Utara,Kota Medan,"Jl. Pabrik Tenun No.51, RW.53,Kel. Sei Putih Tengah, Kec. Medan Petisah, Kota Medan, Sumatera Utara, 20114",Rumah Sakit Khusus Mata,C,Non BLU/BLUD,Perusahaan,16,5,35
+3175330,RS Umum Royal Progress,DKI Jakarta,Kota Jakarta Utara,"Jl. Danau Sunter Utara, Sunter Paradise I",Rumah Sakit Umum,B,Non BLU/BLUD,Organisasi Sosial,200,121,553
+2001013,RS Umum Daerah Muhammad Sani Kabupaten Karimun,Kepulauan Riau,Karimun,"Jl. Soekarno - Hatta No. 1, Kelurahan Harjosari, Kecamatan Tebing, Kabupaten Karimun, Provinsi Kepulauan Riau",Rumah Sakit Umum,C,BLUD,Pemkab,210,70,543
+3173073,RS Islam Jakarta Cempaka Putih,DKI Jakarta,Kota Jakarta Pusat,Jl. Cempaka Putih Tengah I / 1 Jakarta Pusat - Indonesia,Rumah Sakit Umum,B,Non BLU/BLUD,Organisasi Islam ,367,114,1054
+3215169,RS Hermina Karawang,Jawa Barat,Karawang,Jl. Tuparev Sukasari Kel. Karawang Wetan Kec. Karawang Timur Karawang,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,129,32,46
+1213057,RS Umum Delia,Sumatera Utara,Langkat,"Jln. KI Hajar Dewantara, No 09 Dusun V Desa Sei Limbat Kecamatan Selesai Kabupaten Langkat, Provinsi Sumatera Utara",Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,114,32,215
+1473078,RS Bhayangkara Dumai,Riau,Kota Dumai,Jl. Hangtuah No.01 Kel. Buluh Kasap Kec. Dumai Timur,Rumah Sakit Umum,D,Non BLU/BLUD,POLRI,53,7,20
+1174019,RS Umum Bunga Melati,Aceh,Kota Lhokseumawe,"Jl. Samudra Baru No.3, Keude Aceh Kec. Banda Sakti",Rumah Sakit Umum,D,Non BLU/BLUD,Perorangan,116,21,156
+3207060,RS Umum Daerah Kawali,Jawa Barat,Ciamis,"Jl. Raya Kawali Cirebon Nomor 37, Desa Winduraja, Kec. Kawali",Rumah Sakit Umum,D,BLUD,Pemkab,83,16,90
+3214035,RS Umum Amira,Jawa Barat,Purwakarta,Jl. Ipik Gandamanah RT 35 / 03 Munjul Jaya Kab. Purwakarta,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,145,38,259
+3373042,RS Paru Dr. Ario Wirawan,Jawa Tengah,Kota Salatiga,"Jl. Hasanudin No.806,Salatiga",Rumah Sakit Khusus Paru,A,BLU,Kemkes ,221,52,495
+1303023,RS Umum Daerah Arosuka Solok,Sumatera Barat,Solok,"Jl. Raya Solok Padang KM, 20 Arosuka Kode Pos 27364 Provinsi Sumatera Barat Telp/Fax (0755) 31160",Rumah Sakit Umum,C,Non BLU/BLUD,Pemkab,101,31,359
+3214031,RS Umum Siloam Purwakarta,Jawa Barat,Purwakarta,"Jl. Bungursari No.1, Purwakarta",Rumah Sakit Umum,B,Non BLU/BLUD,Perusahaan,261,57,513
+3273453,RS Khusus Ginjal Ny. R. A. Habibie,Jawa Barat,Kota Bandung,Jl. Tubagus Ismail No. 46 Kota Bandung,Rumah Sakit Khusus Ginjal,C,Non BLU/BLUD,Organisasi Sosial,32,35,349
+2001045,RS Umum Bhakti Timah,Kepulauan Riau,Karimun,"Jl. Canggai Putri, Kel. Teluk Uma, Kec. Tebing",Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,100,47,316
+1403035,RS Umum Daerah  Tengku Sulung,Riau,Indragiri Hilir,"Jl Penunjang Pulau Kijang, Kec.Reteh, Kab. Inhil, Prov Riau",Rumah Sakit Umum,D,BLUD,Pemkab,60,20,158
+1208064,RS Umum Permata Hati,Sumatera Utara,Asahan,Jl. Ir. H. Juanda No. 21 Kisaran,Rumah Sakit Umum,D,Non BLU/BLUD,Perusahaan,87,23,25
+3201185,RS Umum Meilia,Jawa Barat,Kota Depok,"Jl. Alternatif Cibubur KM. 1, Kel. Harjamukti, Cimanggis, Kota Depok",Rumah Sakit Umum,B,Non BLU/BLUD,SWASTA/LAINNYA,203,65,416
+1218013,RS Umum Trianda,Sumatera Utara,Serdang Bedagai,"Jl Medan - Tebing Tinggi Km.42,5 No.752B, Dusun I Desa Pasar Bengkel, Kecamatan Perbaungan, Kabupaten Serdang Bedagai, Provinsi Sumatera Utara",Rumah Sakit Umum,D,Non BLU/BLUD,Organisasi Sosial,68,23,61
+1305016,RS Ibu dan Anak Fadhila Batusangkar,Sumatera Barat,Tanah Datar,Jl. Baringin No. 5 Jorong Baringin Nagari Baringin Kec. Lima Kaum Batusangkar,Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,Perusahaan,62,19,55
+1275922,RS Khusus Mata Provinsi Sumatera Utara,Sumatera Utara,Kota Medan,Jl. Kapten Sumarsono No 01 Kelurahan Helvetia Timur Kecamatan Medan Helvetia,Rumah Sakit Khusus Mata,B,BLUD,Pemprop,30,11,127
+3213021,RS Umum PTPN VIII ,Jawa Barat,Subang,Jl. Otto Iskandardinata No.1 Kab. Subang,Rumah Sakit Umum,D,Non BLU/BLUD,BUMN,105,27,283
+1803035,RS Umum Daerah Bandar Negara Husada,Lampung,Lampung Selatan,Kompleks Pemprov Lampung Kota Baru Jati Agung Kabupaten Lampung Selatan 35365,Rumah Sakit Umum,C,Non BLU/BLUD,Pemprop,100,22,225
+1275633,RS Umum Martha Friska,Sumatera Utara,Kota Medan,"Jl KL. Yos Sudarso Km.6 No. 91,Medan",Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,156,66,403
+3276135,RS Umum Simpangan Depok,Jawa Barat,Kota Depok,"Jl. Raya Bogor Km.36 , Kel. Sukamaju, Kec. Cilodong, Depok 16414, Jawa Barat",Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,100,30,178
+3216444,RS Cenka,Jawa Barat,Bekasi,"Jl.Pilar-Sukatani Desa Sukaraya Warung Pojok RT. 05 RW. 06 Kec. Karangbahagia, Kab. Bekasi, Jawa Barat 17530",Rumah Sakit Umum,C,Non BLU/BLUD,Perorangan,101,28,103
+1171147,RS Pendidikan Universitas Syiah Kuala,Aceh,Kota Banda Aceh,"Jl. Lingkar Kampus USK, Kopelma Darussalam, Kota Banda Aceh",Rumah Sakit Umum,D,Non BLU/BLUD,Kementerian Lain,50,28,118
+1203022,RS Umum Daerah Panyabungan,Sumatera Utara,Mandailing Natal,"Jl Merdeka No.40, Kayu Jati Panyabungan",Rumah Sakit Umum,C,BLUD,Pemkab,123,53,358
+3175326,RS Islam Jakarta Sukapura,DKI Jakarta,Kota Jakarta Utara,"Jl. Tipar Cakung No.5, Kelurahan Sukapura, Kecamatan Cilincing, Kota Jakarta Utara, Provinsi Daerah Khusus Ibukota Jakarta 14140",Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,188,66,669
+1110027,RS Umum Malahayati,Aceh,Bireuen,"Jl. Medan-Banda Aceh No. 100 M, Meunasah Blang, Bireuen",Rumah Sakit Umum,D,Non BLU/BLUD,Organisasi Sosial,74,35,123
+3276166,RS Umum Citra Arafiq Sawangan,Jawa Barat,Kota Depok,Jl. Kemang Dalam RT 003 RW 004 Kel. Duren Seribu Kec. Bojongsari Kota Depok,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,191,22,0
+1509013,RS Umum Daerah H. Hanafie,Jambi,Bungo,Jl. Teuku Umar 88  Muara Bungo,Rumah Sakit Umum,B,BLUD,Pemkab,220,95,817
+1571162,RS Umum Kambang,Jambi,Kota Jambi,Jl. Kol. Amir Hamzah No. 53 Kel. Selamat Kec. Danau Sipin ,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,106,59,201
+3173704,RS Khusus THT SS Medika,DKI Jakarta,Kota Jakarta Pusat,"JL. SALEMBA 1 NO.11-13 RT.06 RW 06 KELURAHAN KENARI , KECAMATAN SENEN, KOTA JAKARTA PUSAT PROV. DKI JAKARTA",Rumah Sakit Khusus THT-KL,C,Non BLU/BLUD,SWASTA/LAINNYA,19,23,25
+2003056,RSAU dr. Yuniati Wisma Karyani,Kepulauan Riau,Natuna,"Jl. Satrad 212, Kelurahan Batu Hitam, Kec Bunguran Timur, Kabupaten Natuna, Provinsi Kepulauan Riau",Rumah Sakit Umum,D,Non BLU/BLUD,TNI AU,53,15,26
+3174517,RS Umum Daerah  Kembangan,DKI Jakarta,Kota Jakarta Barat,"Jl. Topaz Raya Blok F 2 No. 3 Rt.15 Rw. 07, Kelurahan Meruya Utara,  Kecamatan Kembangan, Jakarta Barat 11620",Rumah Sakit Umum,C,Non BLU/BLUD,Pemprop,98,28,147
+3217002,RS Umum Daerah Cililin,Jawa Barat,Bandung Barat,Jl. Cililin Kp. Cinta Karya Desa Cililin Kecamatan Cililin Kabupaten Bandung Barat Provinsi Jawa Barat 40562,Rumah Sakit Umum,C,BLUD,Pemkab,142,31,418
+3173474,RS Umum Pertamina Jaya,DKI Jakarta,Kota Jakarta Pusat,Jl. A. Yani No. 2 By Pass Jakarta Pusat,Rumah Sakit Umum,C,Non BLU/BLUD,BUMN,100,41,268
+3216174,RS Umum Rawa Lumbu,Jawa Barat,Kota Bekasi,"Jl. Dasa Darma Kav 20-23, Kelurahan Bojong Rawa Lumbu, Kecamatan Rawa Lumbu, Kota Bekasi, Provinsi Jawa Barat",Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,119,48,129
+1108028,RS Hermina Aceh,Aceh,Aceh Besar,"Jl. Soekarno Hatta,  Kec. Ingin Jaya",Rumah Sakit Umum,D,Non BLU/BLUD,SWASTA/LAINNYA,63,22,0
+1272033,RS Umum Hadi Husada,Sumatera Utara,Kota Tanjung Balai,Jl Jend. Sudirman No. 26 Tanjungbalai Kel. Karya Kec. Tanjungbalai Selatan Kota Tanjungbalai  Provinsi sumatra Utara,Rumah Sakit Umum,D,Non BLU/BLUD,Perusahaan,74,22,98
+3171912,RS Jantung dan Pembuluh Darah Heartology,DKI Jakarta,Kota Jakarta Selatan,"Jl. Birah III No. 4 Kel. Rawa Barat, Kebayoran Baru",Rumah Sakit Khusus Jantung,C,Non BLU/BLUD,SWASTA/LAINNYA,31,33,0
+1208066,RS Umum Utama,Sumatera Utara,Asahan,Jl. HOS. Cokroaminoto No. 93 Kel. Kisaran Kota Kec. Kisaran Barat,Rumah Sakit Umum,D,Non BLU/BLUD,SWASTA/LAINNYA,60,12,39
+1571169,RS Umum Daerah H. Abdurrahman Sayoeti,Jambi,Kota Jambi,"JL. K.H Hasan Anang No. 33 RT. 08 Kel. Olak Kemang Kec. Danau Teluk, Kota Jambi, Provinsi Jambi",Rumah Sakit Umum,D,Non BLU/BLUD,Pemkot,50,25,68
+3174260,RS Anak dan Bunda Harapan Kita,DKI Jakarta,Kota Jakarta Barat,Jl. Let.Jend. S Parman Kav. 87 Slipi Jakbar,Rumah Sakit Khusus Ibu dan Anak,A,BLU,Kemkes ,258,52,1418
+1904016,RS Bhayangkara Polda Kep. Bangka Belitung,Kepulauan Bangka Belitung,Bangka Tengah,"Jl. Telaga Biru No. 1 Desa Padang Baru, kecamatan Pangkalan Baru, Kabupaten. Bangka Tengah, Provinsi. Kepulauan Bangka Belitung ",Rumah Sakit Umum,D,Non BLU/BLUD,POLRI,72,20,6
+3216152,Siloam Hospitals Lippo Cikarang,Jawa Barat,Bekasi,Jl. MH Thamrin Kav.105 Bekasi,Rumah Sakit Umum,B,Non BLU/BLUD,SWASTA/LAINNYA,216,67,400
+3212056,RS Umum Daerah Mursid Ibnu Syafiuddin,Jawa Barat,Indramayu,Jl. Raya Krangkeng KM.28 Indramayu Provinsi Jawa Barat Kode Pos 45284,Rumah Sakit Umum,D,BLUD,Pemkab,115,25,148
+1406058,RS Nurlima,Riau,Kampar,"Jl. Raya Lintas Pekanbaru-Taluk Kuantan Km 62 Desa Lipat Kain Selatan, Kec. Kampar Kiri",Rumah Sakit Umum,D,Non BLU/BLUD,SWASTA/LAINNYA,50,14,0
+3172013,RSUP Persahabatan,DKI Jakarta,Kota Jakarta Timur,"Jl. Persahabatan Raya No. 1, Jakarta Timur",Rumah Sakit Umum,A,BLU,Kemkes ,514,131,2216
+1805034,RS Umum Daerah Demang Sepulau Raya,Lampung,Lampung Tengah,"Jl. Lintas Sumatera Nomor 4.A, Terbanggi Agung, Gunung Sugih, Lampung Tengah. KodePos 34161",Rumah Sakit Umum,C,BLUD,Pemkab,92,27,525
+3215056,RS Umum Karya Husada,Jawa Barat,Karawang,Jl. Jend. A.Yani No.98 Cikampek Karawang,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,146,29,387
+3175181,RS Umum Sukmul,DKI Jakarta,Kota Jakarta Utara,Jl. Tawes No.18-20 Tanjung Priuk  Jakarta Utara 14310,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,105,46,168
+3206023,RS Umum Daerah Singaparna Medika Citrautama,Jawa Barat,Tasikmalaya,"Jl. Rancamaya Singaparna, kabupaten Tasikmalaya, Jawa Barat",Rumah Sakit Umum,C,BLUD,Pemkab,240,47,855
+1471394,RS Khusus  Mata SMEC Pekanbaru,Riau,Kota Pekanbaru,Jl Arifin Ahmad No. 92 Kecamatan Marpoyan Damai Kota Pekanbaru,Rumah Sakit Khusus Mata,C,Non BLU/BLUD,Perusahaan,16,24,70
+3217009,RS Ibu dan Anak Graha Medika Padalarang,Jawa Barat,Bandung Barat,Jl. Raya Padalarang Ruko Padalarang Point No. 527 ,Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,Perusahaan,41,14,1
+3204154,RS Umum TNI AU Lanud Sulaiman,Jawa Barat,Bandung,"JL. Terusan Kopo KM. 10 NO. 457, Kelurahan Sulaiman, Kecamatan Margahayu, Kabupaten Bandung",Rumah Sakit Umum,D,Non BLU/BLUD,TNI AU,52,25,136
+3329126,RS Ibu dan Anak Nuzula,Jawa Tengah,Brebes,"Jl. Pabrik Gula Banjaratma No. 2, RT 03 RW 05, Pule, Sigentong, Kec. Wanasari",Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,SWASTA/LAINNYA,25,26,0
+1208059,RS Umum Bunda Mulia,Sumatera Utara,Asahan,"Jl. Abdi Setia Bakti, Kel. Sei Renggas, Kec. Kota Kisaran Barat, Kab. Asahan, Provinsi Sumatra Utara ",Rumah Sakit Umum,D,Non BLU/BLUD,Perorangan,82,26,76
+1871416,RS Umum Graha Husada,Lampung,Kota Bandar Lampung,"Jl. Gajah Mada No.88,Bandar Lampung",Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,172,34,401
+3371040,RS Jiwa Prof. Dr. Soerojo,Jawa Tengah,Kota Magelang, Jl. Jenderal Ahmad Yani 169 Magelang,Rumah Sakit Khusus Jiwa,A,BLU,Kemkes ,456,44,948
+1904015,"RS Umum Daerah Dr. Ir. H. Ibnu Saleh, MM",Kepulauan Bangka Belitung,Bangka Tengah,Jl. Raya Sungkap  Desa Namang Kecamatan Namang  Kabupaten Bangka Tengah Provinsi Kep. Bangka Belitung 33685,Rumah Sakit Umum,D PRATAMA,BLUD,Pemkab,28,23,0
+3213061,RS Rayhan,Jawa Barat,Subang,"Jl. Raya Sadang - Subang KM 17 ,Desa Wantilan, Kecamatan Cipeundeuy, Kabupaten Subang, Jawa Barat, 41272",Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,103,23,0
+3202014,RS Umum Daerah Sekarwangi,Jawa Barat,Sukabumi,Jl. Siliwangi No. 49 Cibadak Sukabumi,Rumah Sakit Umum,B,BLUD,Pemkab,326,120,466
+1171145,RS Umum Meutia,Aceh,Kota Banda Aceh,Jl. Cut Meutia No. 55,Rumah Sakit Umum,D,Non BLU/BLUD,SWASTA/LAINNYA,51,14,63
+1371400,RS Ibu dan Anak Lenggogeni,Sumatera Barat,Kota Padang,"Jl. Purus II No.1, Rw 03 Kota Padang Sumatra Barat 25115 Indonesia",Rumah Sakit Khusus Ibu dan Anak,C,BLU,Organisasi Sosial,28,12,31
+3173612,RS Khusus THT Prof Nizar,DKI Jakarta,Kota Jakarta Pusat,Jl. Kesehatan No. 9 Jakpus,Rumah Sakit Khusus THT-KL,C,Non BLU/BLUD,SWASTA/LAINNYA,15,13,44
+3302132,RS Umum Islam Purwokerto,Jawa Tengah,Banyumas,"Jl. H. Masyuri Rejasari No 39 Purwokerto, Rejasari, Purwokerto Barat",Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Islam ,120,94,149
+1219017,RS Umum Bidadari Batubara,Sumatera Utara,Batu Bara,"Jl. Lintas Sumatera Medan - Kisaran KM 108, Dusun Kelembis, Desa Sukaraja",Rumah Sakit Umum,B,Non BLU/BLUD,Perusahaan,254,38,0
+1275852,RS Columbia Asia Medan,Sumatera Utara,Kota Medan,Jl Listrik No.2A Medan,Rumah Sakit Umum,B,Non BLU/BLUD,SWASTA/LAINNYA,227,136,856
+1275163,RS Umum Islam Malahayati,Sumatera Utara,Kota Medan,Jl Pangeran Diponegoro No.2-4 Medan,Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,102,64,354
+3327048,RS Harapan Sehat Pemalang,Jawa Tengah,Pemalang,Jl. RE Martadinata,Rumah Sakit Umum,D,Non BLU/BLUD,SWASTA/LAINNYA,51,26,87
+1407016,RS Ibu dan Anak Harapan Medika,Riau,Rokan Hulu,Jl. Jendral Sudirman No. 265 Ujungbatu Kab. Rokan Hulu ,Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,Perorangan,24,20,103
+3201233,RS Umum Rumah Sehat Terpadu Dompet Dhuafa,Jawa Barat,Bogor,Jl. Raya Parung KM 42 Bogor,Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,155,32,333
+1271016,RS Umum Daerah Dr. FL Tobing Sibolga,Sumatera Utara,Kota Sibolga,Jl Dr. F.L. Tobing No. 35 Sibolga,Rumah Sakit Umum,B,BLUD,Pemkot,196,101,472
+3371105,RS Ibu dan Anak Gladiool,Jawa Tengah,Kota Magelang,"Jl. Kenanga No.4-6,Magelang",Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,Organisasi Sosial,36,24,75
+1275914,RS Khusus Mata Mencirim Tujuh-Tujuh,Sumatera Utara,Kota Medan,Jl Sei Mencirim No. 77 Medan ,Rumah Sakit Khusus Mata,C,Non BLU/BLUD,SWASTA/LAINNYA,16,17,51
+3372253,RS Bhayangkara Surakarta,Jawa Tengah,Kota Surakarta,Jl. Adi Sucipto No. 2 Kel. Manahan Kec. Banjarsari,Rumah Sakit Umum,D,Non BLU/BLUD,POLRI,82,40,0
+3211039,RS Cimalaka,Jawa Barat,Sumedang,Jl. Raya Mandalaherang No. 225 Desa Mandalaherang ,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,0,17,0
+1106025,RS Gayo Medical Centre,Aceh,Aceh Tengah,"Jl. Paya Tumpi-Mandale, No. 126  Kec. Kebayakan",Rumah Sakit Umum,D,Non BLU/BLUD,SWASTA/LAINNYA,60,56,0
+1509028,RS Umum Permata Hati,Jambi,Bungo,"Jl.Lebai Hasan, Rt 06/02, Sungai Pinang, Muara Bungo",Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,116,32,144
+3171800,RS Umum Daerah Jati Padang,DKI Jakarta,Kota Jakarta Selatan,"Jl. Raya Ragunan No. 16 dan 17, Kelurahan Pasar Minggu, Kecamatan Pasar Minggu, Kota Administrasi Jakarta Selatan, Provinsi DKI Jakarta. Kode pos 12520",Rumah Sakit Umum,D,Non BLU/BLUD,Pemprop,70,25,137
+2101003,RS Umum Daerah Tanjung Batu Kundur,Kepulauan Riau,Karimun,Jl. Diponegoro No. 1 Tanjung Batu Kota Kecamatan Kundur  Kabupaten Karimun Provinsi Kepulauan Riau,Rumah Sakit Umum,D PRATAMA,BLUD,Pemkab,25,21,31
+1213058,RS Umum Wampu Norita,Sumatera Utara,Langkat,Jl. Medan - Tj. Pura KM.46 No.86 Kec. Wampu Kab. Langkat 20851,Rumah Sakit Umum,D,Non BLU/BLUD,Perusahaan,66,19,34
+1702035,RS An-Nissa,Bengkulu,Rejang Lebong,"Jl. Lintas Curup-Lubuk Linggau, Kelurahan Simpang Nangka, Kecamatan Selupu Rejang, Kabupaten Rejang Lebong, Provinsi Bengkulu.",Rumah Sakit Umum,D,Non BLU/BLUD,SWASTA/LAINNYA,89,13,123
+1406046,RS Ibu Anak  Norfa Husada,Riau,Kampar,"JL. MAYOR ALI RASYID NO 17 ABCD BANGKINANG KOTA, KABUPATEN KAMPAR, PROVINSI RIAU",Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,SWASTA/LAINNYA,42,16,93
+3272062,RS Umum Kartika Kasih,Jawa Barat,Kota Sukabumi," Jl. Jenderal Ahmad Yani No.18A, Kota Sukabumi",Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,161,32,312
+3204171,RS Umum Daerah Bedas Kertasari,Jawa Barat,Bandung,"Jl. Raya Kertasari-Pacet, Desa Sukapura, Kecamatan Kertasari 40386 Kab. Bandung",Rumah Sakit Umum,D,Non BLU/BLUD,Pemkab,54,18,0
+1672002,RS Umum Fadhilah Kota Prabumulih,Sumatera Selatan,Kota Prabumulih,Jl. Jenderal Sudirman No.01 Kel. Patih Galung Kec. Prabumulih Barat,Rumah Sakit Umum,D,Non BLU/BLUD,Perusahaan,121,26,110
+3201061,RS Umum Tugu Ibu,Jawa Barat,Kota Depok,Jl. Raya Bogor Km 29 Cimanggis - Depok,Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,118,26,360
+3173532,RS Khusus THT Bedah KL Proklamasi,DKI Jakarta,Kota Jakarta Pusat,"Jl. Proklamasi No. 43, Menteng - Jakarta Pusat",Rumah Sakit Khusus THT-KL,B,Non BLU/BLUD,SWASTA/LAINNYA,25,30,181
+1571045,RS Umum Santa Theresia,Jambi,Kota Jambi,Jl. Dr. Sutomo No.19 Jambi,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,100,39,462
+2003125,RS Umum Daerah Palmatak,Kepulauan Riau,Kepulauan Anambas,Jalan Datuk Lamin No. 03 rt 9 rw 1 Desa Payalaman Kecamatan Kute Siantan Kabupaten Kepulauan Anambas Provinsi Kepulauan Riau,Rumah Sakit Umum,D,BLUD,Pemkab,50,21,122
+3319091,RS Ibu dan Anak Permata Hati,Jawa Tengah,Kudus,"Jl. Nisemito No.28,Kudus",Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,Organisasi Sosial,25,16,66
+1271032,RS Umum Metta Medika,Sumatera Utara,Kota Sibolga,Jl Sutoyo Siswomiharjo No 34 Sibolga,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,112,66,215
+1671094,RS Umum Sriwijaya,Sumatera Selatan,Kota Palembang,"Jl. Jenderal Sudirman No. 502 Km.4,5, Palembang",Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,103,34,60
+3214038,RS Umum Bhakti Husada II Purwakarta,Jawa Barat,Purwakarta,Jl. Raya Sadang-Subang KM 5 RT 01/01 Cikumpay Campaka Purwakarta,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,88,26,133
+3172765,RS Ibu dan Anak AL-Fauzan,DKI Jakarta,Kota Jakarta Timur,"RSIA Al Fauzan Jl. Pedati No. 3 Kel. Kampung Tengah, Kec. Kramat Jati, Kota Jakarta Timur, DKI Jakarta",Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,SWASTA/LAINNYA,41,23,13
+3374369,RS Ibu dan Anak Ananda Pasar Ace,Jawa Tengah,Kota Semarang,"JL. BANDUNGSARI III A NO 77, KEL. TAMBANGAN, KEC. MIJEN, KOTA SEMARANG, PROVINSI JAWA TENGAH",Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,Perusahaan,29,12,22
+2171064,RS Santa Elisabeth Sei Lekop,Kepulauan Riau,Kota Batam,"Jl. Sei Binti, Kav. Sungai Lekop, Kel. Sungai Lekop RT01/RW13, Kec. Sagulung",Rumah Sakit Umum,D,Non BLU/BLUD,Perusahaan,52,24,86
+1671361,RS Permata Palembang,Sumatera Selatan,Kota Palembang,"Jl. Soekarno Hatta, Ilir Barat 1, Palembang",Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,130,32,0
+1276090,RS Umum Raskita,Sumatera Utara,Kota Binjai,"Jl. Let. Jend. Jamin Ginting No. 362 Binjai, Kec. Binjai Selatan",Rumah Sakit Umum,D,BLU,SWASTA/LAINNYA,47,15,0
+3310052,RS Umum 'Aisyiyah Klaten,Jawa Tengah,Klaten,"Jl. KH. Hasyim Azhari, Mojayan, Klaten Tengah, Jawa Tengah, Indonesia",Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Islam ,151,29,157
+1902042,RS Umum Arsani,Kepulauan Bangka Belitung,Bangka,Jl. Raya Air Kenanga Kec. Sungailiat Kab. Bangka Prov. Kepulauan Bangka Belitung ,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,105,35,79
+3215162,RS Umum Helsa,Jawa Barat,Karawang,Jln. Ir. H. Juanda No 123 Cikampek Karawang,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,100,21,140
+3201196,RS Umum Bunda Margonda,Jawa Barat,Kota Depok,"Jl. Margonda Raya No.28 RT002 RW003 Kelurahan Pondok Cina Kecamatan Beji , Depok - Jawa Barat",Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,111,89,256
+3174074,RS Umum Daerah Cengkareng,DKI Jakarta,Kota Jakarta Barat,Jl.Kamal Raya Bumi Cengkareng Indah Cengkareng Timur,Rumah Sakit Umum,B,BLUD,Pemprop,410,110,1086
+3171807,RS Brawijaya Saharjo,DKI Jakarta,Kota Jakarta Selatan,"Jl. Dr. Saharjo No.199, RT.1/RW.1, Tebet Bar., Kec. Tebet, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12810",Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,101,43,0
+3324052,RS PKU Aisyiyah Kendal,Jawa Tengah,Kendal,Jl. Soekarno Hatta Rt.004 Rw.002 Desa Tlahab Kecamatan Gemuh Kabupaten Kendal Provinsi Jawa Tengah,Rumah Sakit Umum,D,Non BLU/BLUD,Organisasi Islam ,53,25,0
+1174022,RS Umum Metro Medical Center,Aceh,Kota Lhokseumawe,"Jl. Merdeka Barat No. 70 A, Kecamatan Muara Dua, Kota Lhokseumawe , Nanggroe Aceh Darussalam",Rumah Sakit Umum,D,Non BLU/BLUD,SWASTA/LAINNYA,88,38,128
+3173580,RS Umum Kramat 128,DKI Jakarta,Kota Jakarta Pusat,"Jl. Kramat Raya No.128,Jakpus",Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,120,98,323
+1811002,RS Umum Daerah Ragab Begawe Caram,Lampung,Mesuji,Jl. ZA. Pagar Alam Brabasan Kec. Tanjung Raya Kabupaten Mesuji Lampung,Rumah Sakit Umum,C,BLUD,Pemkab,100,22,236
+3273431,RS Khusus Bedah Halmahera Siaga,Jawa Barat,Kota Bandung,Jl. LL RE Martadinata No. 28 Kota Bandung,Rumah Sakit Khusus Bedah,C,Non BLU/BLUD,Organisasi Sosial,29,37,171
+1371021,RS Tk. III Reksodiwiryo Padang,Sumatera Barat,Kota Padang,"Jl. dr. Wahidin No. 1, Kel. Ganting Parak Gadang, Kec. Padang Timur",Rumah Sakit Umum,C,Non BLU/BLUD,TNI AD,251,52,568
+3172206,RS Umum Premier Jatinegara,DKI Jakarta,Kota Jakarta Timur,"Jl. Jatinegara Timur No.85-87,Jaktim",Rumah Sakit Umum,B,Non BLU/BLUD,SWASTA/LAINNYA,214,81,860
+2071059,RS Umum Soedarsono Darmosoewito,Kepulauan Riau,Kota Batam,"Jl. Hang Kesturi KM 4,5 Kabil Batam",Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,111,24,182
+1377007,RS Umum Daerah Dr Sadikin Kota Pariaman,Sumatera Barat,Kota Pariaman,"Jl. Nostalgia No. 55, Desa Kampung Gadang Padusunan, Kecamatan Pariaman Timur, Kota Pariaman, Propinsi Sumatera Barat",Rumah Sakit Umum,D,BLUD,Pemkot,74,25,176
+3215146,RS Umum Daerah Jatisari Kabupaten Karawang,Jawa Barat,Karawang,Jl. Raya Jatisari Desa Jatisari Kec. Jatisari Kab. Karawang,Rumah Sakit Umum,C,BLUD,Pemkab,118,34,269
+3275207,RS Umum Graha Juanda,Jawa Barat,Kota Bekasi,"Jl. IR. H. Juanda No. 326, Bekasi Timur",Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,100,27,117
+3216440,RS Umum Daerah Cabangbungin,Jawa Barat,Bekasi,Jl. Kp. Bojong RT 004/RW 001 Desa Jayalaksana Kecamatan Cabangbungin Kabupaten Bekasi,Rumah Sakit Umum,D,BLUD,Pemkab,50,12,141
+1275221,RS Jiwa Prof. Dr. Muhammad Ildrem,Sumatera Utara,Kota Medan,Jl Let. Jend. Jamin Ginting S Km. 10/ Jl. Tali Air No. 21 Kel. Mangga Kec. Medan Tuntungan,Rumah Sakit Khusus Jiwa,A,Non BLU/BLUD,Pemprop,450,30,441
+3210037,RS Mitra Plumbon Majalengka,Jawa Barat,Majalengka,"Jl. Raya Barat Pasar Prapatan No. 109  Desa Panjalin Kidul Kec. Sumberjaya , Kab. Majalengka 45455",Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,228,20,139
+1402013,RS Umum  Kasih Ibu Rengat,Riau,Indragiri Hulu,Jl Azki Aris Kampung Dagang Rengat,Rumah Sakit Umum,D,Non BLU/BLUD,Perusahaan,64,23,85
+3216385,RS dr. Abdul Radjak Jababeka,Jawa Barat,Bekasi,"Jl. Kasuari Raya Kav. IA & 1B Cikarang Baru - Jababeka, Bekasi 17550 ",Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,116,34,143
+3171060,RS Jiwa Dharmawangsa,DKI Jakarta,Kota Jakarta Selatan,"Jl. Darmawangsa Raya Blok P/ II No.13, Kelurahan Pulo Kecamatan Kebayoran Baru Kotamadya Jakarta Selatan Provinsi DKI Jakarta",Rumah Sakit Khusus Jiwa,C,Non BLU/BLUD,Organisasi Sosial,30,13,90
+1276077,RS Umum Sylvani,Sumatera Utara,Kota Binjai,Jl Perintis Kemerdekaan No. 21,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,132,29,209
+1671061,RS Jiwa Ernaldi Bahar Provinsi Sumatera Selatan,Sumatera Selatan,Kota Palembang,"Jl. Tembus Terminal No. 02, KM. 12 Kecamatan Alang Alang Lebar Kota Palembang",Rumah Sakit Khusus Jiwa,A,BLUD,Pemprop,182,35,421
+3205024,RS Umum Annisa Queen,Jawa Barat,Garut,Jln. Jenderal Sudirman No 208 Desa Suci Kaler Kecamatan Karangpawitan Kab. Garut,Rumah Sakit Umum,D,Non BLU/BLUD,Perusahaan,50,47,35
+3274134,RS Umum Medimas,Jawa Barat,Kota Cirebon,"Jl. Evakuasi No. 116 Cirebon Kelurahan Karyamulya, Kecamatan Kesambi, Kota Cirebon, Provinsi Jawa Barat",Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,100,47,176
+3216448,RS Mitra Keluarga Pratama,Jawa Barat,Kota Bekasi,Jl. Raya Jatimekar Kel. Jatimekar Kec. Jatiasih Kota Bekasi,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,100,77,29
+3308033,RS Umum Daerah Bukit Menoreh,Jawa Tengah,Magelang,"Jl. Magelang - Purworejo Km. 15, Salaman, Magelang.",Rumah Sakit Umum,D,Non BLU/BLUD,Pemkab,51,15,0
+1509031,RS Jabal Rahmah Medika,Jambi,Bungo,Jl. RM Thaher RT. 015 RW. 005 Kel. Cadika Kec. Rimbo Tengah,Rumah Sakit Umum,D,Non BLU/BLUD,SWASTA/LAINNYA,90,22,71
+1671333,RS Pelabuhan Palembang ,Sumatera Selatan,Kota Palembang,Jl. Mayor Memet Sastra Wirya No.1 Boom Baru,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,140,29,212
+3217134,RS Ibu dan Anak Anugrah ALZ,Jawa Barat,Bandung Barat,"Kp. Pasirnangka RT. 002/015, Desa Batulayang, Kec. Cililin",Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,Perusahaan,31,22,0
+1273119,RS Efarina Etaham Pematang Siantar,Sumatera Utara,Kota Pematang Siantar,Jl. Pendeta J. Wismar Saragih No.1  Bane Kec.Siantar Utara,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,183,33,0
+3216443,RS EMC Cibitung,Jawa Barat,Bekasi,"Jl. Kalimantan Blok CB No.1 Kawasan Industri MM2100, Gandasari, Cikarang Barat",Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,100,40,127
+1211127,RS Ibu dan Anak Mina Husada,Sumatera Utara,Karo,Jl. Kapten Pala Bangun No. 8 Padang Mas - Sentrum Kabanjahe 22115 JL. Nabung Surbakti  No.07 Padang Mas - Sentrum Kabanjahe 22111 Kab.KARO Provinsi Sumatera Utara,Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,SWASTA/LAINNYA,28,15,33
+3206070,RS Umum Jasa Kartini,Jawa Barat,Kota Tasikmalaya,Jalan Otto Iskandardinata No. 15 Kel. Empangsari Kec. Tawang ,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,199,95,624
+3277022,RS Gigi dan Mulut Pendidikan Unjani,Jawa Barat,Kota Cimahi,Jl. Encep Kartawiria no. 88 Kel. Citeureup Kec. Cimahi Utara ,Rumah Sakit Khusus Gigi dan Mulut,B,Non BLU/BLUD,SWASTA/LAINNYA,13,12,86
+1274063,RS Chevani,Sumatera Utara,Kota Tebing Tinggi,Jl. Prof. H. M. Yamin No. 17 Tanjung Marulak Hilir,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,133,37,159
+1277026,RS Umum Inanta,Sumatera Utara,Kota Padang Sidempuan,"Jl. Sisingamangaraja No.85/87, Kota Padangsidimpuan Provinsi Sumatera Utara",Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,101,31,94
+1212199,RS Umum Mahawira Prima Indonesia,Sumatera Utara,Deli Serdang,Jl. Cemara No. 16,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,101,27,0
+3173506,RS Umum dr. Abdul Radjak Salemba,DKI Jakarta,Kota Jakarta Pusat,"Jl. Salemba Tengah 24-28, Paseban, Senen, Jakarta Pusat, DKI Jakarta",Rumah Sakit Umum,B,Non BLU/BLUD,Organisasi Sosial,204,189,198
+3174041,RS Jiwa Dr. Soeharto Heerdjan,DKI Jakarta,Kota Jakarta Barat,Jl. Prof.Dr.Latumeten No. 1 Jakarta Barat,Rumah Sakit Khusus Jiwa,A,BLU,Kemkes ,3,26,398
+3279002,RS Umum Mitra Idaman,Jawa Barat,Kota Banjar,Jl. Sudiro W No.57 Kota Banjar,Rumah Sakit Umum,D,Non BLU/BLUD,Perusahaan,90,38,172
+1805049,RS Ibu Anak Puti Bungsu,Lampung,Lampung Tengah,"Jalan. Raden Intan RT/RW 003/002 LK II, Bandar Jaya Timur , Terbanggi Besar, Lampung tengah",Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,SWASTA/LAINNYA,57,13,124
+3276153,RS Umum Citra Arafiq,Jawa Barat,Kota Depok,Jl. Perindustrian Raya No.53 Baktijaya Sukmajaya ,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,195,48,38
+1603088,RS Umum Daerah Lubai Ulu ,Sumatera Selatan,Muara Enim,"Jl. Raya Prabumulih- Batu Raja ,Desa Karang Agung, Kecamatan Lubai Ulu, Kabupaten Muara Enim, Provinsi Sumatera Selatan",Rumah Sakit Umum,D,Non BLU/BLUD,Pemkab,50,14,168
+3171034,RS Umum AL Cilandak,DKI Jakarta,Kota Jakarta Selatan,"Jl. Raya Cilandak KKO Cilandak Timur, Pasar Minggu Jakarta Selatan",Rumah Sakit Umum,B,BLU,TNI AL,198,93,766
+1275035,RS Tk. II Putri Hijau Medan,Sumatera Utara,Kota Medan,"Jl Putri Hijau No. 17, Medan",Rumah Sakit Umum,B,BLU,TNI AD,200,61,476
+3275390,RS Ibu dan Anak Selasih Medika,Jawa Barat,Kota Bekasi,Jl. Bintara Raya No. 05 Rt 002 Rw 005 Kel. Bintara Kec. Bekasi Barat Kota Bekasi Provinsi Jawa Barat Kode Pos 17134,Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,SWASTA/LAINNYA,60,27,143
+3172724,RS Umum Haji Jakarta,DKI Jakarta,Kota Jakarta Timur,Jl. Raya Pondok Gede no. 4,Rumah Sakit Umum,B,BLU,Perusahaan,230,82,810
+1409013,RS Umum  Indah,Riau,Rokan Hilir,"Jl Jenderal Sudirman, KM 02, Kel. Bahtera Makmur Kota, Kec. Bagan Sinembah, Kab. Rokan Hilir, Riau.",Rumah Sakit Umum,D,BLU,Perusahaan,60,29,105
+1406043,RS Umum  Mesra,Riau,Kampar,"Jl Raya Pasir Putih No. 3A-C Kec. Siak Hulu, Kabupaten Kampar, Riau",Rumah Sakit Umum,D,Non BLU/BLUD,Perusahaan,79,21,78
+1609083,RS Umum Daerah Ogan Komering Ulu Timur,Sumatera Selatan,Ogan Komering Ulu Timur,Jl. Raya Belitang Rasuan No.1 Tulus Ayu Kecamatan Belitang Madang Raya,Rumah Sakit Umum,C,BLUD,Pemkab,132,29,470
+3373090,RS Umum Puri Asih,Jawa Tengah,Kota Salatiga,Jl. Sudirman No. 169 Salatiga,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,117,56,186
+1671024,RS Umum Pertamina Palembang,Sumatera Selatan,Kota Palembang,"JL. Pengantingan NO I Komplek Pertamina Plaju, Palembang",Rumah Sakit Umum,C,Non BLU/BLUD,BUMN,100,36,143
+3271104,RS Umum Daerah Kota Bogor,Jawa Barat,Kota Bogor,"Jl. DR. Sumeru No.120, Kota Bogor, Jawa Barat",Rumah Sakit Umum,B,BLUD,Pemkot,535,87,1605
+1312024,RS Umum Daerah Pasaman Barat,Sumatera Barat,Pasaman Barat,"Jl. Jenderal Sudirman, Kec.Luhak Nan Duo,Kab.Pasaman Barat,Provinsi Sumatra Barat",Rumah Sakit Umum,C,BLUD,Pemkab,156,75,394
+1402014,RS Ibu dan Anak  Safira,Riau,Indragiri Hulu,"Jl. Jendral Sudirman No.79 Air Molek, Kel. Sekar Mawar, Kec. Pasir Penyu, Kab. Indragiri Hulu, Prov. Riau",Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,Perusahaan,39,13,62
+1110053,RS Arun Lhokseumawe,Aceh,Kota Lhokseumawe,"Jl. Plaju Komplek Perumahan PT Arun Batuphat Timur, Kec. Muara Satu",Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,218,36,328
+1471079,RS Umum  Syafira,Riau,Kota Pekanbaru,"Jl Jenderal Sudirman No.134, Pekanbaru",Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,180,95,483
+3171803,RS Umum Daerah Kebayoran Lama,DKI Jakarta,Kota Jakarta Selatan,Jl. Jatayu RT. 001 RW. 012 Kelurahan Kebayoran Lama Selatan Kecamatan Kebayoran Lama Jakarta Selatan,Rumah Sakit Umum,D,BLUD,Pemprop,62,29,210
+3173656,RS Umum Mitra Kemayoran,DKI Jakarta,Kota Jakarta Pusat,Jl. HBR Motik Rt 013 Rw 006 Kel. Kebon Kosong Kec. Kemayoran  Jakarta Pusat 10630,Rumah Sakit Umum,B,Non BLU/BLUD,SWASTA/LAINNYA,139,74,723
+3319113,RS Sarkies 'Aisyiyah Kudus,Jawa Tengah,Kudus,"Jl. Mas Sirin No. 79 Kudus-Margoyoso Km. 2 Desa/Kelurahan Purwosari, Kec. Kota Kudus",Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,115,31,0
+1502014,RS Umum Daerah Kolonel Abundjani/Bangko,Jambi,Merangin,Jln. Kesehatan No. 20 Kelurahan Pematang Kandis Kecamatan Bangko Kabupaten Merangin Provinsi Jambi,Rumah Sakit Umum,C,BLUD,Pemkab,141,32,595
+3216451,RS Hermina Metland Cibitung,Jawa Barat,Bekasi,Perumahan Metland Cibitung,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,100,56,0
+1171150,RS Umum Pertamedika Ummi Rosnati,Aceh,Kota Banda Aceh,"Jl. Sekolah No. 5 Gampoeng Ateuk Pahlawan, Kecamatan Baiturahman, Kota Banda Aceh 23241",Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,151,54,243
+1805047,RS Ibu Anak Puri Adhya Paramita,Lampung,Lampung Tengah,Jl. SULTAN AGUNG NO. 5 BANDAR JAYA - TERBANGGI BESAR ,Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,Perusahaan,59,15,98
+3216436,RS EMC Cikarang,Jawa Barat,Bekasi,"Komplek Oasis Kav. 1, Jl. Raya Cikarang Cibarusah, Kelurahan Sukaresmi, Kecamatan Cikarang Selatan.",Rumah Sakit Umum,B,Non BLU/BLUD,Perusahaan,200,93,281
+3215160,RS Umum Puri Asih,Jawa Barat,Karawang,Jl. Raya Jatisari No. 3 Jatisari Karawang,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,100,46,237
+3323013,RS Umum Daerah Kabupaten Temanggung,Jawa Tengah,Temanggung,  Jl. Gajahmada 1A,Rumah Sakit Umum,B,BLUD,Pemkab,318,83,837
+1205024,RS Umum Daerah Dr. Hadrianus Sinaga,Sumatera Utara,Samosir,Jl .Dr. Hadrianus Sinaga No. 86 Pangururan,Rumah Sakit Umum,C,BLUD,Pemkab,108,33,252
+1508013,RS Umum Daerah Sultan Thaha Saifuddin,Jambi,Tebo,Jl. Sultan Thaha Saifuddin KM. 04 Muara Tebo,Rumah Sakit Umum,C,BLUD,Pemkab,130,67,157
+1275783,RS Ibu dan Anak Murni Teguh Rosiva,Sumatera Utara,Kota Medan,Jl. Bangka No. 15 Medan,Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,Perusahaan,57,18,25
+3216340,RS Umum Medirossa Cikarang,Jawa Barat,Bekasi," Jl. Industri Tegal Gede No.09, Cikarang Selatan Bekasi",Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,109,28,222
+1671342,RS Musi Medika Cendikia,Sumatera Selatan,Kota Palembang,Jl. Demang Lebar Daun No.62 RT.035 RW.010 Kel. Demang Lebar Daun Kec. Ilir Barat I. Palembang Sumatera Selatan,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,107,25,119
+3172520,RS Umum Harum,DKI Jakarta,Kota Jakarta Timur,"Jl. Tarum Barat, Kalimalang ",Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,100,31,125
+2002002,RS Umum Daerah  Kabupaten Bintan,Kepulauan Riau,Bintan,Jl. Kesehatan No.1 Kelurahan Kijang Kota - Kecamatan Bintan Timur,Rumah Sakit Umum,C,BLUD,Pemkab,139,31,159
+1214010,RS Umum Daerah Lukas Hilisimaetano,Sumatera Utara,Nias Selatan,Jl. RSUD Lukas No. 1 Hilisimaetano,Rumah Sakit Umum,D,Non BLU/BLUD,Pemkab,50,4,0
+3311229,RS Umum Indriati,Jawa Tengah,Sukoharjo,Jl. Palem Raya Langenharjo Sukoharjo,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,182,58,1075
+1275094,RS Umum Advent Medan,Sumatera Utara,Kota Medan,"Jl Jend Gatot Subroto Km.4, Kel Sei Sikambing D, Kec Medan Petisah, Kota Medan, Provinsi Sumatera Utara",Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,178,55,227
+3171911,RS Ibu dan Anak SamMarie Wijaya,DKI Jakarta,Kota Jakarta Selatan,"Jl. Wijaya I No.45, RW.5, Petogogan, Kec. Kebayoran. Baru, Kota Jakarta Selatan",Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,SWASTA/LAINNYA,23,29,0
+3216434,RS Umum Budi Asih,Jawa Barat,Bekasi,Jl. Raya Serang-Cibarusah 001/001 Ds. Serang  Kec. CIkarang Kab. Bekasi,Rumah Sakit Umum,D,Non BLU/BLUD,Perorangan,46,27,60
+3175414,RS Umum Daerah Cilincing,DKI Jakarta,Kota Jakarta Utara,"Jl. Madya Kebantenan Nomor 4, Semper Timur, Cilincing",Rumah Sakit Umum,C,BLUD,Pemprop,102,51,233
+1473013,RS Umum Daerah  Kota Dumai,Riau,Kota Dumai,"Jl Tanjung Jati No.4, Buluh Kasap Kecamatan Dumai Timur Kota Dumai . Provinsi Riau",Rumah Sakit Umum,B,BLUD,Pemkot,301,61,1154
+1208016,RS Umum Daerah H. Abdul Manan Simatupang,Sumatera Utara,Asahan,"Jl. Sisingamangaraja No. 315 Kisaran Kota, Kec. Kota Kisaran Barat, Kabupaten Asahan Sumatera Utara 21211",Rumah Sakit Umum,C,BLUD,Pemkab,121,42,119
+1174024,RS Umum Az-Zuhra,Aceh,Kota Lhokseumawe,"Jl. Pasar. Impres No.2 LK. IV Desa Kuta Blang  Kec. Banda Sakti, Kota Lhokseumawe, Aceh 24352",Rumah Sakit Umum,D,Non BLU/BLUD,Perusahaan,51,29,19
+3172759,RS Umum Restu Kasih,DKI Jakarta,Kota Jakarta Timur,Jl. Raya Bogor KM 19 No. 3A Kramat Jati,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,119,41,626
+1273033,RS Umum Harapan,Sumatera Utara,Kota Pematang Siantar,Jl Farel Pasaribu No. 21,Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Katholik,123,30,350
+1309022,RS Umum Islam Ibnu Sina,Sumatera Barat,Pasaman Barat,Jl M Natsir pasaman baru ,Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Islam ,110,27,265
+3376023,RS Umum  Mitra Siaga,Jawa Tengah,Tegal,Jl. Pala Raya No.54 Tegal,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,181,40,250
+1375036,RS Otak DR. Drs. M. Hatta Bukittinggi,Sumatera Barat,Kota Bukittinggi,Jl. Jend Sudirman Bukittinggi PO. BOX I Bukittinggi,Rumah Sakit Khusus Stroke,A,BLU,Kemkes ,151,27,660
+3311228,RS Umum Universitas Sebelas Maret,Jawa Tengah,Sukoharjo,Jl. Ahmad Yani 200 Makamhaji Kartasura Sukoharjo,Rumah Sakit Umum,C,Non BLU/BLUD,Kementerian Lain,197,52,561
+3273558,RS Jantung dan Pembuluh Darah Paramarta,Jawa Barat,Kota Bandung,Jl. Soekarno Hatta No. 581 Bandung 42075,Rumah Sakit Khusus Jantung,C,Non BLU/BLUD,Perusahaan,31,45,0
+1671265,RS Umum Daerah Palembang Bari,Sumatera Selatan,Kota Palembang,"Jl. Panca Usaha No.1 Kel. 5 ulu Seb. Ulu I, PALEMBANG",Rumah Sakit Umum,B,BLUD,Pemkot,253,92,780
+3302224,RS Umum Siaga Medika Banyumas,Jawa Tengah,Banyumas,"Jl. Pramuka No. 55 Desa Sudagaran, Kec. Banyumas",Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,199,77,140
+3172505,RS Islam Jakarta Pondok Kopi,DKI Jakarta,Kota Jakarta Timur,Jl. Raya Pondok Kopi Jakarta Timur,Rumah Sakit Umum,B,Non BLU/BLUD,Organisasi Islam ,202,115,446
+1408055,RS Umum  Mutia Sari,Riau,Bengkalis,"Jl. Bathin Betuah No. 1A, Air Jamban, Mandau, Bengkalis",Rumah Sakit Umum,D,Non BLU/BLUD,SWASTA/LAINNYA,85,34,132
+1671072,RS Umum Pusat Dr. Rivai Abdullah,Sumatera Selatan,Banyuasin,Jl. Sungai Kundur Kelurahan Mariana Kec. Banyuasin I ,Rumah Sakit Umum,C,BLU,Kemkes ,103,48,219
+3372015,RS Umum Daerah Dr. Moewardi Surakarta,Jawa Tengah,Kota Surakarta,"  Jl. Kol Sutarto 132,Surakarta",Rumah Sakit Umum,A,BLUD,Pemprop,953,153,3128
+1371465,RS Ibu dan Anak Restu Ibu,Sumatera Barat,Kota Padang,"Jl. Terandam No. 5-7 Kel. Sawahan, Kec. Padang Timur, Kota Padang, Prov. Sumatera Barat",Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,SWASTA/LAINNYA,29,15,126
+1407017,RS Doa Ibunda,Riau,Rokan Hulu,Jl. Jenderal Sudirman KM 03 Ujungbatu Timur,Rumah Sakit Umum,D,BLU,SWASTA/LAINNYA,32,9,18
+1218025,RS Umum Sawit Indah Perbaungan,Sumatera Utara,Serdang Bedagai,Jl May.Jend (Purn) H.T. Rizal Nurdin No.10 Perbaungan,Rumah Sakit Umum,D,Non BLU/BLUD,Perusahaan,50,12,11
+1171085,RS Umum Malahayati,Aceh,Kota Banda Aceh,Jl. Cut Nyak Dhien No. 498 Banda Aceh,Rumah Sakit Umum,D,Non BLU/BLUD,Organisasi Sosial,42,13,18
+1603089,RS Umum Daerah Gelumbang,Sumatera Selatan,Muara Enim,"JL. Lingkar Gelumbang Kelurahan Gelumbang Kecamatan Gelumbang, Kabupaten Muara Enim, Provinsi Sumatera Selatan",Rumah Sakit Umum,D,Non BLU/BLUD,Pemkab,52,16,135
+1274012,RS Umum Daerah Dr. H. Kumpulan Pane,Sumatera Utara,Kota Tebing Tinggi,Jl Dr. Kumpulan Pane No.226 Kec Kota Tebing Tinggi Kel. Bandar Utama,Rumah Sakit Umum,B,BLUD,Pemkot,202,73,530
+3276155,RS Umum Brawijaya Bojongsari,Jawa Barat,Kota Depok,"Jl. Raya Parung Ciputat RT 002 RW 002 Bojongsari  Baru, Bojongsari, Kota Depok, Jawa Barat 16516",Rumah Sakit Umum,D,Non BLU/BLUD,SWASTA/LAINNYA,41,37,60
+3372236,RS Umum Hermina Solo,Jawa Tengah,Kota Surakarta,Jalan Kolonel Sutarto No. 16 Jebres Solo,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,149,28,197
+3275141,RS Umum Permata Bekasi,Jawa Barat,Kota Bekasi," Jl. Legenda Raya No. 9 Mustika Jaya, Bekasi",Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,131,42,265
+3321033,RS Umum Islam NU Demak,Jawa Tengah,Demak,"Jl. Jogoloyo No.9, Kec. Wonosalam, Demak",Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Islam ,116,29,207
+1275265,RS Umum Sundari,Sumatera Utara,Kota Medan,"Jl Jend. T.B.Simatupang No.31,Kampung Lalang, Kec. Medan Sunggal, Medan, Sumatera Utara",Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,179,47,235
+1276092,RS Ibu dan Anak Grand Fatimah,Sumatera Utara,Kota Binjai,"Jl. Sultan Hasanuddin No. 67, Kel. Kartini, Kec. Binjai Kota, Kota Binjai",Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,SWASTA/LAINNYA,30,16,0
+1871176,RS Jiwa Daerah Provinsi Lampung,Lampung,Pesawaran,Jl. Raya Gd.Tataan KM 13 Pesawaran 35366,Rumah Sakit Khusus Jiwa,B,BLUD,Pemprop,162,46,293
+1212181,RS Umum Mitra Medika,Sumatera Utara,Deli Serdang,"Jl. Medan - Batang Kuis Dusun XI Emplasmen, Desa Bandar Klippa, Kecamatan Percut Sei Tuan",Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,231,28,233
+1671335,RS Siloam Sriwijaya Palembang,Sumatera Selatan,Kota Palembang,JL.POM IX (KOMPLEK PS MALL) KELURAHAN LOROK PAKJO,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,112,100,548
+3275046,RS Umum Mitra Keluarga Bekasi Timur,Jawa Barat,Kota Bekasi,"JL. Pengasinan, Rawa Semut, Margahayu Bekasi Timur ",Rumah Sakit Umum,B,Non BLU/BLUD,Perusahaan,184,70,628
+3212073,RS Mitra Plumbon Patrol,Jawa Barat,Indramayu,Jl. Raya Patrol Blok Ranca Ketileng Desa  Patrol Baru,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,150,26,0
+3172495,RS EMC Pulomas,DKI Jakarta,Kota Jakarta Timur,Jl. Pulomas Barat VI No. 20. ,Rumah Sakit Umum,B,Non BLU/BLUD,SWASTA/LAINNYA,200,133,533
+1603063,RS Umum Daerah dr. H. M. Rabain Muara Enim,Sumatera Selatan,Muara Enim,Jl. Sultan Mahmud Badarudin II No. 49,Rumah Sakit Umum,B,BLUD,Pemkab,264,47,509
+3201083,RS Umum Daerah Leuwiliang,Jawa Barat,Bogor,Jl. Raya Cibeber - Leuwiliang Bogor,Rumah Sakit Umum,B,BLUD,Pemkab,380,69,733
+1109042,RS Umum Harapan Ibu,Aceh,Pidie,"Jl. Kembang Ranjong-Teupin Raya, Desa Gampong Sagoe No. 7 Kec. Glumpang Baro",Rumah Sakit Umum,D,Non BLU/BLUD,SWASTA/LAINNYA,58,24,0
+3275054,RS DKH Kedungwaringin,Jawa Barat,Bekasi,"Jl. Raya Karawang - Bekasi km.30 Ds. Bojongsari, Kec. Kedungwaringin, Kab.Bekasi, Prov.Jawa Barat",Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,100,30,58
+1704028,RS Umum Daerah Kaur,Bengkulu,Kaur,"Jl. Lintas Barat Sumatera, Cahaya Bathin, Kec. Semidang Gumay, Kabupaten Kaur, Provinsi Bengkulu",Rumah Sakit Umum,C,BLUD,Pemkab,111,20,339
+3173543,RS Umum Abdi Waluyo,DKI Jakarta,Kota Jakarta Pusat,Jl. Hos Cokroaminoto 31-33 Jakarta Pusat,Rumah Sakit Umum,B,Non BLU/BLUD,Organisasi Sosial,109,75,58
+1872064,RS Umum Permata Hati Metro,Lampung,Kota Metro,Jl. AH. Nasution No. 34-36 Kel. Yosorejo Kec. Metro Timur Kota Metro -Lampung,Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,103,26,62
+3171713,RS Umum Kartini,DKI Jakarta,Kota Jakarta Selatan,"Jl. Ciledug Raya No.94-96 Cipulir, Keabayoran Lama",Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,111,23,243
+1203055,RS Umum Daerah Sibuhuan,Sumatera Utara,Padang Lawas,Jl. KH. Dewantara Sibuhuan Kec. Barumun ,Rumah Sakit Umum,C,BLUD,Pemkab,106,41,400
+2004012,RS Umum Daerah Dabo Kabupaten Lingga,Kepulauan Riau,Lingga,"Jl. Kesehatan No.1, Dabo Singkep Kabupaten Lingga",Rumah Sakit Umum,C,BLUD,Pemkab,100,23,108
+1275061,RS Umum Delima Medan,Sumatera Utara,Kota Medan,"JL. KL. YOS SUDARSO  KM 13,6 NO. 19 A  MARTUBUNG, KEC. MEDAN LABUHAN, KEL. BESAR, PROV. SUMATERA UTARA 20251",Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,100,22,117
+1208020,RS Umum Ibu Kartini,Sumatera Utara,Asahan,"Jl sech silau lk v, Kel. sei renggas kec, kota kisaran barat",Rumah Sakit Umum,D,Non BLU/BLUD,SWASTA/LAINNYA,62,14,40
+1275911,RS Umum Siloam Dhirga Surya,Sumatera Utara,Kota Medan,Jl Imam Bonjol No. 6,Rumah Sakit Umum,B,Non BLU/BLUD,Perusahaan,255,134,141
+3276168,RS Umum Daerah Anugerah Sehat Afiat,Jawa Barat,Kota Depok,"Jl. Raya Tapos, RT 005 RW 004, Kel. Cimpaeun, Kec. Tapos",Rumah Sakit Umum,C,BLUD,Pemkot,108,32,0
+1203066,RS Umum Daerah Pintu Padang,Sumatera Utara,Tapanuli Selatan,"Jl. Mandailing No.KM.18, Kel. Pintu Padang I, Kec. Batang Angkola, Kabupaten Tapanuli Selatan, Sumatera Utara, Indonesia",Rumah Sakit Umum,D,Non BLU/BLUD,Pemkab,51,5,0
+3216425,RS Umum Bunda Mulia,Jawa Barat,Bekasi,"Jl. Imam Bonjol No. 80A Desa Sukadanau, Kecamatan Cikarang Barat, Kabupaten Bekasi",Rumah Sakit Umum,D,Non BLU/BLUD,SWASTA/LAINNYA,52,18,102
+3203038,RS Umum Dr. Hafiz ,Jawa Barat,Cianjur,Jln. Pramuka No. 15 RT 003 RW 002 Desa Sukamulya Kecamtan Karangtengah Kabupaten Cianjur,Rumah Sakit Umum,C,Non BLU/BLUD,Perorangan,202,28,370
+1275724,RS Umum Sarah,Sumatera Utara,Kota Medan,Jl. Baja Raya No. 10 Kelurahan  Petisah Tengah Kecamatan   Medan Petisah  Kota Medan Propinsi  Sumatera Utara,Rumah Sakit Umum,D,Non BLU/BLUD,Perusahaan,65,33,178
+1174064,RS Umum Kasih Ibu Lhokseumawe,Aceh,Kota Lhokseumawe,"Jl. Merdeka No. 17 Dusun III, Kel. Kuta Blang, Kec. Banda Sakti",Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,116,26,80
+1903002,RS Umum Bakti Timah Muntok,Kepulauan Bangka Belitung,Bangka Barat,Jl. Raya Komplek Unmet Muntok,Rumah Sakit Umum,D,Non BLU/BLUD,Perusahaan,50,22,71
+1275909,RS Umum Madani,Sumatera Utara,Kota Medan,"Jl. Arief Rahman Hakim No.168, Sukaramai I, Kec. Medan Area, Kota Medan, Sumatera Utara 20227, Indonesia",Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,144,30,95
+1111029,RS Zahra,Aceh,Aceh Utara,"Jl. Medan-Banda Aceh, KM 303, Meunasah Reudeup, Kec Lhoksukon",Rumah Sakit Umum,D,Non BLU/BLUD,SWASTA/LAINNYA,56,11,0
+1601084,RS Khusus Bedah Dokter Maulana AK,Sumatera Selatan,Ogan Komering Ulu,JALAN DOKTOR MUHAMMAD HATTA KELURAHAN KEMALARAJA KECAMATAN BATURAJA TIMUR KABUPATEN OGAN KOMERING ULU PROVINSI SUMATERA SELATAN,Rumah Sakit Khusus Bedah,C,Non BLU/BLUD,Perusahaan,24,15,22
+3210014,RS Umum Daerah Majalengka,Jawa Barat,Majalengka, Jl. Kesehatan No.77 Majalengka,Rumah Sakit Umum,C,BLUD,Pemkab,218,53,417
+3272036,RS Umum Ridogalih,Jawa Barat,Kota Sukabumi,Jl. Gudang No. 24 Sukabumi,Rumah Sakit Umum,D,Non BLU/BLUD,Organisasi Sosial,63,28,146
+3318111,RS Umum Sebening Kasih,Jawa Tengah,Pati,Jl. Raya Tayu - Pati Km. 3 No. 99A Pakis Tayu Pati,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,137,20,157
+1671347,RS Umum Daerah Siti Fatimah Provinsi Sumatera Sela,Sumatera Selatan,Kota Palembang,Jl. Kol. H. Burlian Km 6 ,Rumah Sakit Umum,B,BLUD,Pemprop,306,81,519
+1571180,RS Rapha Theresia,Jambi,Kota Jambi,"Jl. Kardinal J Darmojuwono (Jl. Lingkar Selatan), Kel. Kenali Asam Bawah, Kec. Kota Baru",Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,100,28,0
+3171757,RS Ibu dan Anak Brawijaya Durentiga,DKI Jakarta,Kota Jakarta Selatan,Jl. Duren Tiga Raya No.5 Pancoran Jaksel,Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,SWASTA/LAINNYA,27,33,144
+3274064,RS Umum Putera Bahagia,Jawa Barat,Kota Cirebon,Jl. Ciremai Raya No 114 Perumnas Cirebon,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,113,34,160
+1172031,RS AL Sabang,Aceh,Kota Sabang,"Jl. Teuku Chik Ditiro, Kel. Kota Atas, Kec. Sukakarya",Rumah Sakit Umum,D,Non BLU/BLUD,TNI AL,52,17,20
+3204086,RS Umum Daerah Al Ihsan Provinsi Jawa Barat,Jawa Barat,Bandung,  Jl. Ki Astramanggala Bale Endah Kab. Bandung,Rumah Sakit Umum,B,BLUD,Pemprop,617,133,997
+3275061,RS Helsa,Jawa Barat,Kota Bekasi,Jl. Raya Hankam No. 17 Pondok Melati Kota Bekasi ,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,104,27,177
+1111005,RS Umum Prima Inti Medika,Aceh,Aceh Utara,Jl. Singgalang No. 1 Komplek Perumahan PT. PIM Krueng Geukeuh Kab. Aceh Utara,Rumah Sakit Umum,D,Non BLU/BLUD,Perusahaan,70,29,44
+3174527,RS Gigi dan Mulut FKG Universitas Trisakti,DKI Jakarta,Kota Jakarta Barat,Jl. Kyai Tapa No. 260 Grogol Jakarta Barat,Rumah Sakit Khusus Gigi dan Mulut,A,Non BLU/BLUD,Perusahaan,14,15,234
+3216423,RS Umum Kartika Husada,Jawa Barat,Kota Bekasi,Jl. Raya Jatiasih No.72 Jatiasih-Bekasi,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,101,25,154
+1403024,RS Umum Daerah  Raja Musa,Riau,Indragiri Hilir,"Jl Tunas Harapan Sungai Guntung Kecamatan Kateman, Kabupaten Indragiri hilir, Provinsi Riau",Rumah Sakit Umum,D,BLUD,Pemkab,50,22,176
+1601086,RS Ibu dan Anak Amanna,Sumatera Selatan,Ogan Komering Ulu,Jl. DR. M. Hatta No. 877 Kelurahan Kemalaraja Kecamatan Baturaja Timur Kabupaten Ogan Komering Ulu Provinsi Sumatera Selatan,Rumah Sakit Khusus Ibu dan Anak,C,Non BLU/BLUD,SWASTA/LAINNYA,31,13,43
+3173105,RS Umum Budi Kemuliaan,DKI Jakarta,Kota Jakarta Pusat,Jl. Budi Kemuliaan No.25 Jakarta Pusat,Rumah Sakit Umum,C,Non BLU/BLUD,Organisasi Sosial,109,40,478
+3216409,RS Umum Cikarang Medika,Jawa Barat,Bekasi,Jl. KH. Fudholi No. 78 Cikarang Utara,Rumah Sakit Umum,C,Non BLU/BLUD,SWASTA/LAINNYA,116,22,191
+1410043,RS Umum Daerah  Kabupaten Kepulauan Meranti,Riau,Kepulauan Meranti,Jl Dorak,Rumah Sakit Umum,C,BLUD,Pemkab,187,28,257
+2071050,RS Umum Graha Hermine,Kepulauan Riau,Kota Batam,Komp. Ruko Asih Raya No. 6-15 Batu Aji,Rumah Sakit Umum,C,Non BLU/BLUD,Perusahaan,168,40,396

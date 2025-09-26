@@ -1,0 +1,20 @@
+Jumlah duplikasi: 0
+Jumlah missing values: 0
+
+Tipe data kolom:
+id                     int64
+nama                  object
+propinsi              object
+kab                   object
+alamat                object
+jenis                 object
+kelas                 object
+status_blu            object
+kepemilikan           object
+total_tempat_tidur     int64
+total_layanan          int64
+total_tenaga_kerja     int64
+dtype: object
+
+Jumlah provinsi unik: 13
+Jumlah kelas RS unik: 7

@@ -1,0 +1,3 @@
+Total Rumah Sakit: 1499
+Provinsi dengan RS terbanyak: Jawa Barat
+Kelas RS terbanyak: C
